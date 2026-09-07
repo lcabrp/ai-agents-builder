@@ -1,0 +1,195 @@
+[00:26] Imagine waking up and your work is
+[00:28] already done. All of your emails are
+[00:29] sorted, reports are drafted, sales
+[00:32] sequences are completed, and it's all
+[00:34] handled on its own by something that you
+[00:36] built. Now, by the end of this course,
+[00:38] that will be your reality. You will have
+[00:39] built your own AI agent that lives on
+[00:42] your computer, works 24/7, and obeys the
+[00:45] commands that you send from your phone
+[00:47] anywhere in the world. Now, most people
+[00:49] are still using AI like it's Google, and
+[00:51] you're about to make AI your employee.
+[00:53] Welcome to AI agent builder. Now, if we
+[00:56] haven't met yet, I'll be your lead
+[00:57] instructor, Tim. Now, I run Tech With
+[00:59] Tim on YouTube, where nearly 2 million
+[01:02] people have subscribed and learn things
+[01:03] like programming, software engineering,
+[01:05] and AI. Now, at 19, Microsoft found my
+[01:08] channel and hired me as a software
+[01:10] engineer. Since then, I built courses
+[01:12] for freeCodeCamp and AlgoExpert, and I
+[01:14] founded DevLounge, a mentorship program
+[01:16] that helps developers land real jobs.
+[01:18] Now, I've since helped millions of
+[01:20] people create amazing things with AI,
+[01:22] and it's something that I personally use
+[01:23] every single day to drastically improve
+[01:26] many areas of my personal life, and of
+[01:28] course, to get exponential output in my
+[01:30] business. My teaching and developer
+[01:32] experiences have taught me one thing,
+[01:34] and that's that the people who get ahead
+[01:36] are not the people who know the most at
+[01:38] the start. They're the people who build
+[01:40] while they learn. And that's the
+[01:41] architecture of this entire course.
+[01:43] You're not here to solely consume more
+[01:45] AI content. You are here to point AI at
+[01:48] a real problem in your life and turn it
+[01:50] into a real working system. So, here's
+[01:52] my guarantee to you. If you stick with
+[01:54] us, by the end of this course, you'll
+[01:56] build your first autonomous AI agent.
+[01:58] You'll be able to control it from your
+[02:00] computer or from your phone, and it will
+[02:02] be able to complete tasks while you're
+[02:03] out enjoying your day or sleeping. Now,
+[02:05] the exact job is going to be completely
+[02:07] up to you. It might do research for you.
+[02:09] It might manage your email. It might run
+[02:11] your sales team. Now, the shift is the
+[02:13] same for everyone. You're going to stop
+[02:14] thinking of AI as a box that you chat
+[02:17] with and start thinking of it as a
+[02:18] worker that you can train. Now, here's
+[02:20] the simplest way to think through what
+[02:22] an agent is. Anything that you can do on
+[02:24] a computer, the agent can do. Now, what
+[02:26] could be more revolutionary and
+[02:28] inspiring in modern computing than that
+[02:30] thought? Anything on the computer, an
+[02:32] agent can handle. Now, for the remainder
+[02:33] of this course, it's going to be
+[02:34] important to think about the mechanics
+[02:36] of how you spend your time working,
+[02:38] specifically when you're on your
+[02:39] computer. You open browsers, digest
+[02:41] information, and then you apply that
+[02:43] information towards a memory bank, like
+[02:45] a spreadsheet or something, right? For
+[02:47] example, you might read an email, then
+[02:49] you reference some information somewhere
+[02:51] in order to actually answer an email.
+[02:52] Now, your agent is going to be able to
+[02:53] do all of that for you as long as you
+[02:55] think through the steps properly. So,
+[02:57] take a moment to logically think through
+[02:59] your daily tasks. That logical train of
+[03:01] thought is going to inspire how your
+[03:03] agent operates. For example, read the
+[03:05] email, analyze the data in XYZ tool,
+[03:08] generate a client-friendly response.
+[03:10] That's the idea. So, think like a robot
+[03:12] and apply those steps to your agent, and
+[03:14] that's what we'll be doing later in the
+[03:15] program. Now, you might be wondering how
+[03:17] these agents are able to do everything
+[03:19] that you can on your computer. Well, the
+[03:20] agent will essentially be plugged into
+[03:22] your inboxes, tools, browsers, anything
+[03:25] that you use. Now, it will also have a
+[03:27] memory layer, so it can inform itself
+[03:29] with any data that you want it to have.
+[03:31] So, for example, you could export your
+[03:32] entire ChatGPT or Claude history and
+[03:35] simply give it to your agent, so it
+[03:37] knows you from day one. And once the
+[03:38] agent's set up, it can repeatedly do the
+[03:40] tasks that you ask it to forever. So,
+[03:43] you can, of course, set boundaries, give
+[03:44] it instructions, you know, give it new
+[03:46] ideas, but the idea is that it can do
+[03:48] things like draft emails and only send
+[03:50] them when you approve them. And once the
+[03:51] agent's set up, it can repeatedly do the
+[03:53] task that you ask it to forever. And the
+[03:56] game-changer here is that up until this
+[03:58] point, your Claude or ChatGPT has just
+[04:01] been spitting out answers. But after
+[04:02] this course, your agent will carry your
+[04:04] work forward and do things on autopilot.
+[04:07] Now, we're going to build this
+[04:08] step-by-step. First, I'll show you the
+[04:10] big picture, the five layers of AI
+[04:12] adoption, and why most people are still
+[04:14] stuck at the first layer. Then, we're
+[04:16] going to set up the basic tools. You'll
+[04:18] see how your agent is hosted, how you
+[04:19] can talk to it from your phone, how it
+[04:21] can gather context, and how it starts
+[04:23] using tools to do real work. Then, we'll
+[04:26] make it simple, functional, and useful.
+[04:28] Now, your first agent doesn't need to
+[04:30] run your entire business. It needs to
+[04:31] prove that you can create one worker
+[04:34] that saves you time, gives you leverage,
+[04:36] and gets a better as you improve the
+[04:38] instructions and context around it. Now,
+[04:40] once you have that proof, and you dive
+[04:41] deeper into our community, we'll help
+[04:43] you take the same idea into
+[04:45] production-level agents and much more
+[04:47] complicated workflows. But let's get you
+[04:49] set up with one working agent by the end
+[04:51] of this one-week course. Now, you may
+[04:52] also go through all of the modules in
+[04:54] just one or two days, but typically I
+[04:56] recommend a week, especially for those
+[04:58] of you that want to take it a bit
+[04:58] slower. Now, we have one major rule for
+[05:01] this community and for this course, and
+[05:03] that's to follow all of the steps and to
+[05:05] post your wins. Now, small wins count.
+[05:07] If your agent is operational for the
+[05:09] first time, post about it. Let us know.
+[05:10] If it sends back a killer answer, post
+[05:13] it. If it breaks and you figure out why,
+[05:15] tell the community how. Now, you're
+[05:16] going to grow by engaging with your new
+[05:18] community just as much as you learn from
+[05:20] these individual modules. Now, we
+[05:22] acquire knowledge and experience not
+[05:24] just by watching videos, but by
+[05:25] building, testing, posting, and
+[05:28] climbing, especially with others who are
+[05:30] on the same journey. So, treat this like
+[05:32] a 7-day builder sprint. Every day, we
+[05:34] take one small step into a new module,
+[05:36] and every day this week, you're going to
+[05:38] create more proof that you can go from
+[05:40] zero to agent. Now, before you go into
+[05:42] the next lesson, I really want to hear
+[05:44] your answer to to least one of the
+[05:45] following questions in the community.
+[05:47] It's going to inform us on the exact
+[05:49] type of value to continue providing you
+[05:51] cuz we're going to continue to improve
+[05:52] this community and add all kinds of
+[05:54] other resources. So, tell us, what would
+[05:56] you love for this agent to do for you on
+[05:58] a daily or weekly basis? And what kind
+[06:01] of freedom do you want this agent to
+[06:02] create for you? Maybe you want fewer
+[06:04] admin tasks. Maybe you want faster
+[06:06] client follow-ups. Maybe you want
+[06:08] research done while you're sleeping.
+[06:09] Name the worker, name the freedom, and
+[06:12] then post it in the community in this
+[06:13] format that you see on screen. I am
+[06:15] building an agent that helps me with
+[06:17] blank so I can create blank. And that
+[06:19] will be your intention for this course.
+[06:22] So, here's where we go next. In the
+[06:23] following videos, I'm going to show you
+[06:25] a live agent at work so you can start to
+[06:27] imagine what your own agent can do.
+[06:29] We'll show you a student success story
+[06:30] and we'll give you a quick tour through
+[06:32] this school community and show you how
+[06:34] it works in detail. With that said, I'd
+[06:36] like to welcome you to AI Agent
+[06:37] Builders. Now, let's go from zero to
+[06:40] agent.

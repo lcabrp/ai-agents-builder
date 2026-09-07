@@ -1,0 +1,619 @@
+[00:00] Everyone is talking about AI agents
+[00:02] right now. And almost nobody can tell
+[00:04] you what one actually is.
+[00:06] Now ask someone to explain the
+[00:07] difference between an agent and ChatGPT
+[00:10] and you're going to get a lot of random
+[00:12] hand-waving.
+[00:13] But here's the thing. The model, so the
+[00:15] actual AI, is maybe 20% of an agent. The
+[00:18] other 80% is stuff that nobody explains.
+[00:21] So what a harness is, what MCP actually
+[00:23] stands for and why it matters, why
+[00:25] agents need something called a sandbox.
+[00:27] So in this video, I'm going to explain
+[00:29] every single piece of a real AI agent in
+[00:32] plain English and then I'm going to
+[00:33] prove that I'm not just making it up by
+[00:35] building one from scratch live with all
+[00:38] of those pieces built in. Now everything
+[00:40] we use is going to be open source and by
+[00:42] the end you're going to understand
+[00:43] agents better than most people shipping
+[00:46] and talking about them. And just quick
+[00:47] disclosure before we start here, this
+[00:49] video is sponsored by True Foundry who
+[00:51] just open sourced the tool that we're
+[00:53] going to be building with later today,
+[00:54] but everything you see is free, you can
+[00:56] run it yourself, and I'm going to link
+[00:57] the GitHub in the description so you can
+[00:59] follow along. Anyways, let's get started
+[01:01] with the single most important idea in
+[01:03] this video because if you understand
+[01:05] this, everything else will make sense.
+[01:07] Now that idea is that a model is not an
+[01:10] agent. A model is really just a
+[01:12] function. Text goes in, text comes out.
+[01:16] That's it. It can't search the web, it
+[01:18] can't read your files, it can't run
+[01:20] code, it can't even remember what you
+[01:22] said in the last message. Now when
+[01:24] ChatGPT feels smarter than that, it's
+[01:26] because there's a bunch of software
+[01:28] around the model that's actually doing
+[01:30] most of the heavy lifting. Now an agent
+[01:33] is what you get when you take a model
+[01:35] and you put it inside of some type of
+[01:37] loop. Now that model looks at a goal,
+[01:39] picks an action, and then something
+[01:41] executes that action for real and the
+[01:43] result gets fed back in. Then it goes
+[01:45] again over and over until the job is
+[01:48] finished. So it will search the web,
+[01:51] read the results, decide what to do
+[01:52] next, maybe write some code, run the
+[01:55] code, look at the output, fix the
+[01:57] result, you get the idea. Now, the model
+[01:59] is the brain, but a brain that's just
+[02:01] sitting inside of a jar can't do
+[02:03] anything. So, the interesting part that
+[02:05] nobody really explains properly is
+[02:07] everything that's around that brain. And
+[02:09] there's basically five pieces here, and
+[02:11] I'm going to walk you through all of
+[02:12] them, and all of this will start to make
+[02:14] sense. But understand that a model is
+[02:16] not an agent. An agent requires a bunch
+[02:19] of things around the model, and again,
+[02:21] the model's really just 20%. The other
+[02:23] 80% is what I want to get into now.
+[02:25] Okay. So, the first piece to discuss
+[02:27] here is the harness. Now, this is
+[02:29] effectively just the loop that I
+[02:31] described. So, it's an actual piece of
+[02:33] software, so it's written in code, it's
+[02:34] not this fancy, you know, AI model, LLM,
+[02:37] whatever. And the harness effectively
+[02:39] holds the runtime that ties everything
+[02:42] together. So, it sends prompts to the
+[02:44] model, it executes the actions that the
+[02:46] model asks for, it manages the context
+[02:49] window, so the model doesn't drown in
+[02:50] its own history, and it keeps state so a
+[02:53] long task can survive a restart. If
+[02:55] you've used something like Claude Code,
+[02:57] ChatGPT, or Cursor, you've used a
+[03:00] harness. You maybe didn't know that it
+[03:01] was called that, but this is how you
+[03:03] really use AI models in today's era.
+[03:06] Now, the harness that I'm going to show
+[03:07] you today is called TrueForge. It's MIT
+[03:09] open source, you can run it with a
+[03:11] single command, and importantly, it's
+[03:13] model agnostic. So, that means that you
+[03:15] can plug in any model that you want,
+[03:17] even a local model or something with
+[03:18] open weights, like so something like
+[03:19] Kimmy or DeepSeek, and then you can swap
+[03:21] it whenever you want, so you're not
+[03:22] locked into a provider. Okay, so that's
+[03:24] the harness. Again, it's the runtime.
+[03:26] It's really a piece of software that
+[03:28] orchestrates the model, sends prompts to
+[03:31] it, gets the results, executes tool
+[03:33] calls, and it's probably the most
+[03:34] important part, but the harness has some
+[03:36] other components kind of inside of it or
+[03:38] that it connects.
+[03:39] So, the second piece here is MCP. Now,
+[03:41] you've probably heard of this before,
+[03:43] and it stands for Model Context
+[03:45] Protocol. It's really just a standard
+[03:47] way to give AI agents access to tools.
+[03:50] Now, here's the problem that this
+[03:52] solves. Let's say I want my agent to
+[03:54] search the web. So, maybe I want it to
+[03:55] check my calendar, query a database,
+[03:57] whatever, right? Before MCP, every one
+[04:00] of these was a custom integration that
+[04:02] you had to write and maintain yourself.
+[04:04] Now, MCP turns each of these into a
+[04:06] server that can speak one common
+[04:08] language. So, the agent can connect to
+[04:10] it, ask what tools it offers, and then
+[04:12] it can immediately use them. You can
+[04:14] think of it literally just like a USB.
+[04:16] You don't have to write a custom driver
+[04:18] every time you plug it into the
+[04:19] keyboard, you just take whatever USB you
+[04:21] want, you plug it in, and it works. So,
+[04:23] any MCP server will work with any AI
+[04:25] agent as long as the harness will
+[04:27] support that and kind of handle the
+[04:28] communication and the bridge between the
+[04:30] model and the tools. Now, in our build,
+[04:32] we're going to connect an MCP server
+[04:34] that handles web search. We'll talk
+[04:36] about that in a second. And this is
+[04:37] going to allow our model to actually see
+[04:39] some other tools, start executing those,
+[04:41] and pull real-life data.
+[04:43] Okay. Now, piece three is skills. Now,
+[04:46] what MCP servers wouldn't agent can do,
+[04:49] skills are how it knows how to do things
+[04:51] well. So, a skill is literally just a
+[04:53] markdown file, which is kind of a way to
+[04:55] format text. It's typically called
+[04:57] something like skill.md, standing for
+[04:59] markdown, and it's full of instructions
+[05:01] for a specific kind of task. So, think
+[05:04] of it like an onboarding document or an
+[05:06] SOP that you might hand a new hire.
+[05:08] Skills might include things like how you
+[05:09] build a report, here's a format that you
+[05:11] need to follow, here are the steps that
+[05:13] I want you to go through, here's the
+[05:15] specific tool to use, here are gotchas
+[05:17] or things to watch out for, you get the
+[05:19] idea. Now, the agent is going to load
+[05:21] this only when it's relevant. And that's
+[05:23] important because a lot of times you'll
+[05:24] have a bunch of skills that can take up
+[05:26] a lot of room in context. So, the agent
+[05:28] will know these skills are available,
+[05:30] but it will only load the entire skill
+[05:32] and read through it when it thinks it
+[05:34] needs to use that. Now, piece four is
+[05:36] the sandbox, and this is something that
+[05:38] most people actually never even think
+[05:39] about or talk about. Now, real tasks
+[05:42] need code execution. So, analyzing data,
+[05:45] processing files, you know, generating a
+[05:47] report, whatever. Now, this raises a
+[05:49] pretty fair question, do you want an AI
+[05:51] agent to be able to run arbitrary code
+[05:53] on your actual computer? Now, in most
+[05:56] cases, you do not, right? Because one
+[05:58] bad command and it could be touching all
+[06:00] of your files, your credentials,
+[06:01] everything, right? Especially if it has
+[06:03] pseudo or root access. So, instead of
+[06:05] doing that, the agent can get a
+[06:07] disposable computer. This is called a
+[06:09] sandbox, which is an isolated
+[06:11] environment that can spin up whenever
+[06:13] your agent needs to execute something.
+[06:15] So, it can run code with scoped access
+[06:17] and then as soon as it's done, we can
+[06:18] throw that sandbox away. So, if it
+[06:20] messes something up, it's not a big deal
+[06:22] because it's not on your own computer.
+[06:23] So, the agent will get all of the
+[06:25] capabilities it needs with full power,
+[06:27] but your machine is taking zero risk.
+[06:29] Now, we'll talk about that more later,
+[06:30] but when you're building production
+[06:32] agents, having these sandboxes is super
+[06:34] important to make sure they're not
+[06:35] running on your own hardware and there's
+[06:37] no risk factor of actually executing
+[06:39] code.
+[06:40] Okay. Now, the fifth piece here is the
+[06:42] production layer. Now, this is what
+[06:44] separates a demo from something that you
+[06:46] could actually run in production. And
+[06:48] there's three main things that kind of
+[06:49] go into here, so I've just put it into,
+[06:51] you know, section five, but really it's
+[06:52] three separate things. The first is sub
+[06:54] agents. Now, this is so a big task can
+[06:56] be split across multiple parallel
+[06:58] workers instead of just one context
+[07:01] window doing everything. This means that
+[07:03] you're able to parallelize work so you
+[07:05] can do it faster and you can run the
+[07:06] model, you know, multiple times without
+[07:08] having to rely on just a single instance
+[07:10] of it running.
+[07:11] Next is approvals. So, these are things
+[07:14] that actually force the agent to stop
+[07:15] and ask a human approval before doing
+[07:17] something sensitive. And then lastly, we
+[07:19] have observability. So, this is a full
+[07:21] record of every step, every tool call,
+[07:24] every result. So, if something does go
+[07:26] wrong, you can actually see what the
+[07:27] agent did instead of guessing. And
+[07:29] that's a pretty big deal because when
+[07:31] you go into production, you want to be
+[07:32] able to trace through the results, see
+[07:34] any optimizations you can make, if tool
+[07:36] calls are failing, you get the idea.
+[07:38] So, that's the basic anatomy, right? We
+[07:40] have the model, we have the harness, we
+[07:41] have MCP, skills sandbox, and then that
+[07:45] production layer with things like our
+[07:46] sub agents, our approvals, or
+[07:48] guardrails, and then of course the
+[07:49] observability. Now, I want to stop just
+[07:51] talking about this, and I want to
+[07:52] actually show you how to build an AI
+[07:54] agent that uses all of these different
+[07:56] things that you can spin up on your own
+[07:58] computer and that you could actually
+[07:59] deploy and access from different types
+[08:01] of applications. So, now as promised,
+[08:03] I'm going to show you how to build an AI
+[08:05] agent so you can understand all of the
+[08:07] pieces in practice. Now, for this video,
+[08:09] the harness that I'm going to use is
+[08:10] something called True Forge by Truth
+[08:12] Foundry. It's new, it's open source,
+[08:14] it's free to use, and importantly,
+[08:16] anything that you build here in terms of
+[08:18] agents can actually be deployed. You can
+[08:20] spin it up with Kubernetes, you can
+[08:22] deploy it on your own server, and that
+[08:24] way it can actually scale, and you're
+[08:26] not locked into a model provider's
+[08:28] harness. For example, if you were to try
+[08:29] to do the same thing using something
+[08:31] like Claude managed agents, you're now
+[08:33] locked into Anthropic's pricing, and you
+[08:35] have to use Anthropic models. Even if
+[08:37] you want to use Anthropic models,
+[08:39] running the same model through an open
+[08:41] source harness like this can be
+[08:43] significantly cheaper based on how the
+[08:45] harness is optimized, and you can see
+[08:47] here you can actually run up to 50%
+[08:49] lower cost using the exact same model.
+[08:51] You'll see what I mean as we set it up,
+[08:53] but let's get into it. Okay, so in order
+[08:55] to get this set up, it's literally just
+[08:56] one command, NPX true foundry/true
+[08:58] forge. Of course, you don't need to pay
+[09:00] for anything, and if you're on Linux or
+[09:02] Mac, you can just directly run it in
+[09:04] your terminal. If you're on Windows like
+[09:06] me, then you're going to need to open up
+[09:07] WSL, which you can see I have open right
+[09:09] here, and then let's just copy the
+[09:11] command, bring it back, and simply paste
+[09:13] it on our machine. Assuming that we have
+[09:15] Node.js installed, it should start
+[09:17] running, and you'll see immediately that
+[09:19] it spins up. It may bring us through a
+[09:20] quick install process, but of course
+[09:22] I've already installed this, and then
+[09:24] all of a sudden, the harness is running.
+[09:26] Now, once the harness is running, it
+[09:27] will show you this localhost port right
+[09:29] here. You can hold control and then
+[09:30] click on this, or just copy it and open
+[09:32] on your browser, and when I do this,
+[09:34] you'll see that it opens up this
+[09:35] graphical user interface where we're
+[09:37] brought into this harness. I was just
+[09:39] playing with it before, so you can see I
+[09:40] have some chats on the left-hand side.
+[09:42] Now, once the harness is running, we'll
+[09:43] be able to actually create our own
+[09:45] agent, set up our own tools, skills,
+[09:47] resources, whatever. But, in order to do
+[09:49] that, we first need to configure some
+[09:51] models. So, because this is an
+[09:52] open-source harness, you can add any
+[09:54] models you want. To do that, you just
+[09:55] simply go into settings. From here, you
+[09:58] have the ability to add some provided
+[09:59] ones like OpenAI, Anthropic, Gemini,
+[10:01] whatever. So, if you want to configure
+[10:03] Anthropic, just enter your API key, you
+[10:05] know, choose the endpoint, you can start
+[10:07] using their models. Or, alternatively,
+[10:08] you can add a custom provider and add
+[10:10] something like a local model. So, in my
+[10:12] case, I actually have my own DGX Spark
+[10:14] running. I have, um, you know, quite a
+[10:16] bit of compute here. It's like a $7,000
+[10:18] computer. So, I'm running Gwen 3.6 35
+[10:20] billion parameters. I've just connected
+[10:22] it to this base URL, and now I can do
+[10:24] all of this completely locally and
+[10:26] private from this harness, which I can't
+[10:28] do in something like Cloud Code. So, I
+[10:30] have this setup here. You'll also notice
+[10:31] we have connectors and skills, which
+[10:33] we're going to have a look at in a
+[10:34] minute. But, for now, we just want to
+[10:35] test that the model is working, so we
+[10:37] can just go to the chat interface and
+[10:38] just type something
+[10:40] like hello world. Now, from here, you
+[10:42] can see the model is selected down here,
+[10:44] and immediately we get the response.
+[10:45] It's also extremely fast, and we can see
+[10:47] the full process and observability of
+[10:49] this agent. So, we're going to start
+[10:50] building out a proper research agent
+[10:52] here in just 1 second. But, before I add
+[10:54] all of the tools and the connectors, I
+[10:56] want to show you what happens if I try
+[10:58] to treat this current chat like a fully
+[11:00] functioning research agent. You'll see
+[11:02] what I mean in a second, but let's give
+[11:04] this a prompt. Hey, I want you to act
+[11:06] like a research agent, specifically an
+[11:08] expert in local AI models. I want you to
+[11:10] do research and figure out what the best
+[11:12] current local AI models are, at least
+[11:14] open weight models. Give me their speed,
+[11:16] their cost, their availability, how
+[11:18] they're performing, their intelligence
+[11:19] levels, and all of the stats in a
+[11:21] research paper and an interactive
+[11:23] dashboard. Okay, so we're just going to
+[11:25] give this a prompt.
+[11:26] Press enter and see what we get. And by
+[11:28] the way, if you're wondering what I'm
+[11:29] using to dictate here, I use a really
+[11:31] cool tool called Whisper Flow. It's free
+[11:33] to try out. I'll leave a link to it in
+[11:34] the description. You can see I've
+[11:35] written like two full books uh using it,
+[11:38] and that's what I use for pretty much
+[11:39] everything when it comes to actually
+[11:40] chatting with the agent. So, anyways,
+[11:42] for now, you can see that it is
+[11:43] reasoning through this process. It's
+[11:45] going to start doing this. It's spun up
+[11:46] a sub-agent, and we will get like a
+[11:48] decent result here from this particular
+[11:51] uh what do you call it? prompt. However,
+[11:53] we haven't added any tools, right? So, I
+[11:55] just want to show you kind of a before
+[11:56] and after here. So, let's see the result
+[11:58] that we get, and then we can compare it
+[11:59] after we add all of our tools, skills,
+[12:01] etc. Okay, so we've gotten the results.
+[12:03] It's quite long, but what you're going
+[12:05] to notice immediately is that all of the
+[12:07] results it's giving us is just coming
+[12:09] from its training data because we
+[12:10] haven't actually connected this to a web
+[12:12] search tool. So, it still thinks that
+[12:14] we're talking about like 2025 here. And
+[12:16] if I scroll down, you're saying it is
+[12:18] it's showing you, sorry, like mid-2025
+[12:20] updates, anticipated late 2025 because
+[12:23] that's when this model was trained, or
+[12:24] at least when the training data was
+[12:26] available. So, like we're currently on
+[12:28] Gwen 3.6, and it doesn't have access to
+[12:30] that because we haven't given it the
+[12:32] correct tools. So, anyways, point is,
+[12:34] what I want to do now is I want to start
+[12:35] connecting up the tools to make this
+[12:37] agent useful. Let's do that by going to
+[12:39] the settings. So, from settings, there's
+[12:41] three things we're going to look at:
+[12:42] connectors, skills, sandbox providers.
+[12:45] For the connectors, I want to add an MCP
+[12:47] server. Now, you can see there's a bunch
+[12:48] of available MCP servers. We also can
+[12:50] just add our own custom server here. But
+[12:52] what I want to do is I want to add this
+[12:54] access server. Now, this is something
+[12:55] that allows you to search the web to
+[12:57] actually get the relevant information
+[12:59] and up-to-date data. So, we just
+[13:00] connected it by pressing this button
+[13:02] here. You can see we don't actually need
+[13:03] any authentication, and now it has these
+[13:05] two tools where we'll be able to go
+[13:07] inside of our sandbox and do the search.
+[13:09] Next, we want skills. Now, for skills,
+[13:12] of course, we can create our own skill
+[13:13] or import something from GitHub. But for
+[13:15] now, I'm just going to have the web
+[13:17] artifacts builder skill enabled so that
+[13:19] it builds self-contained web artifacts.
+[13:21] So, this way we can take our research
+[13:23] report, and we can actually have it as
+[13:24] an interactive dashboard. So, let's
+[13:26] enable that like so, and now we have
+[13:28] this skill provided. And then lastly, we
+[13:30] have sandbox providers. Now, we are able
+[13:33] just to use our own local sandbox. What
+[13:35] I mean by that is that by default, if we
+[13:37] have a look here, let me open up the
+[13:38] terminal, you'll see that TrueForge
+[13:40] actually can create its own sandbox. So,
+[13:42] you can see it says local sandbox
+[13:43] fallback is available. So, what it will
+[13:45] do is kind of just create its own
+[13:47] isolated shell within the Linux
+[13:49] operating system or WSL. So, it's not
+[13:51] running in our main computer. However,
+[13:53] if we wanted to deploy this and run it
+[13:55] more at scale and have like tons of
+[13:57] agents running at the same time, we
+[13:58] could connect to Daytona, which is a
+[14:00] remote sandbox provider, which is going
+[14:02] to allow you to have this spun up in the
+[14:04] cloud and just work a lot more reliably.
+[14:07] Anyways, for now, I'm not going to
+[14:07] configure Daytona cuz I'm just using the
+[14:10] sandbox that's on my own machine, which
+[14:11] is fine. And what we'll do now is we'll
+[14:13] go into a new chat, and I'm going to
+[14:15] start actually crafting an AI agent here
+[14:18] and then just pressing the save agent
+[14:19] button, so it will be kind of available
+[14:21] reliably afterwards. So, for the model,
+[14:23] we'll stick with Gwen 3.6. However, we
+[14:26] could change that. And for the tools,
+[14:28] what I want to do now is enable all of
+[14:29] these tools and skills. So, I'm going to
+[14:31] enable the web artifacts builder, the
+[14:33] Exa search, and then for capabilities,
+[14:35] we can have all of these as well.
+[14:36] Generative UI, dynamic sub-agents, ask
+[14:39] clarifying questions, all of that is
+[14:41] fine. And then we'll give it the exact
+[14:42] same prompt that we gave it before. Do
+[14:44] research on all of the top local AI
+[14:46] models that are available right now. Use
+[14:48] web search, find all of the stats, the
+[14:50] metrics, the parameters, how fast they
+[14:52] are, and which ones are the highest
+[14:54] intelligence. I want you to talk about
+[14:55] open weights and open source models
+[14:57] specifically. Then give me an
+[14:58] interactive web dashboard so that I'm
+[15:00] able to view all of this. So, now, if we
+[15:02] press enter, we should get a
+[15:04] significantly better response because
+[15:06] we've added these tools. Let's see what
+[15:08] we get. So, you can see now that it's
+[15:09] able to actually list the tools. You can
+[15:11] see we have the MCP server Exa
+[15:12] available. It's going to start spinning
+[15:14] up different sub-agents, getting the
+[15:15] tool information, reasoning through what
+[15:17] we need to do. And this is the
+[15:19] observability that I'm talking about,
+[15:21] where we're able to view all of the logs
+[15:22] of exactly what's going on. And then
+[15:24] same thing if we go back to the
+[15:25] terminal, of course you're going to see
+[15:26] a trace of everything that's running
+[15:27] here. So, let's wait for this to finish
+[15:30] and I'll be right back. Okay, perfect.
+[15:32] So, you can see it went through all of
+[15:33] the steps here. We had multiple
+[15:34] sub-agents that were spun up. We went
+[15:36] through all of the different tools, and
+[15:37] then it created the research summary for
+[15:39] us with the updated models 2026 by
+[15:41] actually doing the web search. Or now we
+[15:44] have DeepSeek R1, MiniMax M3, GLM, you
+[15:47] know, Mistral, right? All of the current
+[15:48] models, at least my understanding, with
+[15:50] the top parameters. Now, what I wanted
+[15:52] to do is create a web dashboard. So, I
+[15:54] did make one, however, the button wasn't
+[15:55] working, so I just said, "Hey, can you
+[15:56] just make sure you're using the skill to
+[15:58] render the dashboard?" So, let's see
+[16:00] what that looks like. Okay, perfect. So,
+[16:01] now it's building the full dashboard for
+[16:03] us automatically, so it's actually
+[16:04] viewable inside of this chat interface,
+[16:07] and you can see it's kind of building it
+[16:08] live time, and we can click through the
+[16:10] different components here, benchmarks,
+[16:11] all of that. Uh and that's exactly what
+[16:13] I was looking for. Now, we don't need to
+[16:15] wait for all of this to finish. Point
+[16:17] is, what I can do now is I can save all
+[16:18] of this as an agent, and then I'm
+[16:20] actually going to be able to use this
+[16:22] reusably in the future with all of the
+[16:25] skills, contacts, and everything set up.
+[16:27] So, what I'm going to do here is just go
+[16:28] save agent. For the agent, let's call
+[16:31] this, I don't know, researcher or
+[16:34] something like that. We can give it a
+[16:35] description if we want. We can choose
+[16:36] the model, connectors, skills, tools,
+[16:39] and then save this. And if we go to our
+[16:41] agents library now, you can see we have
+[16:43] the researcher agent. And now that this
+[16:45] is here, we can use the agent directly
+[16:47] with all of the configuration done, or
+[16:49] we can actually trigger this from
+[16:51] something like an API or another tool,
+[16:53] which I'm going to quickly show you.
+[16:55] Okay, so I've just got a super simple
+[16:56] JavaScript file here. I'm just using the
+[16:58] TrueForge SDK, which will allow me to
+[17:01] actually connect to the uh Harnessery
+[17:03] that's running on my machine. So, you'll
+[17:05] see it's just very simple code. All I'm
+[17:07] doing is using my localhost port,
+[17:08] saying, "Okay, I want to access the
+[17:10] researcher agent." Telling it to do some
+[17:12] research on Tech With Tim. And now if we
+[17:14] go here, let's just clear and go NPM
+[17:16] start. And what it should do now is
+[17:18] actually trigger this to to run sorry
+[17:21] create a new session and then start
+[17:22] researching Tech With Tim by calling the
+[17:24] different tools and giving us the
+[17:25] response. Point being you can use this
+[17:28] from different ways. You don't have to
+[17:30] use it in the web UI. We can use it now
+[17:32] in our code. We could use it like a
+[17:33] llama right you get the idea and then if
+[17:35] I want I can actually deploy this even
+[17:37] for like my team for example where I
+[17:39] have Docker compose that I'm using or
+[17:41] kubernetes with something like octa SSO
+[17:43] support. Anyways, I'm going to link the
+[17:45] docs below in case you want to do that
+[17:47] but it's very very cool. All right, so
+[17:48] we can see it's spinning up a sub agent
+[17:49] here. I'm not going to wait for all of
+[17:50] this to finish. What I quickly want to
+[17:52] do is just cover a little bit of the
+[17:53] cost angle here because they've actually
+[17:55] released some reports on how their
+[17:57] harness fares compared to something like
+[17:59] Claude managed agents and the quick
+[18:01] thing here is that you can see that it
+[18:02] actually matches the exact same accuracy
+[18:05] as using something like the Opus model.
+[18:07] However, it can be up to 75% cheaper
+[18:09] based on the optimizations that this
+[18:11] specific harness has. So you can see a
+[18:13] true forge ran 30% cheaper than Claude
+[18:15] managed agents on the same model and 75%
+[18:18] cheaper by routing to an open model. So
+[18:20] if you scroll down here for the exact
+[18:22] same task in Claude managed agents with
+[18:23] Opus 4.8 it was 10 million tokens per
+[18:25] run. When we used Opus 4.8 in true forge
+[18:29] again same model it was only 3.8 million
+[18:31] and then when using it with GLM 5.2 we
+[18:33] had 3.7 million tokens but also
+[18:35] significantly cheaper price due to the
+[18:37] price per token right in terms of input
+[18:39] output tokens. Point being the harness
+[18:41] matters a lot and sometimes actually
+[18:42] even more than the specific model that
+[18:44] you're using so make sure you use the
+[18:46] right one. So that's pretty much all
+[18:48] that I want to cover. True forge as I
+[18:50] showed you is completely open source. It
+[18:52] just launched so if you found this
+[18:53] useful the single best way that you can
+[18:55] support these types of projects is to go
+[18:57] and actually star the repo on GitHub.
+[18:59] I'm going to leave the link below in the
+[19:00] description as well as in the pinned
+[19:02] comment and it really helps out all of
+[19:04] these companies are doing this
+[19:05] completely for free you know not
+[19:06] charging you anything you get the idea.
+[19:08] Anyways, that's going to wrap up this
+[19:09] video. Next time someone says the word
+[19:11] agent you will actually know what that
+[19:13] means and the difference between a
+[19:14] harness and a model. If you enjoy this
+[19:16] type of content, leave a like,
+[19:17] subscribe, and I will see you in the
+[19:19] next one.
+[19:21] >> [music]

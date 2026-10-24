@@ -1,0 +1,2805 @@
+[00:00] [música]
+[00:05] [música]
+[00:10] [música]
+[00:17] [música]
+[00:24] [música]
+[00:33] [música]
+[00:41] [música]
+[00:48] [música]
+[00:55] [música]
+[01:01] [música]
+[01:08] [música]
+[01:17] [música]
+[01:25] [música]
+[01:31] [música]
+[01:40] [música]
+[01:45] [música]
+[02:08] [música]
+[02:14] [música]
+[02:27] [música]
+[02:35] [música]
+[02:43] [música]
+[02:48] [música]
+[02:59] [música]
+[03:04] [música]
+[03:13] [música]
+[03:22] [música]
+[03:27] [música]
+[03:32] [música]
+[03:40] [música]
+[03:46] [música]
+[03:51] [música]
+[03:55] [música]
+[04:03] [música]
+[04:18] [música]
+[04:26] [música]
+[04:33] [música]
+[04:40] [música]
+[04:48] [música]
+[04:58] [música]
+[05:05] [música]
+[05:13] [música]
+[05:19] [música]
+[05:25] [música]
+[05:30] [música]
+[05:34] [música]
+[05:41] [música]
+[05:48] [música]
+[05:53] En los últimos años viste de cerca la
+[05:55] evolución de la inteligencia artificial.
+[05:57] al punto de conversar con ella como si
+[05:59] fuera una persona. Le haces una pregunta
+[06:01] y la vida te responde. Le pides un
+[06:03] texto, un correo, un resumen, una imagen
+[06:06] y en segundos recibes todo listo hecho a
+[06:09] tu medida. Eso cambió por completo la
+[06:11] forma en que trabajamos y vivimos. Las
+[06:13] herramientas de IA se fueron volviendo
+[06:15] cada vez más inteligentes, creando
+[06:17] imágenes profesionales, videos
+[06:19] cinematográficos y hasta programando
+[06:22] sitios web y sistemas. Las máquinas que
+[06:24] sí que están generando de forma
+[06:26] audiovisual, lo estamos viendo,
+[06:28] diferentes generativas, o bien me crea
+[06:30] imágenes, audio, música, pero a mí me
+[06:33] parece fascinante porque implica un
+[06:35] periodo de reflexión como cuando
+[06:37] apareció la imprenta o cuando apareció
+[06:39] internet. Pero esto apenas era el
+[06:42] comienzo porque la inteligencia
+[06:43] artificial dejó solo de responder
+[06:45] nuestras preguntas y empezó a actuar de
+[06:47] forma autónoma. Ahí es donde entran los
+[06:50] agentes de IA. pueden conectarse a
+[06:52] distintas herramientas, tomar decisiones
+[06:54] y ejecutar tareas completas solos de
+[06:57] principio a fin.
+[06:58] Si por ejemplo vamos a planificar un
+[07:00] viaje, hoy en día ya estamos
+[07:01] acostumbrados a hacer preguntas a un
+[07:03] asistente conversacional de inteligencia
+[07:04] artificial, ¿qué destino es mejor? ¿Qué
+[07:07] lugares debo visitar en ese destino?
+[07:09] Pero en la evolución de la inteligencia
+[07:11] artificial agéntica, la pregunta es,
+[07:13] ¿quiero viajar al exterior y este agente
+[07:16] me va a hacer todo el proceso detrás? Lo
+[07:19] que antes exigía que enviaras un pront
+[07:21] paso para obtener una nueva respuesta.
+[07:24] Ahora un agente puede hacer la tarea
+[07:25] completa, incluso [música] mientras
+[07:27] duermes.
+[07:46] Y este cambio ya está ocurriendo dentro
+[07:49] del mercado laboral, en todas las áreas
+[07:51] de trabajo, desde la aviación a la
+[07:53] ciberseguridad de la banca y los pagos
+[07:55] al turismo. Empresas de todos los
+[07:57] sectores ya pusieron a trabajar agentes
+[08:00] de IA. Según KPNG, una de las mayores
+[08:03] consultoras del mundo, el número de
+[08:05] grandes empresas que usan agentes de IA
+[08:08] saltó del 11% al 54%
+[08:12] apenas en un año, casi cinco veces más
+[08:15] en solo 12 meses. Y ese número tiende a
+[08:19] aumentar. Solo que hay un detalle, todas
+[08:21] esas empresas necesitan a alguien que
+[08:24] sepa construir esos agentes y todavía
+[08:27] faltan profesionales preparados para eso
+[08:29] y es justamente ese espacio el que puede
+[08:32] ser el tuyo. Imagina construir un agente
+[08:34] que atiende a clientes 24 horas al día,
+[08:36] que organiza tareas, envía correos y
+[08:39] agenda informes completo solo. Este es
+[08:42] el tipo de conocimiento que está en auge
+[08:44] en el mercado y muchos profesionales ya
+[08:47] están convirtiendo [música]
+[08:48] esta habilidad en una nueva fuente de
+[08:50] ingresos, creando soluciones para
+[08:52] empresas y clientes. Según el informe de
+[08:55] 2026 de Upwork, la demanda de quienes
+[08:58] crean agentes e integraciones de IA se
+[09:01] duplicó en las mayores plataformas de
+[09:03] trabajo freelance del mundo en el último
+[09:06] año. Pero para aprovechar una
+[09:07] oportunidad así, ya sea dentro de tu
+[09:10] empresa o para generar ingresos extra
+[09:12] con proyectos independientes, necesitas
+[09:15] la metodología correcta. En Daxus ya
+[09:18] formamos a más de 60,000 estudiantes con
+[09:20] nuestros cursos completos e impactamos a
+[09:23] más de 2 millones de personas en
+[09:25] inversiones gratuitas como esta en los
+[09:27] últimos años. Y en esta inmersión vas a
+[09:29] aprender a crear tus propios agentes de
+[09:32] IA desde cero. Durante los últimos años
+[09:34] aprendimos a usar inteligencia
+[09:36] artificial. Ahora el siguiente paso es
+[09:38] hacer que ella trabaje por nosotros.
+[09:40] Nuestra inmersión empieza ahora.
+[09:59] Hola, hola. ¿Cómo estamos?
+[10:02] ¿Cómo están todos ustedes que nos están
+[10:04] acompañando en esta superclase?
+[10:07] Cuéntenme ahí en el chat. Quiero saber
+[10:11] antes de que arranquemos con esta super
+[10:13] inmersión, ¿desde qué país nos ven?
+[10:16] Quiero que escriban ahí en el chat dónde
+[10:18] se encuentran, en qué ubicación de este
+[10:20] globo terráque, dónde están, desde qué
+[10:22] partes nos ven. Y también voy a darle eh
+[10:25] la bienvenida a nuestra profe Zaira. Más
+[10:28] adelante se las voy a presentar, que nos
+[10:29] va a estar acompañando otras bambalinas
+[10:31] y va a estar leyéndolos a cada uno de
+[10:33] ustedes. Profesay, ¿desde dónde nos ven
+[10:37] hoy?
+[10:38] Buenos.
+[10:40] Por aquí hay un montón de personas de
+[10:42] muchas, muchas partes del mundo. Tenemos
+[10:45] a personas de Guatemala, Argentina,
+[10:48] Colombia, eh México, Chile, Perú,
+[10:51] Panamá, eh no, mejor Ecuador, Colombia,
+[10:55] República Dominicana, mejor dicho, de
+[10:57] todo de todo Latinoamérica. Yo creo que
+[11:00] acá todo Latinoamérica está presente y
+[11:02] también tenemos partes de otros lugares
+[11:05] del mundo, no solo de Latinoamérica,
+[11:06] porque por aquí vi algunas personas de
+[11:08] Europa, Puerto Rico, no hay de todo,
+[11:10] profe Ingrid, acá hay de todo. [risas]
+[11:13] Eso es increíble, me alegra muchísimo y
+[11:16] quiero darles la bienvenida a todos
+[11:18] ustedes. Bienvenidos a esta semana de
+[11:21] inmersión agentes de inteligencia
+[11:22] artificial en la práctica. Vamos a
+[11:24] aprender muchísimo. Hoy tenemos nuestra
+[11:27] primera clase y hoy vamos a aprender a
+[11:30] construir asistentes de inteligencia
+[11:33] artificial desde cero con Gemini Gams y
+[11:35] Cloud Cow. Créanme que esta clase va a
+[11:37] estar fascinante. Vamos a aprender cosas
+[11:39] increíbles. Necesito que todos
+[11:41] aprendamos al mismo nivel. Vamos a ir
+[11:43] paso a paso. No se preocupen aquellos
+[11:44] que dicen, "No, ¿y crees que quizás sé?
+[11:46] Quizás no sé tanto día." No te
+[11:48] preocupes, quédate, quédate aquí s super
+[11:51] atento a todo lo que vamos a aprender.
+[11:54] Tú te estarás preguntando, bueno, ¿quién
+[11:56] es esa persona que me está hablando en
+[11:59] esta noche? Que está allí en esta
+[12:01] pantalla. Quiero presentarme para quien
+[12:03] no me conoce. Mi nombre es Ingrid
+[12:05] Estupiñán. Soy profe aquí en la academia
+[12:08] de Daxus, profe de inteligencia
+[12:10] artificial y de SQL. También como
+[12:12] profesión soy ingeniera de
+[12:13] telecomunicaciones, cuento con un máster
+[12:15] en análisis y visualización de datos
+[12:18] masivos y también acompañado diferentes
+[12:20] empresas liderándolas a través de su
+[12:22] transformación digital y créenme que
+[12:25] este tema de la inteligencia artificial
+[12:27] nos ha permitido hacer increíbles cosas
+[12:29] en cada una de estas empresas que se
+[12:31] quieren transformar. Y adicional me está
+[12:35] acompañando la profe Saira Hurtado. Ella
+[12:38] es experta en Power BI y Excel. También
+[12:42] es profe aquí en la academia de Daxus y
+[12:43] es CEO de Daxus Latam. ¿Quién es Daxus?
+[12:48] Estamos hablando de Daxus, pero ¿quién
+[12:49] es? Nosotros somos una de las escuelas
+[12:52] de análisis de datos y programación de
+[12:55] América Latina, una de las mayores
+[12:57] escuelas. Hemos acompañado y formado a
+[13:00] más de 60,000 alumnos dentro de nuestra
+[13:03] academia con cursos completos y hemos
+[13:05] alcanzado más de 30 países en
+[13:06] Latinoamérica. Ya se dieron cuenta
+[13:08] ustedes, hay personas de muchas partes
+[13:11] aquí. Y adicional hemos acompañado a más
+[13:15] de 2,500 personas en inversiones
+[13:18] gratuitas como esta, como la que tú
+[13:20] estás en esta noche. Somos una marca de
+[13:23] educación reconocida internacionalmente.
+[13:27] Contamos con CED en Brasil, hemos
+[13:29] acompañado diferentes empresas, hemos
+[13:32] estado acompañándolas de la mano y
+[13:34] conociendo cada una de sus necesidades.
+[13:36] Y como consultora también hemos
+[13:37] identificado cuáles son esos pequeños
+[13:40] detalles que necesitan las empresas y
+[13:41] cómo nosotros como expertos, como
+[13:43] personas, nos podemos capacitar para ir
+[13:45] hacia esas necesidades y fortalecer esas
+[13:47] capacidades y skills. Estas empresas nos
+[13:49] han permitido evidenciar cada una de
+[13:51] estas cosas. Te preguntarás, ¿para quién
+[13:54] es este entrenamiento? ¿Para quién es
+[13:55] esta formación? Bueno, quiero decirte,
+[13:58] este entrenamiento es para crear agentes
+[14:01] de generar ingresos extra con proyectos.
+[14:04] si es de pronto tu meta, tu objetivo,
+[14:07] automatizar las tareas repetitivas de mi
+[14:09] trabajo o de tu trabajo y conseguir
+[14:11] quizás un ascenso en el puesto donde tú
+[14:13] te encuentres, adquirir una habilidad
+[14:15] muy demandada para cambiar de rumbo
+[14:18] profesional. Claro que sí, también es
+[14:19] posible. Todo este tema de la
+[14:21] inteligencia artificial nos lo permite
+[14:22] mantenernos actualizados y no quedarnos
+[14:25] atrás con la llegada de agentes de
+[14:27] inteligencia artificial y sobre todo
+[14:29] potenciar nuestra hoja de vida para
+[14:30] destacarnos en procesos de selección.
+[14:32] Algo que es tan indispensable como
+[14:34] decir, "Pucha, esta persona de verdad va
+[14:36] a agregar valor a mi empresa."
+[14:39] Participando de esta inmersión vas a
+[14:42] entender qué son los agentes de día y
+[14:43] cómo aplicarlos en tu día a día. También
+[14:46] crear tu primer agente de día
+[14:47] funcionando, sin necesidad de programar
+[14:49] nada de código. Vamos a aprenderlo aquí
+[14:51] paso a paso. Vas a aprender a llevar tus
+[14:53] agentes de a un nivel mucho más
+[14:56] profesional. vas a aprender muchas cosas
+[14:57] increíbles, descubrir cómo trabajar esta
+[14:59] habilidad o cómo transformar, mejor
+[15:02] dicho, esta habilidad en una nueva
+[15:03] fuente de ingresos y adicional vas a
+[15:05] recibir tu certificado de participación,
+[15:09] que yo sé que a muchos les encanta.
+[15:12] ¿Cómo funciona la inmerción? El día de
+[15:14] hoy es nuestra primera clase, es la
+[15:15] clase número uno. Hoy vamos a ver
+[15:18] asistentes de día desde cero con Cloud
+[15:20] Cower y con Gemina y va a ser una clase
+[15:21] sensacional. La clase del día de mañana
+[15:24] es una clase increíble porque todo lo
+[15:27] que vamos a aprender hoy nos va a
+[15:29] permitir avanzar a un conocimiento mucho
+[15:30] más avanzado mañana. Así que la clase de
+[15:32] mañana no te la puedes perder. Vamos a
+[15:33] crear nuestro primer agente de
+[15:36] inteligencia artificial con N8N y en
+[15:39] nuestra tercera clase vamos a aprender a
+[15:41] automatizar y a llevar este agente a
+[15:42] otro nivel, un nivel mucho más
+[15:43] profesional, viendo también otros
+[15:45] ejemplos. Y la cuarta clase vamos a dar
+[15:48] o vamos a ver tres pasos para convertir
+[15:51] esta habilidad o este agente en ingresos
+[15:53] extra. Está increíble todo lo que vamos
+[15:57] a aprender. Y voy a dar algunas reglas
+[16:00] para el certificado y quiero que me
+[16:01] prestes muchísima atención, por favor,
+[16:03] aquí tu atención. Uno, participar en
+[16:06] vivo todos los días, así como tú estás
+[16:09] hoy acá. Dos, anotar la frase del día,
+[16:11] que la voy a decir en cualquier momento.
+[16:13] En cualquier momento digo la frase del
+[16:15] día, así que tienes que estar muy
+[16:15] pendiente. Tres. Enviaremos el
+[16:18] formulario el día sábado, sábado, a
+[16:20] través de los grupos de WhatsApp y quien
+[16:23] acierte a las cuatro frases va a poder
+[16:25] expedir el certificado sin problema. Así
+[16:28] transparentes somos contigo. Estas son
+[16:30] las reglas. Anótatelas porque más claros
+[16:33] que el agua no podemos ser. Así que
+[16:35] vamos a coordinar. Coordinemos acá.
+[16:37] ¿Quién está supercprometido conmigo para
+[16:40] ir hasta el final? Quiero que te
+[16:43] comprometas porque vamos a llegar clase
+[16:45] 1 2 3 cu todas completitas. Escribe allí
+[16:49] en el chat #ag hasta el final. Profe,
+[16:52] las personas que asistieron hoy están
+[16:55] comprometidas con ellos mismos porque
+[16:56] este es un compromiso contigo. ¿Conmigo?
+[16:58] Sí, claro, porque yo tengo con mucho
+[17:00] amor aquí esto preparado para ti. Pero
+[17:02] tú estás comprometido para aprender.
+[17:04] ¿Qué dicen las personas, profe?
+[17:07] Profe, aquí están supercprometidos todos
+[17:10] y todas están con una energía increíble
+[17:13] y acá todos están con hashtag hasta el
+[17:16] final. Pablo, Nancy, Mary, Luis, Juan,
+[17:18] no, hay un montón de personas, pero lo
+[17:20] más importante que siempre les digo a
+[17:22] todos es no se comprometan con nosotras,
+[17:25] comprométanse con ustedes a llegar hasta
+[17:27] el final. ¿Cuántas veces han comenzado
+[17:29] algo y no lo han terminado?
+[17:30] Cuatro clases que les van a explotar la
+[17:32] cabeza y les van a mostrar todo el
+[17:34] potencial que tienen. Vale la pena
+[17:35] quedarse
+[17:36] así, profe. Cosas increíbles vamos a
+[17:38] aprender en esta noche. Me encanta.
+[17:41] Listo, compromiso hecho. Vamos a
+[17:43] arrancar con toda y sigamos coordinando.
+[17:46] Estamos coordinando. Recuerda que vas a
+[17:48] recibir los materiales. Todo lo que yo
+[17:50] te voy a mostrar, te voy a enseñar, lo
+[17:52] vas a recibir una vez termine la clase.
+[17:55] ¿Por dónde? a través de los grupos de
+[17:57] WhatsApp, por eso es tan importante que
+[17:58] estés en ellos. Sigue adelante. Quiero
+[18:00] que me prestes mucha atención porque la
+[18:03] cantidad de información que yo voy a
+[18:05] compartir contigo es tan grande que si
+[18:07] te pones a ejecutar al mismo tiempo que
+[18:08] yo, te vas a perder. Entonces, no quiero
+[18:10] que pase eso. Quiero que me prestes
+[18:12] atención y luego vas a poder repetir la
+[18:14] clase porque va a estar disponible hasta
+[18:16] el día viernes. La duración de esta
+[18:17] clase es de aproximadamente 1 hora y 45
+[18:21] minutos. Por eso vamos a aprovechar al
+[18:23] máximo este tiempo, el recurso tan
+[18:26] importante que es el tiempo para que
+[18:27] puedas aprender muchas cosas increíbles.
+[18:30] Y adicional tengo una sorpresa. Hoy
+[18:33] tengo un regalo preparado para quienes
+[18:35] estén presentes en vivo en esta clase,
+[18:38] es decir, para aquellas personas que se
+[18:40] comprometieron conmigo a ir hasta el
+[18:43] final, ¿vale? Tengo una sorpresa. Así
+[18:45] que muy muy atentos y vamos a iniciar.
+[18:51] Ahora sí. Ya dimos las reglas, ya
+[18:53] dijimos lo que teníamos que decir y
+[18:56] vamos a arrancar con toda esta primera
+[18:58] clase. Recuerden, el enfoque de esta
+[19:01] inmersión es agentes de inteligencia
+[19:04] artificial. Pero antes de que nosotros
+[19:06] comencemos a construir agentes, yo
+[19:08] necesito centrar unas bases. Yo necesito
+[19:10] establecer un terreno firme en donde tú
+[19:14] adquieras unos conocimientos para que
+[19:16] podamos avanzar hasta este tema de
+[19:18] agentes. Necesito que tengamos claros
+[19:21] algunos conceptos que son super
+[19:23] importantes y por eso es que quiero que
+[19:25] anotes. Ya tienes tu libreta, ya tienes
+[19:27] tu lápiz, tu tabla, tu bloque de notas
+[19:30] donde tú anotes. Vamos a contextualizar
+[19:32] primero qué es la inteligencia
+[19:36] artificial,
+[19:38] porque sí escuchamos mucho este término
+[19:40] por aquí, este término por allá, pero
+[19:42] ¿qué es realmente la inteligencia
+[19:43] artificial? Quiero que entiendas la
+[19:44] inteligencia artificial como un
+[19:46] asistente inteligente que aprende con un
+[19:49] gran volumen de información, con un gran
+[19:53] volumen de datos, mucha, mucha, mucha
+[19:55] data y que usa ese conocimiento para
+[19:58] apoyarte en diferentes tareas. Es muy
+[20:01] sencillo la descripción. Quiero que te
+[20:03] quedes con esta descripción de que es un
+[20:05] agente de un asist una inteligencia
+[20:08] artificial. Perdóname. Pero también la
+[20:11] IA no solamente entiende información. La
+[20:13] inteligencia artificial también nos
+[20:15] puede ayudar a generar nuevo contenido a
+[20:17] partir de instrucciones o los famosos
+[20:20] prompts, esas instrucciones o
+[20:22] solicitudes que yo le hago a la
+[20:24] inteligencia artificial. Si nosotros
+[20:26] pasamos un poco a un término más técnico
+[20:29] para ver cómo ha evolucionado esto a
+[20:31] través de los años, podemos entender a
+[20:34] la inteligencia artificial como IA
+[20:36] generativa. ¿Listo? La inteligencia
+[20:38] artificial también la podemos llamar
+[20:40] como inteligencia artificial generativa,
+[20:43] que como su nombre lo indica, genera
+[20:45] contenido a partir de una instrucción,
+[20:47] de ese prom que yo le doy. Y aquí salen
+[20:50] a relucir esas herramientas de
+[20:51] inteligencia artificial que quizás tú
+[20:53] has escuchado y si no las has escuchado
+[20:55] no pasa absolutamente nada. Quédate,
+[20:57] quédate. Gemini, Clot, eh Chat GPT,
+[21:03] Grock, muchas. Hay miles y miles de
+[21:05] ejemplos de herramientas de inteligencia
+[21:07] artificial que te puedo estar
+[21:09] mencionando y algunas te las voy a
+[21:10] mostrar más adelante. Quiero que
+[21:13] comprendamos también un poquito que esto
+[21:14] empezó a finales del 2022 y cada año,
+[21:19] cada vez que pasa el tiempo, esta
+[21:22] herramienta de inteligencia artificial
+[21:23] se vuelve mucho más avanzada. esta
+[21:26] herramienta de inteligencia artificial
+[21:27] generativa evoluciona, aprende demasiado
+[21:30] rápido. Entonces, después de esto,
+[21:32] después de este concepto de IA
+[21:34] generativa, a continuación nos acompañan
+[21:37] los asistentes de IA. Es un peldaño más
+[21:39] arriba, si ves, es un escalón más de
+[21:41] conocimiento, de aprendizaje. ¿Y qué es
+[21:43] este asistente de inteligencia
+[21:45] artificial?
+[21:46] Un asistente de inteligencia artificial,
+[21:48] quiero que lo entiendas de esta manera,
+[21:50] es unir la IA generativa con
+[21:54] conocimiento tuyo, con una configuración
+[21:57] para una finalidad de la específica, es
+[22:00] decir, contexto más IA generativa igual
+[22:03] a asistente de inteligencia artificial.
+[22:06] tú unes todo ese conocimiento, todo ese
+[22:08] entrenamiento de datos para que un
+[22:10] asistente te responda en base a tu
+[22:12] conocimiento o incluso te ayude en base
+[22:15] a lo que tú ya sabes. Incluso combine
+[22:17] ese conocimiento y esa habilidad para
+[22:19] que sea entrenada y te ayude en tareas
+[22:22] específicas, que pueda responder cosas
+[22:24] específicas que tú necesites. ¿Dónde veo
+[22:27] esto, Ingrid? Atención al cliente,
+[22:30] recursos humanos, ventas, soporte
+[22:32] técnico. Hay demasiadas áreas. La
+[22:35] inteligencia artificial puede adaptarse
+[22:38] a cada una de las áreas donde tú te
+[22:39] encuentres. Así que esto va a ser
+[22:41] transversal. El conocimiento que voy a
+[22:43] compartir contigo esta noche y esta
+[22:44] semana es transversal para que lo
+[22:46] apliques a cualquier área. Y en este
+[22:49] nivel es importante entender que todavía
+[22:51] yo necesito enviar una instrucción, que
+[22:54] yo todavía necesito enviar un comando a
+[22:57] la inteligencia artificial para que me
+[22:59] genere una respuesta. Ahora, después de
+[23:02] la era de asistentes de inteligencia
+[23:04] artificial, viene un concepto muy
+[23:06] interesante que es los agentes de
+[23:08] inteligencia artificial, donde tú puedes
+[23:12] calibrarlos para que ellos decidan el
+[23:15] paso a paso, ejecuten acciones
+[23:17] utilizando herramientas y conocimiento y
+[23:19] te den un resultado. Es decir, Ingrid,
+[23:21] ya no tengo que accionar, yo ya no tengo
+[23:24] una respuesta y yo tengo que hacer la
+[23:25] tarea. No, un agente puede hacer la
+[23:28] tarea por ti. Una gente puede entregar y
+[23:30] ejecutar esas acciones por ti. Es decir,
+[23:33] él ya no va a necesitar que yo esté
+[23:34] enviando comandos o promps cada rato,
+[23:36] no, él te entrega la solución. ¿Dónde
+[23:38] veo esto, Ingrid? Lo veo en
+[23:40] clasificación, por ejemplo, de leads o
+[23:42] de clientes, auditorías financieras,
+[23:45] gestión de entrenamientos operativos,
+[23:47] incluso solución de reclamaciones, eh
+[23:50] auditorías. Hay muchas, muchas áreas
+[23:53] donde tú puedes incluir, implementar,
+[23:57] crear agentes de inteligencia
+[24:00] artificial. Y esto es realmente la
+[24:03] evolución de los últimos años que es
+[24:05] importante que tú tengas este concepto
+[24:07] es fundamental. Necesitamos saber de
+[24:08] dónde nace, de dónde viene. Y aquí una
+[24:11] característica muy muy detallada de
+[24:14] ellos es que se diferencian por su nivel
+[24:17] de autonomía. Ya lo vimos, entre más
+[24:21] grande, más evolución, más autónomo es.
+[24:25] Y ese es eso, mejor dicho, es una
+[24:27] característica fundamental y muy
+[24:29] importante. Pero hay otra cosa demasiado
+[24:34] importante que nosotros también tenemos
+[24:36] que aprender y es donde muchas personas
+[24:39] como tú, como yo, incluso cuando
+[24:40] empezamos a utilizar esas herramientas
+[24:42] de inteligencia artificial, cometimos
+[24:43] errores y es la comunicación con las
+[24:47] herramientas de inteligencia artificial,
+[24:49] ¿vale? En todos estos escenarios
+[24:51] necesitas saber cómo comunicarte con la
+[24:54] IA.
+[24:55] Es fundamental incluso para la vida.
+[24:57] Cuando nos comunicamos de manera
+[24:58] adecuada, todo fluye. Cuando te
+[25:01] comunicas de manera asertiva, todo
+[25:03] fluye. Todo funciona bien. Cuando te
+[25:05] comunicas con tu personal de lo que
+[25:07] necesitas, todo fluye. Por eso la
+[25:09] comunicación es tan importante para todo
+[25:12] esto, para construir asistentes,
+[25:14] agentes, incluso interactuar con la
+[25:17] generativa, necesitamos saber conversar.
+[25:19] Y esto nos va a permitir o esta base nos
+[25:22] va a permitir construir agentes
+[25:24] asistentes muy muy robustos, bien
+[25:27] calibrados, que te respondan de manera
+[25:29] adecuada, que te respondan lo que es.
+[25:31] Entonces, necesito saber comunicarme con
+[25:33] la para obtener mejores resultados. Así
+[25:36] es. Por eso es que nosotros creamos un
+[25:39] método que te enseña a crear comandos y
+[25:41] calibrar agentes de forma precisa.
+[25:44] Necesito toda tu atención. Esta va a ser
+[25:47] nuestra base, nuestra base de
+[25:49] conocimiento para poder crear esos
+[25:51] agentes profesionales que vamos a crear
+[25:53] a lo largo de esta inmersión. Por eso es
+[25:56] que empezamos por acá. Tú dices, "No,
+[25:58] profe Ingri, pero es que yo ya sé
+[25:59] comunicarme." Okay, okay, pero hoy vas a
+[26:02] aprender algo nuevo. Hoy te vas a llevar
+[26:04] una manera nueva de comunicarte con las
+[26:06] herramientas de inteligencia artificial.
+[26:07] Y es que, miren, ¿quién no ha
+[26:10] interactuado con la guía, quien ha
+[26:12] interactuado con alguna herramienta,
+[26:13] cualquiera, cualquier herramienta de
+[26:14] inteligencia artificial? ¿Y no les pasó
+[26:17] alguna vez que dijeron, "Oh, no, esta
+[26:19] respuesta que me está dando la IA, no,
+[26:22] esa respuesta no es buena. La no
+[26:24] funciona, eso de la inteligencia
+[26:25] artificial, eso va a pasar mañana y eso
+[26:27] no va a funcionar." No, eso no. Eso para
+[26:30] mí no es. ¿Será que solo nos pasó a
+[26:32] nosotras, profes? ¿Será que solamente
+[26:34] nos pasó cuando salió el boom de chat
+[26:37] GPT? Wow. La inteligencia artificial y
+[26:40] todos lo probamos. ¿Será que eso nos
+[26:42] pasó a nosotros? ¿Qué dice el chat? ¿Sí
+[26:44] no? Sí, no. ¿Qué dicen? Solo nos pasaban
+[26:47] nosotras. ¿Cómo está el chat,
+[26:48] profe? Pues bueno, primero a nosotros
+[26:50] nos pasó un montón, pero acá hay varios
+[26:53] que sí me pasó. Aún me pasa.
+[26:57] O sea, a todos nos pasó. No, [risas]
+[27:01] me encanta que varios están Sí, sí, sí,
+[27:02] sí, sí. Es verdad. No, sí, profe, es que
+[27:05] sí nos pasa a todos.
+[27:06] Pasa, pasa, pasa.
+[27:08] Ahora, imagínense si nosotros tenemos
+[27:10] problemas para comunicarnos con otro ser
+[27:12] humano a veces. Ahora, ¿cómo va a ser
+[27:14] con una inteligencia artificial? Por eso
+[27:16] es que tú estás aquí. Y es que, mira,
+[27:19] quiero mostrarte una cosa y quiero que
+[27:21] imagines lo siguiente. Voy a abrir aquí
+[27:22] una herramienta de inteligencia
+[27:24] artificial, claramente, porque vamos a
+[27:25] practicar, vamos a practicar acá. Y hoy
+[27:29] voy a utilizar esta herramienta que es
+[27:32] clot.ai,
+[27:34] ¿vale? Vamos a utilizar esta herramienta
+[27:35] que ahorita, hoy en día, chicos, es una
+[27:37] de las herramientas de inteligencia
+[27:38] artificial que está wow. Boom. es la lo
+[27:43] que todos hablan, la mejor herramienta.
+[27:45] Vamos a probarla, pero quiero que se
+[27:47] fijen de esto. Si muchas personas dicen
+[27:49] que es una buena herramienta, ¿qué pasa?
+[27:52] Nosotros solemos escribir así. Mira, por
+[27:54] ejemplo, quiero que pienses en esto.
+[27:57] Te acaban de llamar para esa entrevista
+[28:00] de trabajo por la cual has soñado. Te
+[28:03] acaban de llamar para esa entrevista de
+[28:05] trabajo a la cual aplicaste hace incluso
+[28:06] dos meses, porque sabemos que a veces
+[28:08] los procesos de reclutación son
+[28:09] demorados. o la que aplicaste hace una
+[28:12] semana, te llamaron hoy y te dijeron,
+[28:14] "Mira, Ingrid, necesito que el día de
+[28:17] mañana te presentes en la oficina porque
+[28:18] te vamos a hacer la entrevista mañana."
+[28:21] Okay. Listo. Entonces, yo, ¿qué hago?
+[28:22] Voy a ir a mi herramienta de
+[28:23] inteligencia artificial. Aquí estoy en
+[28:25] la versión gratuita. Voy a mostrarte
+[28:26] algunos ejemplos y voy a escribir acá.
+[28:29] Necesito
+[28:30] prepararme.
+[28:32] Prepararme, ¿cierto? para una entrevista
+[28:37] de trabajo.
+[28:40] Dame algunos consejos. Consejos. Vamos a
+[28:44] escribir así. Listo. Necesito prepararme
+[28:47] para una entrevista de trabajo. Dame
+[28:49] algunos consejos. Voy a enviar esto así.
+[28:50] Vale,
+[28:52] de esta manera es como muchos de
+[28:54] nosotros utilizamos la herramienta de
+[28:55] inteligencia artificial, una herramienta
+[28:57] que de verdad es tan potente y qué pasa
+[29:00] que ahí es cuando vienen los comentarios
+[29:01] de, "No, la inteligencia artificial no
+[29:02] sirve para nada. No, esa inteligencia
+[29:04] artificial me da algo tan genérico que
+[29:06] ah eso no me sirve para mi necesidad." O
+[29:09] incluso estamos utilizando la guía como
+[29:12] Google, el cual es un error muy grande,
+[29:15] ¿vale? esta herramienta se puede
+[29:17] aprovechar de una manera increíble.
+[29:20] Pero, ¿qué pasa acá? Me da una
+[29:21] respuesta. Claro, la inteligencia
+[29:22] artificial siempre te va a dar
+[29:24] respuesta, tenlo por seguro, siempre. Y
+[29:26] mira, listo, prepárate para hablar eh de
+[29:29] impacto o no de tareas. Aquí ella nos
+[29:31] conoce un poco, entonces por eso dice
+[29:32] que hicimos un dashboard, SQL. Okay,
+[29:36] aquí investiga el banco. ¿Cuál banco,
+[29:39] no le estoy diciendo cuál empresa, qué
+[29:42] tipo de trabajo, el puesto. La respuesta
+[29:45] es buena, sí, pero es demasiado
+[29:48] genérica.
+[29:50] Aquí puede que ella me haya contestado
+[29:51] con algo de lo que yo trabajo con ella a
+[29:54] diario porque me conoce un poco, pero no
+[29:56] es lo suficientemente buena para mí.
+[29:58] Quiero que te notes esto. Ahí donde
+[30:00] estás tomando tu nota, el resultado de
+[30:03] la inteligencia artificial es
+[30:05] directamente proporcional a la manera en
+[30:08] la que tú te comunicas con ella. ¿Vale?
+[30:10] Eso es super importante. Ahora, ¿qué
+[30:13] pasa si yo, por ejemplo, mira, tengo
+[30:15] esta respuesta, pero voy a abrir otro
+[30:17] chat? Voy a ir aquí, mira, abrí mi barra
+[30:20] lateral y aquí tengo esta sección que
+[30:21] dice nuevo. ¿Qué pasa si yo vengo acá,
+[30:24] hago clic, ¿cierto? un nuevo chat, un
+[30:26] chat completamente diferente. Aquí tengo
+[30:29] un pro mucho más robusto. ¿Y qué pasa si
+[30:31] yo le doy esta información? Ah, mira, va
+[30:34] a indagar, preparación de entrevista
+[30:36] para análisis de dato bancario. Okay, ya
+[30:39] le estoy dando mucha más información.
+[30:41] Tengo un prom, una ruta estructurada, un
+[30:44] prom con mucho más detalle donde puedo
+[30:46] empezar a hablar con él de manera
+[30:48] acertada. Ahora, si yo tengo cómo hacer
+[30:52] preguntas o cómo prepararme para esta
+[30:55] entrevista, mira, antes de empezar aquí
+[30:58] con conozc Bueno, eso es como más
+[30:59] información o más detalle que me pide,
+[31:01] pero mira, plan para 5 días, ¿okay? Yo
+[31:03] podría decirle, "No, mira, necesito la
+[31:04] entrevista, es para mañana, para ya,
+[31:06] listo, está perfecto." Pero entonces me
+[31:08] da un enfoque. Mira, historia, SQL, que
+[31:13] Power BI, en dónde me tengo que enfocar,
+[31:15] en dónde tengo que llevar mi foco para
+[31:17] poder prepararme para esta entrevista.
+[31:19] Aquí incluso me dice temas para repasar
+[31:23] por prioridad, KPIs financieros, SQL,
+[31:26] Power BI, nivel, calidad, 10 preguntas
+[31:30] con respuestas sugeridas.
+[31:32] ya sabe a dónde voy a aplicar. Tengo un
+[31:36] plan de preparación, tengo un simulacro
+[31:38] de preguntas el cual puedo estudiar
+[31:41] aquí, incluso me sugiero una respuesta
+[31:43] para ello. ¿Será que yo tengo ahora una
+[31:46] respuesta mucho más completa, un camino
+[31:48] mucho más sencillo con el cual yo me
+[31:50] puedo preparar para acertar de manera eh
+[31:53] más asertiva, valga la redundancia, a
+[31:55] esas preguntas de la entrevista? Mira,
+[31:57] tengo acá incluso me da código SQL el
+[32:00] cual yo puedo estudiar y mirar. Mira, si
+[32:02] aquí está seleccionando una tabla,
+[32:05] haciendo una agrupación, seleccionando
+[32:07] unas tablas en específico. Ah, okay.
+[32:10] Mira, aquí yo puedo estudiar entonces de
+[32:12] manera acertada, ya puedo vivir y
+[32:15] enfocarme en algo que me va a permitir
+[32:18] fortalecer esto. ¿Ustedes saben cuál es
+[32:21] la diferencia entre el primer prom que
+[32:23] nosotros hicimos y el segundo prom que
+[32:27] nosotros colocamos?
+[32:29] Chicos, la estructura es la estructura
+[32:33] en la cual nosotros nos comunicamos.
+[32:37] ¿Ustedes están de acuerdo conmigo que si
+[32:39] yo coloco una estructura mucho más
+[32:41] robusta, la respuesta va a ser mejor? Si
+[32:44] tengo una metodología, un paso a paso,
+[32:46] coloco algo bien estructurado, mucho más
+[32:48] robusto, el resultado cambia por
+[32:50] completo. Quiero que coloques ahí, ¿sí o
+[32:52] no? ¿Están de acuerdo conmigo? Es que
+[32:54] esto es increíble. Ya tengo algo en lo
+[32:57] cual me puedo apalancar.
+[32:59] Es por eso que en la clase del día de
+[33:02] hoy vengo a enseñarles el método ideal.
+[33:07] Este, chicos, es un método que creamos
+[33:09] aquí en Daxus para que tú puedas
+[33:12] comunicarte con cualquier herramienta de
+[33:13] inteligencia artificial, con cualquier
+[33:15] herramienta y puedas comunicarte de tal
+[33:18] manera que puedas tener resultados mucho
+[33:21] mejores con cualquiera, puedas construir
+[33:24] promps que generen buenos resultados. Y
+[33:28] esto es tan importante que hace parte de
+[33:31] las bases. De nuevo, la comunicación,
+[33:33] cómo nos comunicamos. es la base con la
+[33:35] cual nosotros vamos a aprender a
+[33:36] construir asistentes y agentes de
+[33:39] inteligencia artificial mucho, mucho más
+[33:42] robustos. Así que quiero saber si están
+[33:45] preparados. Coloquen ahí en el chat.
+[33:46] Quiero saber si están preparadísimos
+[33:48] para todo lo que vamos a aprender,
+[33:49] listos con sus notas para anotar. Y
+[33:53] recuerden que tenemos un regalo especial
+[33:56] para quien se quede con nosotros hasta
+[33:58] el final. Así que anótate, anótate todo
+[34:02] lo que te voy a mostrar en esta noche.
+[34:05] ¿Listo? Sigamos. Vamos a ver aquí el
+[34:08] acrónimo, porque esto es un acrónimio
+[34:10] con que está compuesto por diferentes
+[34:12] palabras. Voy a explicarte el método
+[34:14] ideal porque a mí me encanta mostrarte
+[34:16] cómo tú puedes llevar esto a tu vida, a
+[34:18] tu área. Yo quiero enseñarte, anótate
+[34:20] allí. Método ideal está compuesto por I
+[34:24] de intención.
+[34:26] Cuando tú quieras comunicarte con la
+[34:28] herramienta de inteligencia artificial,
+[34:29] tú puedes responder a esta pregunta.
+[34:31] ¿Qué quieres lograr? ¿Cuál es tu
+[34:32] objetivo? ¿Cuál es el objetivo de Ingrid
+[34:35] al comunicarse con esta herramienta de
+[34:37] inteligencia artificial? Tu objetivo,
+[34:39] ¿no? El objetivo de la herramienta de
+[34:40] no. Tú qué quieres tú qué necesitas
+[34:43] intención. Primero de de ¿qué? De
+[34:47] detalles. ¿Qué información se debe
+[34:50] incluir? ¿Qué detalles yo necesito darle
+[34:53] a herramienta a la herramienta de
+[34:54] inteligencia artificial para que ella
+[34:56] entienda hacia dónde quiero
+[34:57] direccionarla? La herramienta de ella
+[35:00] todavía no le mentes o hasta hoy no lo
+[35:02] hace. Es increíble, pero no lo hace.
+[35:04] Entonces, yo necesito saber comunicarme
+[35:06] de manera adecuada.
+[35:08] ¿Qué detalles necesito darle? Eh,
+[35:11] ejemplos, ¿hay algún modelo de respuesta
+[35:14] que se pueda usar? ¿Será que yo puedo
+[35:16] pasarle un ejemplo de quizás eh una
+[35:20] respuesta que a mí me gusta, a mí me
+[35:21] gusta que me respondan en bullets, en
+[35:23] párrafos, en líneas? ¿Cómo quiero que me
+[35:25] respondan? ¿Cuáles son posibles ejemplos
+[35:28] o modelos de respuesta que yo le puedo
+[35:29] dar a la IA? A, de acción. ¿Qué debe
+[35:34] hacer la inteligencia artificial? Y esta
+[35:37] acción es extremadamente importante.
+[35:39] Ponle ahí un asterisco en tus notas.
+[35:41] Acción importantísimo.
+[35:43] ¿Por qué? Porque la acción ahí sí viene
+[35:46] la asignación de tarea la ¿Qué hace?
+[35:50] ¿Qué debe hacer la inteligencia
+[35:51] artificial por mí para ayudarme a
+[35:53] alcanzar esa intención? Y L de límite,
+[35:56] ¿hay alguna restricción o formato
+[35:58] específico? ¿Será que hay un límite o
+[36:00] unos parámetros de donde la inteligencia
+[36:02] artificial no debería salirse? Respétame
+[36:05] esto, háblame en este tono, eh, tantas
+[36:07] palabras, ¿hasta quién me voy a dirigir?
+[36:10] ¿Cuáles son esos límites que yo puedo
+[36:11] establecer con la herramienta de
+[36:12] inteligencia artificial? Es
+[36:14] superimportante. ¿Vale? Entonces,
+[36:16] nuestro método ideal y vamos a trabajar
+[36:18] con esta estructura que yo te digo acá
+[36:20] es sensacional y te va a permitir tener
+[36:23] resultados muy muy profesionales y
+[36:25] robustos. ¿Se acuerdan del prom que
+[36:27] coloqué ahorita en clot? ¿Se acuerdan
+[36:29] que lo pasé muy rápido? Quizás es este y
+[36:33] quiero que mires que tiene exactamente
+[36:35] la estructura
+[36:37] de nuestro método ideal. ¿Qué pasa?
+[36:39] Tenemos más detalles, tenemos una
+[36:41] organización de la información, sabemos
+[36:44] en dónde insertar la información y sobre
+[36:46] todo a qué preguntas responder. Tengo
+[36:49] entonces acá que quiero prepararme para
+[36:50] una entrevista del área de análisis de
+[36:53] datos, el detalle, cuánta experiencia
+[36:55] tengo, ¿verdad? ¿Cuáles son esos
+[36:57] proyectos? Power BI, SQL. Entonces, sabe
+[37:00] que he trabajado en algunos proyectos
+[37:01] que eso era lo que me preguntaba Cloud,
+[37:03] "Vale, muéstrame cuál es." me pedía más
+[37:05] información incluso y eso está
+[37:06] excelente. Es perfecto. Mira, la vacante
+[37:09] es para uno de los bancos más grandes de
+[37:10] América Latina. Wow, el de mis sueños,
+[37:13] dirán por ahí algunos, "Sí, yo quiero
+[37:14] ingresar allí. Yo quiero entrar allá."
+[37:16] Ejemplos, ¿recuerdas cuáles son esos
+[37:18] ejemplos? Necesito darle mucha más
+[37:21] información. La acción, la tarea
+[37:24] adecuada que tiene que hacer la
+[37:25] herramienta de inteligencia artificial.
+[37:27] ¿Qué pasa acá? Nosotros ponemos todo
+[37:29] nuestro conocimiento, toda esa
+[37:31] información que nosotros tenemos acá y
+[37:33] se la damos, la pasamos como contexto,
+[37:35] como necesidad y de nuevo es transversal
+[37:39] para todas las áreas, para absolutamente
+[37:42] todas. Y fíjate la diferencia. Coloco mi
+[37:45] experiencia, todo lo que sé, para que la
+[37:47] herramienta me entienda mucho mejor.
+[37:50] Ingrid, me toma más tiempo. Sí, pero tu
+[37:51] respuesta va a ser muchísimo mejor. y
+[37:53] tengo que estructurar todo eso, sí, pero
+[37:55] va a depender también de tu necesidad,
+[37:57] de cuánta información necesitas para la
+[37:58] herramienta de inteligencia artificial.
+[38:00] Por eso vamos a estructurar otro
+[38:02] ejemplo. Quiero mostrarte un ejemplo con
+[38:04] una estructura también como esta, pero
+[38:08] para que tú entiendas que esto es
+[38:10] transversal para cualquier área, que tú
+[38:12] lo puedes aplicar desde la parte
+[38:14] operativa, estratégica,
+[38:17] todo, todo puedes aplicar. Entonces para
+[38:21] ello voy a volver a utilizar por acá,
+[38:23] voy a buscar entre mis herramientas, voy
+[38:26] a volver a utilizar aquí nuestra
+[38:27] herramienta de clot, ¿vale? ¿Qué es lo
+[38:29] que voy a hacer? Voy a entrar a un nuevo
+[38:31] chat, listo, para tener una nueva
+[38:33] conversación y vamos a hacer lo
+[38:36] siguiente. Quiero que pienses en este
+[38:38] contexto, ¿listo? Piensa en esto. ¿Quién
+[38:41] aquí quizás
+[38:44] ha firmado algún contrato? ¿Quién aquí
+[38:49] ha dicho shingri? [resoplido] Es que a
+[38:51] mí incluso la semana pasada me tocó
+[38:53] firmar un contrato y por eso quiero
+[38:55] contarles alguitos o algunos detalles,
+[38:57] mejor dicho. ¿Quién aquí ha firmado
+[38:59] algún contrato alguna vez? Quiero que
+[39:00] escriba allí. ¿Quién ha pasado por esa
+[39:02] situación? Pónganla bien en el chat. Sí,
+[39:04] profe, yo ya he hecho tareas de adultos.
+[39:06] A mí ya me ha tocado. Sí. Okay. ¿Qué
+[39:09] será? Bueno, entonces, ¿qué podemos
+[39:13] hacer?
+[39:14] Quiero que pienses en lo siguiente. Si
+[39:16] nos ha pasado claramente, voy a colocar
+[39:19] y voy a mostrarles acá un contrato.
+[39:22] Mira, este es un contrato que tengo de
+[39:23] ejemplo, que les he traído a ustedes,
+[39:26] que tiene una estructura muy muy
+[39:29] parecida a la de un contrato que
+[39:30] nosotros encontramos. Este caso en
+[39:32] específico es para alquilar un
+[39:34] condominio o un apartamento, un lugar.
+[39:37] Teador, inmueble, cuando finaliza la
+[39:39] actividad, tiene cláusulas incluso. Y si
+[39:41] yo te soy muy muy sincera, yo no
+[39:44] entiendo eh completamente todas estas
+[39:47] cláusulas. ¿Por qué? Porque yo no soy
+[39:48] abogada, yo soy ingeniera de
+[39:50] telecomunicaciones.
+[39:52] Entonces, ¿qué pasa cuando a mí me llega
+[39:54] este contrato o cuando nos llega este
+[39:56] tipo de contratos? ¿Qué es lo que
+[39:57] hacemos nosotros usualmente? Lo
+[39:58] revisamos y decimos, "Uy, no, esto es
+[40:01] mucha información que no entiendo. Esto
+[40:02] es información muy técnica para mí
+[40:04] porque no soy del área, ¿cierto? ¿Y qué
+[40:06] es lo que hacemos? Entonces, yo subo el
+[40:08] contrato acá, ¿cierto? Mira, lo cargo
+[40:10] aquí como documento. Es el mismo
+[40:11] contrato que te acabo de mostrar. Y
+[40:14] usualmente lo que hacemos es decirle,
+[40:16] analiza este contrato. ¿Cierto? A mí me
+[40:20] pasó, yo lo hice en mis inicios cuando
+[40:23] estaba esto nuevo. Pero, ¿qué pasa?
+[40:25] Nosotros hoy estamos aquí para aprender
+[40:27] a comunicarnos con estas herramientas de
+[40:29] manera adecuada, para aprender a
+[40:31] comunicarnos de una manera más ágil y
+[40:33] tener resultados mucho más robustos y
+[40:35] potentes. Así que vamos a hacer lo
+[40:38] siguiente. Ahora quiero que pensemos en
+[40:41] escribir nuestro método ideal. Esto ya
+[40:43] no lo vamos a usar. Esto no, esto.
+[40:45] Adiós. Voy a abrir aquí un nuevo
+[40:47] documento. Listo. Y solamente estoy
+[40:50] abriendo este Word. Quiero que lo
+[40:51] entiendas acá. Ponme mucha atención.
+[40:54] Solo estoy abriendo este Word porque si
+[40:55] yo lo escribo allí se va a ver muy
+[40:56] pequeñito y de pronto no lo vamos a
+[40:58] entender completamente. Entonces voy a
+[41:01] ir a es escribiendo, mejor dicho, cada
+[41:03] una de las cosas que voy a estructurar.
+[41:06] Método ideal. Ideal. Mira que lo puse
+[41:08] como el acrónimo para completarlo,
+[41:10] ¿cierto? ¿Cuál es [resoplido] lo primero
+[41:12] o qué es lo primero que tenemos que
+[41:13] responder? ¿Recuerdas? Intención,
+[41:16] ¿cierto? ¿Cuál es mi intención? ¿Cuál es
+[41:18] la intención con la que yo estoy
+[41:20] viniendo acá a esta herramienta de
+[41:22] inteligencia artificial? Bueno, voy a
+[41:24] colocar aquí mi intención. Aquí lo tengo
+[41:28] preparado. Y mi intención es, necesito
+[41:30] firmar un contrato de alquiler con
+[41:32] urgencia. A mí el apartamento, si yo no
+[41:35] firmo este contrato, me lo quitan y es
+[41:37] el apartamento de mis sueños. Y se los
+[41:39] digo por experiencia, Dios mío, ahorita
+[41:42] el tema inmobiliario es una locura, pero
+[41:44] yo necesito firmar este contrato. Yo
+[41:46] necesito firmarlo ya porque si no el
+[41:48] apartamento me lo quitan. Okay, listo.
+[41:50] Esa es mi urgencia, mi intención. ¿Qué
+[41:52] sigue? Detalle, ¿cierto? Ahora en
+[41:56] detalle voy a estructurar entonces cuál
+[41:57] es el detalle que yo necesito. Mira,
+[42:00] vamos paso a paso. Aquí incluso puedo
+[42:01] ponerle negrita si quieres. Veamos el
+[42:04] siguiente. Estoy mudándome a un nuevo
+[42:06] apartamento y ya recibí el contrato de
+[42:08] alquiler de la inmobiliaria, pero como
+[42:09] no soy abogado, no tengo conocimiento de
+[42:11] todos los detalles y riesgos de firmar
+[42:13] ese contrato. Yo no quiero que el día de
+[42:15] mañana me digan acá, "¿No leíste la
+[42:17] letra pequeña?" Eso estaba en el
+[42:19] contrato. Ah, pucha. Bueno, si fue error
+[42:21] mío porque yo lo firmé, se supone que yo
+[42:23] doy por hecho que lo leí, ¿vale? No, eso
+[42:25] no lo vamos a saltar, eso no va a pasar
+[42:27] con nosotros. Ejemplo, el siguiente.
+[42:29] Mira, voy acá. Voy a hacerle un poquito
+[42:31] de zoom si quiere. ¿Listo? Ejemplo.
+[42:34] Entonces, en ejemplo vamos a colocar lo
+[42:36] siguiente.
+[42:38] Explica el formato en puntos dividiendo
+[42:41] por temas y riesgos. Algo que yo pueda
+[42:44] entender, ¿cierto? algo que yo pueda e
+[42:48] analizar, comprender muchísimo mejor. Lo
+[42:51] siguiente, ¿qué es? Acción.
+[42:53] ¿Listo? ¿Cuál es esa acción? Entonces
+[42:56] vamos a indicarle a la inteligencia
+[42:58] artificial qué es lo que debe hacer.
+[43:00] ¿Recuerdas que es la acción? Es la tarea
+[43:03] en la que ella me va a ayudar con mi
+[43:04] intención. Entonces, aquí tengo.
+[43:08] Analiza el contrato enviado verificando
+[43:11] posibilidades de mejoras para evitar
+[43:13] posibles problemas futuros. Señala
+[43:15] posibles modificaciones en cláusulas
+[43:17] abusivas. Recuerda, aquí vamos a leer
+[43:20] absolutamente todo. Entonces, ya tengo
+[43:22] aquí mi acción. Límite, ¿recuerdas?
+[43:26] Límite es el último pasito de nuestra y
+[43:29] nuestro método ideal. ¿Cuál es el
+[43:31] límite? Vamos a indicarle acá.
+[43:35] No te preocupes si
+[43:37] eh no vas al mismo ritmo, recuerda que
+[43:40] todo este material lo vas a recibir
+[43:41] cuando termine la clase. Entonces, tú
+[43:43] tranquilo, nosotros nos aseguramos de
+[43:45] ello. Evita utilizar términos complejos
+[43:47] y jergas jurídicas en tu respuesta. Mm,
+[43:50] ¿por qué? Porque te acabo de mencionar,
+[43:51] yo no soy abogada. Yo no tengo todo ese
+[43:53] conocimiento que tienen los abogados que
+[43:55] aquí son unos duros en aprenderse todas
+[43:57] esas leyes y artículos. Dios mío.
+[44:00] Entonces yo no vale, voy a tomar todo mi
+[44:04] prom,
+[44:05] detalle, ejemplo, acción y límite.
+[44:07] Control C. Sí, solamente te lo estaba
+[44:10] mostrando acá para que lo vieras
+[44:11] muchísimo con más claridad. Y me lo voy
+[44:13] a llevar acá. Mira, lo pego acá y lo
+[44:15] envío. Ah, okay.
+[44:19] Entonces, quizás tú dices, "No, Ingrid."
+[44:22] Y entonces los abogados, "¿Qué pasa con
+[44:25] la información personal que le acabas de
+[44:26] dar a la inteligencia artificial? ¿Loes?
+[44:29] Tú simplemente copias un párrafo o le
+[44:31] pasas la hoja en donde está la
+[44:32] información que tú quieres analizar.
+[44:34] Usualmente los contratos en su parte
+[44:36] inicial es donde traen la información
+[44:38] confidencial. Esa parte no la subes.
+[44:40] Seguridad de la información. Entonces tú
+[44:42] no subes información. Incluso me pasó,
+[44:45] Ingrid, si yo no tengo un abogado, si mi
+[44:47] abogado se fue de vacaciones, si es que
+[44:50] el abogado en este momento está con
+[44:52] otros casos y no me puede responder ya,
+[44:54] pero yo lo necesito firmar. ¿Cierto?
+[44:56] ¿Qué pasa entonces? Yo puedo apalancarme
+[45:00] de él incluso para validar si hay
+[45:03] cláusulas abusivas o incluso si hay
+[45:04] algún error de digitación. Porque miren
+[45:07] las inmobiliarias, ¿cuántos contratos no
+[45:09] envían al día o a la semana? Eso es un
+[45:12] jurgo. O sea, eso es un montón de
+[45:14] contratos. Y yo sé que algunos de
+[45:17] ustedes estarán preguntando, "Profe
+[45:18] Ingrid, ¿y el rol? El rol está implícito
+[45:20] ahí. A veces incluso nosotros cometemos
+[45:23] el error de darle eroles que no
+[45:24] corresponden, pero si nosotros tenemos
+[45:26] una estructura adecuada, cree en mí,
+[45:28] cree en mí que te estoy dando una
+[45:29] estructura demasiado poderosa, él va a
+[45:33] entender cuál es el rol que necesita. él
+[45:35] va a entender cómo me va a ayudar de
+[45:38] acuerdo a la intención y a la acción que
+[45:39] yo le estoy dando o que le estoy
+[45:41] solicitando. Entonces, volvamos al
+[45:43] contrato que te digo, necesariamente
+[45:45] mirando letra pequeña, quizás alguna
+[45:47] persona o a las inmobiliarias que llenan
+[45:50] muchos contratos semanalmente se les fue
+[45:52] un dato erróneo o incluso a mí me pasó
+[45:55] en el contrato que firmé la semana
+[45:56] pasada me pusieron un parqueadero que no
+[45:57] era. Entonces, yo le dije, "Mira, el
+[45:59] parqueadero es otro que no me dijiste,
+[46:01] entonces no es mi número." para todos
+[46:03] ese tipo de cosas podemos corregir. Y
+[46:04] aquí ya me lo dio, mira, me dice, "Lo
+[46:07] leí completo, puntos importantes antes
+[46:09] de firmar cuáles son los problemas de eh
+[46:12] el documento, dinero y pagos de costo.
+[46:15] Multas Jesucristo, ¿cómo así que multas
+[46:17] del 10% por pago tardío?
+[46:20] Okay, tengo que ponerle lupa. Entrega y
+[46:24] devolución. Aquí es donde más se pierde
+[46:26] plata. Okay, yo no quiero perder plata
+[46:28] con esto. El apartamento me encanta,
+[46:29] pero pues tampoco, ¿verdad? Recibe el
+[46:32] apartamento en perfecto estado, lo
+[46:33] devuelves con pintura nueva, perfectos
+[46:35] funcionamientos. Okay, tengo [resoplido]
+[46:36] que revisar esto. Sanes, el punto más
+[46:39] abusivo en una de las cláusulas.
+[46:42] Cualquier incumplimiento, incluso menor,
+[46:45] mascota no permitida. U, un clavo en la
+[46:48] pared, no va a poder colgar mis mis
+[46:50] cuadros. Entonces, todo me ayuda a
+[46:54] identificarlo. El rol del abogado, de
+[46:57] quien redacta el contrato, no va a
+[46:58] desaparecer, se va a transformar.
+[47:01] Entonces yo el día de mañana llego y le
+[47:02] digo a mi abogado, "Oye, mira, yo revisé
+[47:04] el contrato porque sabía que estabas un
+[47:05] poquito ocupado, pero mira, encontré
+[47:06] esto." El abogado te dice, "U, sí,
+[47:08] Ingri, gracias. Mira, sí es así, es así.
+[47:10] Podemos hacerlo asá ta. Vamos a ir
+[47:12] validando, investigando y demás."
+[47:14] Entonces, eso lo puedo hacer. Entonces,
+[47:15] ya tengo un análisis y puedo entonces
+[47:19] ahora incluso aquí hacer una solicitud.
+[47:21] Puede decirle ahora necesito
+[47:25] enviar
+[47:26] un correo electrónico
+[47:30] para la inmo
+[47:33] inmobiliaria
+[47:35] para que no me quede mal escrito.
+[47:37] Redacta el texto
+[47:40] sugiriendo las modificaciones
+[47:43] mencionadas, ¿cierto? mencionadas
+[47:47] anteriormente. Anteriormente,
+[47:50] escríbelo
+[47:52] con tono
+[47:55] simpático y amigable. Claro, yo necesito
+[47:58] entrar a conciliar, yo necesito entrar a
+[48:00] a validar si podemos llegar a una
+[48:02] negociación con esas cláusulas que están
+[48:04] como un poco extrañas. Y mira, me
+[48:07] redacta entonces acá el contrato,
+[48:09] nombre, muchas gracias, la versión
+[48:12] final, los certificados, los ajustes, en
+[48:15] cuáles en en cuáles cláusulas yo
+[48:17] necesito ajustes. Mira, los fiadores,
+[48:20] uso del inmueble, eh ciudad del del
+[48:23] fuero. Okay, eso está en una cláusula
+[48:26] extraña. Y tiene todo. Algo super
+[48:28] importante acá es esto.
+[48:32] Si la inteligencia artificial te hace el
+[48:34] 80% del trabajo, el 20% de trabajo te
+[48:38] corresponde a ti y ese 20% de trabajo
+[48:41] está direccionado a el criterio que tú
+[48:44] le das a la herramienta de inteligencia
+[48:46] artificial. Yo no voy a pegar y enviar
+[48:48] esto que pasa muchas veces, pero como tú
+[48:51] eres un profesional diferenciado que
+[48:52] está aquí aprendiendo, no te va a pasar.
+[48:54] Tú lees, revisas y reemplazas la
+[48:57] información. Yo no voy a enviar a
+[48:59] Corchete tu nombre, no voy a poner
+[49:01] Ingresarán, mi teléfono de WhatsApp y mi
+[49:03] información y lo que yo necesito colocar
+[49:05] acá. Mm. Okay. Ahora tengo una manera en
+[49:11] la que yo me puedo comunicar de manera
+[49:12] adecuada con estas herramientas de
+[49:14] inteligencia artificial y determinar un
+[49:17] resultado mucho mejor. Ah, bueno, okay.
+[49:20] Mira, acá ya puedo mirar, revisar,
+[49:22] enviar mi correo electrónico. Entonces,
+[49:24] con todo esto y tengo un método con el
+[49:28] cual yo puedo pensar y aplicarlo en
+[49:30] cualquier área, en cualquier trabajo.
+[49:32] ¿Estás de acuerdo conmigo? Acá todo,
+[49:35] absolutamente en cualquier área, puedes
+[49:37] aplicarlo. Vimos dos ejemplos, pero lo
+[49:39] puedes aplicar en donde tú estés. Ya
+[49:41] aprendimos a cómo comunicarnos con las
+[49:43] herramientas de inteligencia artificial.
+[49:44] Tenemos nuestro método ideal y yo espero
+[49:45] que tú te lo hayas anotado muy juicioso.
+[49:48] ¿Vale? Ahora estamos listos para dar el
+[49:51] próximo paso, que es aprender a
+[49:54] construir asistentes de inteligencia
+[49:58] artificial, ¿vale? Ahora, y el día de
+[50:01] hoy lo que quiero es que tú utilices la
+[50:05] inteligencia artificial de mejor manera.
+[50:08] Ya no la vas a utilizar de manera
+[50:09] générica. Ya no vas a decir, "Ay, mira,
+[50:11] ¿cuál es la receta?" Y no sé qué, no.
+[50:13] Ahora tú vas a implementarlo en tus
+[50:15] procesos, tú vas a implementarlo en tu
+[50:18] diario, tú vas a implementarlo en las
+[50:19] tareas que tú haces.
+[50:22] Todo lo que te voy a enseñar en estas
+[50:23] clases, quiero que tú digas, esto que me
+[50:26] está enseñando Ingrid, yo lo puedo
+[50:28] aplicar en esta cosa que tengo o en esta
+[50:30] tarea que tengo o en este proyecto que
+[50:32] tengo. Puede ser un proyecto, puede ser
+[50:34] algo que lo necesitas urgente ya, pero
+[50:36] quiero que lo visiones, quiero abrir tu
+[50:40] mente, tu espectro de conocimiento y que
+[50:42] puedas decir, pucha, esto lo puedo
+[50:45] aplicar aquí, esto lo puedo llevar a
+[50:48] este escenario. Y es que la inteligencia
+[50:50] artificial, chicos, tiene conocimiento
+[50:52] generativo, pero cuando tú le colocas el
+[50:54] conocimiento de tu empresa, tu
+[50:56] experiencia, lo que tú sabes, el
+[50:58] conocimiento que está acá, la te puede
+[51:00] ayudar a hacer increíbles cosas, te
+[51:03] puede ayudar a hacer cosas fabulosas.
+[51:07] Y quiero que miremos lo siguiente.
+[51:10] Vamos a ir otro ejemplo. Listo, vamos
+[51:12] avanzando acá.
+[51:14] Vamos a pasar a los asistentes de IA.
+[51:17] Anótatelo ahí. Título grande, asistentes
+[51:19] de Voy a abrir otra herramienta de
+[51:20] inteligencia artificial
+[51:22] y como yo te dije, vamos a explorar
+[51:24] diferentes herramientas y eso es lo más
+[51:25] fabuloso de esta aula, porque tú no te
+[51:27] vas a casar con una herramienta, vas a
+[51:28] ver el potencial de diferentes y tú
+[51:30] dices, "M, me gusta más esta, me voy por
+[51:32] esta." Tú tienes el poder, tú tienes la
+[51:34] última palabra. Vamos a utilizar esta
+[51:36] herramienta que se llama Gemini, ¿vale?
+[51:38] Y la URL con la que tú vas a poder
+[51:41] acceder es gemini.google.com.
+[51:43] Esta herramienta es la IA, la la
+[51:46] inteligencia artificial de Google,
+[51:48] ¿vale? Atentos. De Google y Google
+[51:51] dentro de todo su ecosistema
+[51:53] disponibiliza
+[51:55] esta herramienta de inteligencia
+[51:56] artificial para interactuar con ella.
+[51:57] también es muy muy muy poderosa. Y
+[52:01] piensa en esto,
+[52:03] si yo quisiera, por ejemplo, obtener
+[52:05] información, información que es de mi
+[52:07] empresa, información que solo está
+[52:11] dentro de mi empresa y yo pregunto por
+[52:13] acá, llegó alguien que quiere preguntar
+[52:16] o consultar esta información. Dice,
+[52:18] "¿Cuántas
+[52:20] personas se graduaron
+[52:23] en marzo del 2026? ¿Qué pasa si yo
+[52:28] pregunto esto así? Laudaron en marzo.
+[52:31] Mira, [carraspeo]
+[52:32] algo que acabo de pasar y que pasó
+[52:33] demasiado rápido.
+[52:36] Estaba buscando en la web. ¿Te acuerdas
+[52:38] que te dije que la herramienta de
+[52:39] inteligencia artificial siempre te va a
+[52:40] dar una respuesta? Así va a ser. ¿Y qué
+[52:42] pasó acá? ¿Te refieres a la universidad,
+[52:45] colegio, país, programa de educación? ¿A
+[52:47] qué?
+[52:49] ¿De dónde quieres saber la cantidad de
+[52:51] estudiantes? Y aquí claramente eh busca
+[52:53] información genérica de la web, internet
+[52:55] y demás.
+[52:57] Pero, ¿qué pasa si yo logro crear,
+[53:00] cierto, o construir un asistente
+[53:05] que me responda a preguntas específicas
+[53:07] de mi organización, de mi área de
+[53:11] estudiantes, por ejemplo, un asistente
+[53:13] de customers access? ¿Qué pasa si yo
+[53:15] logro construir eso? Y le pregunto acá,
+[53:17] por ejemplo, voy a decirle, ¿cuántos
+[53:21] alumnos?
+[53:22] Alumnos,
+[53:24] alumnos. Vamos a escribirlo bien.
+[53:27] Alumnos tiene actualmente
+[53:32] Daxus Latam, ¿cierto? Vamos a preguntar
+[53:36] esto. Yo quiero saber, este es un
+[53:39] asistente que nosotros hemos calibrado
+[53:41] con conocimiento de la empresa,
+[53:43] conocimiento que nosotros tenemos dentro
+[53:46] de la organización, que todos tienen
+[53:48] acceso a él, no. solamente le voy a dar
+[53:50] acceso a las personas que yo necesite,
+[53:52] que es pública la información, no es
+[53:53] información de la empresa. Voy a
+[53:55] preguntar otra acá. Aquí la tengo ya
+[53:58] mapeada. Por ejemplo, ¿cuántas personas
+[54:00] se graduaron en marzo del 2026? Son
+[54:02] consultas que yo puedo hacer a mi
+[54:04] asistente que tiene el conocimiento
+[54:07] adecuado y está entrenado para que me
+[54:10] responda estas preguntas. Ah, mira, aquí
+[54:11] me dice, "En marzo del 2026 se grabaron
+[54:14] eh 530 73 [carraspeo] personas. ¿Quieres
+[54:17] saber la distribución por máster? Mm. Es
+[54:20] decir, que puedo consultar más
+[54:22] información, es decir, que yo puedo
+[54:24] hacer más preguntas. ¿Por qué? Porque él
+[54:26] tiene todo el conocimiento que yo ya le
+[54:29] he debo otorgado. Ah, okay. Es decir,
+[54:31] que si llega otra persona a la que yo
+[54:33] necesité entrenar y necesité consultar,
+[54:35] ¿lo puede hacer directamente acá? Sí, lo
+[54:37] puede hacer directamente ahí. Y nosotros
+[54:39] podemos preguntarle, por ejemplo, como
+[54:41] si fuera un compañero. Podemos
+[54:43] preguntarle como si fuera mi persona que
+[54:46] está a cargo de esta área y no necesito
+[54:49] esperar a que ella me responda, sino que
+[54:50] la gente me carga la información. Piensa
+[54:53] que aquí en DAXOS nosotros tenemos
+[54:55] muchos procesos. Lo podemos aplicar a
+[54:58] ventas, administración, soporte, dudas,
+[55:03] muchas, muchas áreas. Si es por eso que
+[55:06] yo quiero que tú pienses en dónde lo voy
+[55:07] a aplicar hoy, dónde voy a construir
+[55:09] este asistente que Ingrid me va a
+[55:11] enseñar a construir para que pueda
+[55:12] entrenarlo y que me logre responder a
+[55:14] preguntas personalizadas.
+[55:17] ¿Listo? Así que vamos a aplicar todo
+[55:21] este conocimiento, vamos a ver cómo
+[55:24] aplicar este conocimiento en la creación
+[55:26] de asistentes de inteligencia
+[55:28] artificial, porque nosotros ya
+[55:30] aprendimos nuestro método para
+[55:32] comunicarnos de manera eficiente. Así
+[55:34] que vamos a la práctica. Vamos a
+[55:36] construir un asistente a partir de un
+[55:38] contexto. Aquí en Daxus Zlatan nos
+[55:41] encanta traer proyectos aplicables donde
+[55:44] tú puedes entender qué es lo que estamos
+[55:46] haciendo y visionar hacia dónde puedes
+[55:48] llevar esa ese conocimiento hacia la
+[55:50] práctica. Así que te voy a enseñar a
+[55:52] hacerlo desde cero, a construir incluso
+[55:54] un asistente como que le acabo de
+[55:56] mostrar. Vamos a hacer eso juntos porque
+[55:59] muchas veces explican cómo es o qué
+[56:01] hace, pero no cómo lo aplicas. ¿Vale?
+[56:03] Nosotros aquí te vamos a enseñar y por
+[56:07] eso he traído aquí un escenario del cual
+[56:10] vamos a hablar y es la creación de un
+[56:11] asistente inteligente para una
+[56:13] cafetería. Quiero que te coloques ese
+[56:15] sombrero. A mí me encanta decirle a mis
+[56:17] estudiantes, nosotros nos encontramos
+[56:19] con diferentes roles o sombreros en
+[56:21] nuestra vida cotidiana y ahora vamos a
+[56:23] ser constructores o vamos a construir un
+[56:26] asistente inteligente para una
+[56:29] cafetería. Vamos a leer este contexto.
+[56:31] ¿Qué dice acá? Una cafetería necesita
+[56:33] consolidar sus procesos e información
+[56:36] principal de funcionamiento. ¿Okay?
+[56:39] Necesitamos crear un asistente para que
+[56:41] los integrantes puedan consultar y
+[56:42] resolver dudas rápidamente.
+[56:45] Mm. Okay. Necesito un lugar o crear un
+[56:49] asistente donde yo pueda tomar toda la
+[56:51] guía generativa y todo el conocimiento
+[56:53] de la empresa y unirlo para crear un
+[56:56] asistente inteligente que resuelva estas
+[56:57] dudas. Ese es nuestro reto. Esto es lo
+[57:00] que vamos a construir en esta clase. Así
+[57:03] que voy a volver a mi herramienta,
+[57:05] ¿cierto? Vamos a explorar Gemini. Vamos
+[57:07] a explorar esta [carraspeo] super
+[57:08] herramienta y voy a ir acá a nuevo. Este
+[57:11] es el chat normal que nosotros podemos
+[57:13] ver dentro de Gemini. Y aquí, ojo, no
+[57:17] quiero que estés ejecutando conmigo, no
+[57:20] quiero ver preguntas en el chat de cómo
+[57:22] hice, dónde hice. Te lo voy a explicar
+[57:24] para que tú luego puedas hacerlo a tu
+[57:27] ritmo. ¿Listo? Hoy vas a notar todo y
+[57:29] vas a aprender muchas cosas
+[57:30] interesantes.
+[57:32] Vamos a construir una GEM o una gema,
+[57:35] como la llama Gemini. ¿Qué pasa? Yo aquí
+[57:40] en mi panel lateral, como ya la he
+[57:41] utilizado, a mí me aparece acá. Mira,
+[57:43] Jems, a mí me aparece aquí, pero si tú
+[57:48] tienes una cuenta y esta cuenta es
+[57:49] gratuita para quien está preguntando, lo
+[57:51] puedes hacer gratis, gratis. ¿Quién no
+[57:54] la ha utilizado? Quizás no le aparece
+[57:55] ahí. Entonces, lo que va a hacer es
+[57:57] venir aquí a la ruedita de configuración
+[57:58] y mira que acá está la Gem. Mírala, acá
+[58:01] está aquí. Entonces, vas a poder
+[58:03] encontrarlo acá. Configuración y gema.
+[58:05] Listo. Ahí lo vas a poder encontrar.
+[58:06] ¿Qué es lo que voy a hacer? Voy a dar
+[58:08] clic acá. en GEM. Y fíjate que acá yo
+[58:11] voy a tener un panel administrador y voy
+[58:13] a poder construir mis gemas. ¿Listo?
+[58:16] ¿Cómo lo hago? Vamos a ir pasito a
+[58:19] pasito. Listo. Vamos a ir construyéndolo
+[58:21] paso a paso. Quizás para el que pregunte
+[58:24] por qué está ejecutando al mismo tiempo
+[58:26] que nosotros. Ingrid, pero hay un aviso
+[58:27] ahí un poco extraño. No te preocupes por
+[58:29] ese aviso. Las herramientas de
+[58:31] inteligencia artificial evolucionan
+[58:32] todos los días. Absolutamente todos los
+[58:34] días hay una nueva actualización en
+[58:36] estas herramientas. Y es importante que
+[58:38] tú como profesional diferenciado sepas
+[58:40] adaptarte. La adaptabilidad es tan
+[58:42] importante, chicos. Y la inteligencia
+[58:44] artificial nos la ha enseñado, así sea
+[58:46] como a trancas y mochas o a la fuerza,
+[58:50] pero nos ha enseñado que nosotros
+[58:52] podemos adaptarnos a estas herramientas
+[58:53] de una manera tan ágil y tan rápida que
+[58:55] lo que yo te voy a enseñar el día de
+[58:56] hoy, tú lo vas a poder aplicar incluso
+[58:58] en otras herramientas que también
+[59:00] disponibilizan esos asistentes.
+[59:01] Entonces, quiero que prestes muchísima
+[59:03] atención porque el el método o el
+[59:05] proceso va a ser exactamente igual se va
+[59:07] a aparecer muchísimo en cuanto a su
+[59:08] interfaz. Así que vamos a ello. Voy a
+[59:11] darle clic acá. Mira, tengo este que es
+[59:13] nueva GIM, es este botoncito azul que me
+[59:16] aparece. Voy a darle clic en este botón
+[59:19] y fíjate que él me disponibiliza un
+[59:21] panel donde yo puedo ingresar
+[59:23] información. ¿Qué es lo que vamos a
+[59:25] hacer? Contestar a cada una de estas
+[59:26] preguntas. Nosotros vamos a tomar toda
+[59:29] esa información que nosotros tenemos en
+[59:32] la empresa y la vamos a colocar acá. Eso
+[59:34] es lo que vamos a hacer. ¿Listo? Vamos
+[59:36] paso a paso. Voy a darle un nombre.
+[59:39] ¿Cómo puedo yo o qué nombre puedo darle
+[59:42] a este asistente? ¿Recuerdas nuestro
+[59:43] caso? Necesitamos crear un asistente de
+[59:45] inteligencia artificial que me responda
+[59:47] las dudas de estas personas que están
+[59:49] trabajando dentro de mi empresa, mi
+[59:51] cafetería.
+[59:53] Un nombre, voy a colocar acá.
+[59:56] Asistente
+[59:58] tierra
+[01:00:00] café. Este es el nombre de mi asistente,
+[01:00:04] literal asistente, que sea un nombre
+[01:00:07] diciente, un nombre que me diga qué es
+[01:00:08] lo que me va a ayudar a esta gema.
+[01:00:11] Descripción. Entonces, voy a colocar
+[01:00:12] aquí una descripción. Empleados,
+[01:00:16] tierra café, ¿cierto? Esta es una guía
+[01:00:21] para que consultes
+[01:00:24] las buenas prácticas
+[01:00:27] prácticas y resuelvas
+[01:00:30] resuelvas
+[01:00:32] todas las dudas o tus dudas
+[01:00:36] en relación a nuestro
+[01:00:40] o nuestros servicios. Mm, Ingrid. Es
+[01:00:43] decir, que yo puedo crear asistentes
+[01:00:45] personalizados con contexto de mi
+[01:00:47] organización para que resuelva preguntas
+[01:00:49] rápidas. Sí, eso es lo que estoy
+[01:00:51] haciendo. Ingres, si solo lo quiero para
+[01:00:52] mí, también lo puedes hacer. Si tú eres
+[01:00:55] una persona que está buscando entre 1000
+[01:00:57] y 1000 documentos, información todos los
+[01:00:59] días, lo puedes hacer para ti, para
+[01:01:01] facilitar incluso tu trabajo operativo
+[01:01:02] diario. Lo puedes hacer, lo puedes
+[01:01:04] aplicar. ¿Vale? Ahora, aquí, mira que
+[01:01:08] tenemos una sección de instrucciones. ¿A
+[01:01:11] qué se les parece esta sección de
+[01:01:12] instrucciones? Vale. Y recuerden acá
+[01:01:15] nosotros no estamos hablando solo con un
+[01:01:16] chat. El chat ya lo vimos, la generativa
+[01:01:19] ya la vimos, no estamos hablando con el
+[01:01:22] chat, estamos creando un asistente desde
+[01:01:25] cero y la manera en la que hablamos con
+[01:01:27] la inteligencia artificial va a
+[01:01:29] determinar el resultado. Recuérdalo
+[01:01:30] siempre. Anótatelo ahí. Un agente desde
+[01:01:33] cero, paso a paso. Instrucciones.
+[01:01:36] ¿Cuáles van a ser esas instrucciones que
+[01:01:38] nosotros vamos a dar? ¿Con qué? Con
+[01:01:39] nuestro método ideal. Yo sé. Nosotros de
+[01:01:43] estas clases salimos tatuándonos el
+[01:01:45] método ideal porque es demasiado
+[01:01:47] importante y muy muy bueno. Voy a
+[01:01:50] mostrarte de nuevo aquí en un documento
+[01:01:53] Word el prom de instrucción que voy a
+[01:01:56] colocar que también tiene nuestro método
+[01:01:58] ideal. Ingrid, ¿por qué necesito hacerlo
+[01:02:00] siempre en el Word? No, solo te lo estoy
+[01:02:02] mostrando para que veas completa la
+[01:02:04] estructura. ¿Listo? Solamente a temas
+[01:02:06] prácticos. ¿Qué tengo? Intención. Crea
+[01:02:08] un agente especializado en entrenamiento
+[01:02:10] de personal de atención al cliente para
+[01:02:11] tierra café. garantizando que el equipo
+[01:02:13] comprenda y aplique los estándares de
+[01:02:15] servicio, la cultura organizacional y
+[01:02:16] los procedimientos internos de la
+[01:02:17] cafetería. ¿Okay?
+[01:02:19] Esa es mi intención. ¿Listo? Eso es lo
+[01:02:22] que yo voy a hacer. Recuerda, estamos
+[01:02:24] creando gemas, gems, estamos creando un
+[01:02:27] asistente con esta herramienta que
+[01:02:30] disponibiliza Yemina y que tú también
+[01:02:31] vas a poder hacer el día de mañana sin
+[01:02:34] ningún problema, ¿vale? Y es gratis para
+[01:02:37] que tú lo anotes ahí también. Detalles.
+[01:02:40] Entonces, yo le doy detalles de mi
+[01:02:41] entrenamiento, estándares, valores,
+[01:02:43] procedimientos internos, buenas
+[01:02:44] prácticas, cómo manejar quejas,
+[01:02:45] ejemplos. La respuestas deben ser claras
+[01:02:48] y objetivas. Yo no necesito que le pases
+[01:02:50] el libro de 50,000 hojas al mesero para
+[01:02:54] que luego de una hora de leerlo le dé
+[01:02:56] una respuesta a mi cliente. No, necesito
+[01:02:57] que seas concreto, que seas claro.
+[01:03:00] Acción. Responde dudas, simule
+[01:03:02] situaciones reales y refuerce buenas
+[01:03:04] prácticas de atención. Perfecto,
+[01:03:06] límites. Y la gente debe responder solo
+[01:03:08] sobre el entrenamiento y esto es
+[01:03:09] demasiado importante, demasiado
+[01:03:12] importante. La información proporcionada
+[01:03:14] debe estar alineada con los documentos
+[01:03:15] internos de la empresa. Listo. Perfecto.
+[01:03:17] El tono debe ser acogedor, motivador y
+[01:03:20] educativo. ¿Listo? Sé directo en tus
+[01:03:23] respuestas. importante porque yo
+[01:03:24] necesito que mi ser o mi eh persona que
+[01:03:28] esté a cargo consultando esta
+[01:03:29] información entienda la la data que le
+[01:03:32] estoy dando y no cite esa información
+[01:03:34] como para no ver las fuentes. Voy a
+[01:03:36] tomar todo el prom. Mira, control C. Eso
+[01:03:38] es lo que estoy haciendo. Estoy copiando
+[01:03:40] la información. Recuerda que esto lo vas
+[01:03:42] a recibir en los materiales, no te
+[01:03:43] preocupes. Y voy a ir a instrucciones.
+[01:03:46] Mira acá. Instrucciones. Voy a pegar
+[01:03:49] acá. Voy a poner todo el pro. Mira, es
+[01:03:52] el mismo. Intención, detalle, ejemplo,
+[01:03:56] acción, límite, el mismo. Listo,
+[01:03:58] [carraspeo] ya lo coloqué acá. Si te das
+[01:04:01] cuenta, yo tengo dos vistas o dos
+[01:04:03] visualizaciones. ¿Qué son? Nombre,
+[01:04:06] perdón, asistente y una vista previa. Es
+[01:04:09] que me confundí porque acá dice vista
+[01:04:11] previa, pero aquí tengo una vista
+[01:04:13] previa. Incr esta vista previa. Esa
+[01:04:15] vista previa es donde yo voy a poder
+[01:04:17] calibrar a mi agente o mejor dicho más
+[01:04:21] que calibrar, probar
+[01:04:24] pruebas, test, testear. Eso es demasiado
+[01:04:28] importante también anótatelo ahí.
+[01:04:30] Siempre testear a los agentes,
+[01:04:32] absolutamente siempre. ¿Por qué? ¿Tú
+[01:04:35] recuerdas que las herramientas de
+[01:04:37] inteligencia artificial fueron
+[01:04:38] entrenadas con datos? Adivina de quién
+[01:04:40] son esos datos. de tú, de ti, míos, de
+[01:04:44] todos los humanos que disponibilizaron
+[01:04:47] la data para entrenarlos. Es decir, que
+[01:04:49] puede cometer errores. Por eso
+[01:04:51] necesitamos calibrar, por eso
+[01:04:52] necesitamos testear. Entonces, aquí voy
+[01:04:54] a hacerle una pregunta con esta
+[01:04:56] información que ya le he dado y voy a
+[01:04:57] decirle, por ejemplo, ¿cuál es tu rol?
+[01:05:01] Vamos a preguntar acá. Y aquí él va a
+[01:05:03] consultar la información. Y aquí para
+[01:05:05] aquellas personas que decían, "Ingri,
+[01:05:07] ¿por qué no definimos el rol dentro de
+[01:05:08] nuestro método ideal?"
+[01:05:10] Recuerda, está ahí implícito. Si yo no
+[01:05:12] le estoy diciendo quizás sé un
+[01:05:14] asistente, ta ta ta
+[01:05:16] un rol, no tengo una letra para el rol,
+[01:05:18] está implícito. Y mira, ya saben, soy
+[01:05:20] asistente de Tierracafé, un agente
+[01:05:22] especializado en entrenar y guiar al
+[01:05:24] personal de atención al cliente de la
+[01:05:25] cafetería. Mi objetivo es asegurarme de
+[01:05:27] que cada miembro del equipo comprenda y
+[01:05:29] refleje nuestra identidad, cultura y
+[01:05:31] altos estándares de servicio. Eso es
+[01:05:33] increíble. Es decir, que yo puedo crear
+[01:05:35] un asistente para que atienda o para que
+[01:05:38] estandarice los procesos si, por
+[01:05:40] ejemplo, voy a tener franquicias. Si por
+[01:05:42] ejemplo quiero que montar o crear o
+[01:05:46] establecer una empresa o una cafetería
+[01:05:49] como estas, no sé, en Argentina o en
+[01:05:51] México donde tú estás, puedo hacerlo y
+[01:05:54] que si a Say se le ocurre tomarse un
+[01:05:57] café aquí en Colombia, la tiendan de la
+[01:05:59] misma manera que en la sede de
+[01:06:02] Argentina, que en la sede de México. Eso
+[01:06:05] es lo que yo quiero. Listo, mira, ya
+[01:06:07] estoy probando. Perfecto.
+[01:06:09] Voy testeando mi asistente aquí. Vamos a
+[01:06:14] seguir. Mira que aquí tengo otra
+[01:06:16] herramienta que me parece excelente y
+[01:06:18] dice conocimiento.
+[01:06:20] Mm. Es decir, que si yo tengo
+[01:06:24] documentados mis procesos, que esto
+[01:06:26] también es superimportante, anótatelo
+[01:06:28] allí. Si eres empresa, emprendedor, si
+[01:06:32] incluso estás dentro de un área en tu
+[01:06:35] organización, no eres el sí o no pasa
+[01:06:37] nada, haces parte de un equipo,
+[01:06:39] documenta tus procesos absolutamente
+[01:06:43] siempre. Muchas veces nos confiamos de
+[01:06:45] que toda la información está acá, pero
+[01:06:47] si no sé, el día de mañana alguien
+[01:06:49] quiere salir de la empresa, eh crecer en
+[01:06:52] su carrera profesional, se lleva todo el
+[01:06:54] conocimiento acá porque no documentó los
+[01:06:57] procesos. Y cuando tú quieres crear
+[01:07:00] asistentes o agentes de inteligencia
+[01:07:02] artificial demasiado increíbles,
+[01:07:05] robustos y profesionales, necesitas
+[01:07:07] pasar la información y esa información
+[01:07:09] está documentada. Debe estar
+[01:07:10] documentada, es super importante.
+[01:07:12] Entonces, yo tengo aquí un botoncito de
+[01:07:14] más, mira, y yo tengo diferentes fuentes
+[01:07:17] o diferentes herramientas de donde puedo
+[01:07:19] agregar estas fuentes de conocimiento.
+[01:07:21] ¿Vale? Yo puedo agregarlo acá. ¿Cómo lo
+[01:07:24] hago? Entonces, mira, yo puedo subir
+[01:07:26] desde mi archivo, agregar desde mi
+[01:07:28] OneDrive. Yo puedo, por ejemplo, acá
+[01:07:30] subir desde el archivo, que es lo que
+[01:07:31] voy a hacer, y quiero mostrarte los
+[01:07:32] documentos para que tú no digas, "No,
+[01:07:34] Ingrid, es que ese documento no es, es
+[01:07:36] que ese documento es de otra empresa."
+[01:07:38] No, mira, nosotros establecimos
+[01:07:40] documentos que son de tierra café, o
+[01:07:42] sea, es información de mi empresa, no es
+[01:07:44] información inventada, no es información
+[01:07:45] de que me saqué de otra organización y
+[01:07:47] de la es de la cafetería X, no es de la
+[01:07:50] empresa. Quiero que tú coloques ahí en
+[01:07:52] el chat si estás entendiendo la
+[01:07:56] magnitud
+[01:07:58] de poder crear asistentes para poder
+[01:08:03] establecer procesos o estandarizar
+[01:08:05] procesos. Esto se vuelve increíble. Y ve
+[01:08:08] pensando, recuerda, te dejé una tarea,
+[01:08:10] ve pensando o escríbelo ahí en el chat.
+[01:08:12] Quiero que escribas ahí, comentar.
+[01:08:17] Coméntalo, coméntalo, lo coloques ahí.
+[01:08:19] Comenta cuál va a ser ese asistente que
+[01:08:20] tú vas a crear con todo lo que estamos
+[01:08:22] haciendo, con todo lo que estás
+[01:08:23] aprendiendo. Tengo entonces mi tabla de
+[01:08:26] eh temas de alergias, guías de
+[01:08:28] comunicación de tierra café. Tengo aquí
+[01:08:31] situación de eh manejo de situaciones
+[01:08:33] especiales de tierra café, o sea,
+[01:08:35] procesos y estándares que yo establezco
+[01:08:37] para mi empresa. ¿Por qué? Porque los
+[01:08:39] procesos de una actividad pueden ser
+[01:08:41] diferentes para la organización X y
+[01:08:44] pueden ser diferentes para la
+[01:08:45] organización Y. Por eso es que hay que
+[01:08:47] documentar. Entonces, acá por ejemplo,
+[01:08:50] manual de cultura. Entonces, mira, el
+[01:08:51] manual de cultura de Tierracafé. El menú
+[01:08:54] de Tierracafé. Ah, okay. Mira, tengo
+[01:08:55] cada una de estas informaciones. Y esto
+[01:08:58] yo lo voy a cargar acá. Voy a subir aquí
+[01:09:00] archivos y voy a irme por aquí. Yo tengo
+[01:09:05] esta información.
+[01:09:07] Ah, aquí [risas] tengo esta información
+[01:09:11] y voy a seleccionar solamente los
+[01:09:13] documentos que quiero adjuntar.
+[01:09:14] Entonces, yo acá lo selecciono y lo que
+[01:09:18] hago es cargarlos directamente acá. Mira
+[01:09:21] esto. Manual de cultura, menú de tierra
+[01:09:24] café, incluso, incluso acá nos faltó
+[01:09:28] uno. Vamos a ver. Manual, eh, menú,
+[01:09:33] eh, guía de situaciones.
+[01:09:35] Guía de situaciones me faltó. Y la
+[01:09:38] tabla. Vamos a agregar estas también
+[01:09:41] acá. Vale, entonces yo puedo subir toda
+[01:09:44] esta información acá y creo que mi
+[01:09:47] computador dijo, "No, mira, Ingri,
+[01:09:48] tienes muchas cosas abiertas, no quiero
+[01:09:50] funcionar. Mira, mira eso, profes."
+[01:09:53] El computador dijo, "Ya no más estoy
+[01:09:55] cansado, jefe." No, ya regresó. [risas]
+[01:09:59] Listo. Voy a seleccionar aquí los
+[01:10:00] documentos que me hacen falta. Voy a
+[01:10:02] alivar uno que se me fue y tengo los
+[01:10:04] cuatro documentos que te acabo de
+[01:10:05] mostrar. ¿Listo? Entonces, yo lo subo.
+[01:10:08] Incluso acá puedo inhabilitar una cita
+[01:10:09] de conocimiento para que no me la
+[01:10:10] muestre. Y yo puedo seguir testeando.
+[01:10:13] Entonces, voy a seguir haciendo
+[01:10:14] preguntas. Esto de acá, ¿cuál es el
+[01:10:16] menú?
+[01:10:18] Vamos a ver. Él se actualiza porque le
+[01:10:21] acabo de subir un nuevo conocimiento y
+[01:10:23] mira esto.
+[01:10:25] Mira esto. El menú de tierra café se
+[01:10:28] divide en las siguientes opciones. Café,
+[01:10:30] pasteles, otros mm incluso me ponen la
+[01:10:33] cita, cosas que nosotros podemos
+[01:10:34] modificar en las instrucciones y por eso
+[01:10:36] es tan importante testear. Por eso es
+[01:10:38] que es importante que cada una de las
+[01:10:40] cosas que nosotros coloquemos aquí las
+[01:10:42] probemos, miremos si está resolviendo
+[01:10:44] esas preguntas de manera adecuada. Y de
+[01:10:46] nuevo, piénsalo para tu área. Piensa
+[01:10:48] cómo tú lo puedes aplicar esto en tu
+[01:10:50] empresa, en tu día a día, en lo que tú
+[01:10:52] haces, en tus operaciones. Si yo ya
+[01:10:54] tengo todo esto, ¿cierto?, y ya he
+[01:10:57] probado con algunas preguntas, lo que
+[01:10:59] voy a hacer es guardar. Mira, tengo un
+[01:11:03] botón que dice guardar. Entonces, voy a
+[01:11:04] dar clic en guardar. Cuando yo guardo mi
+[01:11:08] gema, quiere decir que mira, se creó la
+[01:11:11] GEM Asistente Tierra Café, que puedo
+[01:11:13] iniciar un nuevo chat. Increíble,
+[01:11:15] ¿verdad? Fantástico. Incluso acá me
+[01:11:18] aparece la descripción cómo se llama el
+[01:11:20] asistente. Todo esto lo puedo
+[01:11:22] personalizar, lo puedo cambiar, puedo ir
+[01:11:24] mirando cómo eh juego con esto para que
+[01:11:26] sea un asistente que de verdad supla la
+[01:11:29] necesidad que yo tengo y puedo seguir
+[01:11:32] testeando. Quiero que pienses en este
+[01:11:34] escenario.
+[01:11:35] Preciso llegó el nuevo y al nuevo le
+[01:11:38] tocó un cliente que es alérgico a la
+[01:11:40] leche, que tiene restricción a la
+[01:11:42] lactosa. No, Dios mío. Entonces, como
+[01:11:46] nosotros dentro de la empresa Tierracafé
+[01:11:49] tenemos estandarizados procesos y
+[01:11:51] tenemos un asistente para esas personas.
+[01:11:53] Yo puedo colocar acá, mira, tengo un
+[01:11:56] cliente con restricción
+[01:12:00] a la lactosa.
+[01:12:03] ¿Cómo puedo proceder? Esa lo que yo
+[01:12:08] puedo hacer. Dios mío, no. El
+[01:12:10] procludente se me va a ir porque yo no
+[01:12:12] sé qué responder y tengo que consultar
+[01:12:13] al gerente, el gerente del gerente. No,
+[01:12:16] ya no más. Simplemente consulto y tengo
+[01:12:18] una respuesta rápida. Mira, pregunta
+[01:12:20] siempre. Al tomar el pedido, indaga
+[01:12:22] amablemente si tiene alguna alergia o
+[01:12:23] restricción alimentaria utilizando
+[01:12:25] frases como, ¿tienes alguna alergia? Ta
+[01:12:26] ta ta. Consulta en la cocina. Mira,
+[01:12:30] nunca asumas absolutamente nada y eso es
+[01:12:32] una regla de vida, no asumir nada. Mira,
+[01:12:34] te lo está diciendo. Entonces, se eh
+[01:12:37] sugerir alternativas. Entonces, comida
+[01:12:39] que de pronto no tenga leche o leche de
+[01:12:42] almendras o derivados o avena, cosas
+[01:12:45] así, y evitar contaminación cruzada.
+[01:12:48] Esto no me permite estandarizar
+[01:12:50] procesos, ¿esto no me permite tener
+[01:12:53] centralizada la información? Coloca allí
+[01:12:56] en los comentarios, esto no es fabuloso,
+[01:12:58] esto no es increíble, todo lo que
+[01:13:00] nosotros podemos crear. Nosotros aquí
+[01:13:02] dentro de Daxus tenemos estudiantes que
+[01:13:05] incluso están en el área civil.
+[01:13:08] Son ingenieros civiles que están en
+[01:13:10] temas de contrataciones. Crean
+[01:13:12] asistentes para consultar costos de
+[01:13:14] contratos. Crean asistentes para crear
+[01:13:16] contratos. Crean asistentes para que las
+[01:13:19] obras puedan consultar insumos
+[01:13:22] del área civil. Dime si esto no es
+[01:13:25] transversal para absolutamente todo.
+[01:13:27] ¿Cómo mi necesidad o cómo con mi
+[01:13:30] necesidad puntual yo puedo aplicar estas
+[01:13:32] cosas que estoy aprendiendo? ¿Cómo puedo
+[01:13:34] llevar todo este conocimiento puntual y
+[01:13:37] crear asistentes que otras personas de
+[01:13:40] otras áreas puedan consultar? Ingrid, ¿y
+[01:13:42] cómo lo comparto? ¿Cómo comparto esto?
+[01:13:45] Mira, vas a ir a la barra lateral, vas a
+[01:13:47] ir a Hems
+[01:13:49] abajito te van a aparecer, mira, yo lo
+[01:13:51] tengo acá y te aparece, mira, asistente
+[01:13:54] tierra café, te aparecen estas tres
+[01:13:56] opciones. Esta va a ser la opción de
+[01:13:59] compartir, esta va a ser la opción de
+[01:14:01] editar porque sí puedes colocar más
+[01:14:04] información si el día de mañana dices,
+[01:14:06] "No, mira, hoy se actualizó mi proceso
+[01:14:08] de temas de alergia." Lo colocas
+[01:14:11] actualizado y quitas el otro. Hoy quiero
+[01:14:13] incluir un proceso adicional. lo colocas
+[01:14:16] y aquí hay otros puntitos como para
+[01:14:17] editar, para eliminar, perdón. Entonces,
+[01:14:19] simplemente le das clic en compartir,
+[01:14:21] habilitas el ecosistema de Google y él
+[01:14:25] automáticamente te va a dar un enlace
+[01:14:26] que puedes compartir con la persona que
+[01:14:28] tú quieras. Entonces tú lo puedes
+[01:14:30] compartir. Mira, copiar. Listo, lo
+[01:14:32] tienes para compartírselo
+[01:14:34] a la persona del área, a la persona de
+[01:14:37] tierracafé que está en Argentina, a la
+[01:14:40] persona de tierra café que está en
+[01:14:41] México, en Barcelona, en donde tú
+[01:14:45] quieras, puedes llevarlos a este nivel y
+[01:14:48] hacer una personalización y construcción
+[01:14:50] de asistentes que tengan tu conocimiento
+[01:14:53] y que te puedan ayudar en estas
+[01:14:54] situaciones. Esto es realmente una
+[01:14:57] locura. Y es que mira, hay otras
+[01:15:00] herramientas de inteligencia artificial.
+[01:15:02] Sí, el mercado está inundado de
+[01:15:04] herramientas, hay demasiadas. Hoy vimos
+[01:15:06] a Google, ¿cierto?, de Yemina y también
+[01:15:09] vimos algunas interacciones con Cloud.
+[01:15:11] Existe eh Chat GPT que es de Open II,
+[01:15:14] también ahorita está en un boom dando la
+[01:15:17] guerra con Antropic y es super
+[01:15:19] increíble, pero quiero que mires la
+[01:15:24] posibilidad y el espectro de opciones
+[01:15:26] que tú tienes en este mundo de
+[01:15:29] herramientas de inteligencia artificial.
+[01:15:31] Hay herramientas poderosas en el mercado
+[01:15:34] laboral y es muy importante que tú
+[01:15:36] aprendas a reconocer y a mirar cada una
+[01:15:39] de su importancia y aplicabilidad en tu
+[01:15:41] día a día, porque sí, las herramientas
+[01:15:43] están entrenadas con muchos datos, pero
+[01:15:46] si la herramienta no te conoce a ti, una
+[01:15:48] herramienta tan poderosa no te conoce a
+[01:15:49] ti, pues no te va a llevar a ningún
+[01:15:52] camino. Necesitas adaptarte y también
+[01:15:55] revisar qué herramienta te beneficia
+[01:15:57] mejor. Hay personas que viven en el
+[01:15:59] ecosistema de Google y eso está bien.
+[01:16:02] Maximiza a Gemini. Hay otras personas o
+[01:16:04] empresas que disponibilizan Open II o
+[01:16:06] que disponibilizan cloud. maximiza tu
+[01:16:09] experiencia allí, maximiza tu
+[01:16:10] conocimiento allí para que tú puedas
+[01:16:13] construir agentes o incluso asistentes.
+[01:16:16] Es por eso que vamos a ir a un punto s
+[01:16:20] extremadamente importante donde tú
+[01:16:22] puedes ejecutar tareas donde tú, mejor
+[01:16:25] dicho, tú no, el agente el agente puede
+[01:16:29] ejecutar tareas por nosotros
+[01:16:31] directamente en nuestra computadora. Así
+[01:16:34] que vamos a subir un escalón más porque
+[01:16:36] en esta clase venimos dispuestos a
+[01:16:38] aprender, ¿verdad, profe? Los chicos
+[01:16:39] quieren aprender. Profe, quiero que tú
+[01:16:42] que me estás viendo allí coloques en el
+[01:16:43] chat. ¿Quieres aprender más? ¿Quieres
+[01:16:45] ver todo lo que tengo para ti? ¿Quieres
+[01:16:48] ver otro mundo de posibilidades en este
+[01:16:51] mundo de herramientas de inteligencia
+[01:16:52] artificial? ¿Qué dicen las personas?
+[01:16:54] ¿Paramos? ¿Seguimos? ¿Cómo está el
+[01:16:56] entusiasmo en el chat, profe?
+[01:16:58] Profe, están demasiado, demasiado
+[01:17:01] entusiasmados y entusiasmadas para
+[01:17:02] seguir aprendiendo todo el conocimiento
+[01:17:04] que tienen. Y vean, hay algunas personas
+[01:17:07] como, "No, profe, pero entonces tú
+[01:17:08] dijiste que se iba a cambiar, ¿no?, que
+[01:17:09] se va a quitar." Hay algo importante que
+[01:17:11] nosotros siempre les decimos a todos y
+[01:17:13] es que no se enamoren con ninguna
+[01:17:14] inteligencia artificial y ahora con
+[01:17:17] ninguna función, pero sí entiendan por
+[01:17:20] debajo qué significa, qué y cómo se
+[01:17:23] realiza, porque entonces el día de
+[01:17:25] mañana así se llame diferente o funcione
+[01:17:27] de manera diferente, un asistente es un
+[01:17:30] asistente, entonces eh se puede crear
+[01:17:32] diferente, tal vez va a tener otros
+[01:17:34] botones, tal vez va, pero pero la
+[01:17:37] funcionalidad, el foco por debajo es él
+[01:17:40] mismo. Entonces, eso es lo que queremos
+[01:17:41] que ustedes se lleven y que al final
+[01:17:44] ustedes no sean ah, no sé, tengan
+[01:17:47] soluciones diversas porque por acá los
+[01:17:49] vi que quieren crear para sus empresas,
+[01:17:52] para sus proyectos propios. Entonces,
+[01:17:54] aquí lo que ustedes están aprendiendo es
+[01:17:57] a pensar en infraestructura, en
+[01:17:58] inteligencia artificial.
+[01:18:00] Me encanta esa palabra y quizás a
+[01:18:02] algunos les suene muy técnico, pero
+[01:18:04] pensar en la infraestructura y cómo
+[01:18:05] nosotros podemos ser diferenciales y
+[01:18:08] adaptarnos es lo que de verdad te va a
+[01:18:10] hacer destacar en el mercado. como tú
+[01:18:12] que hoy estás aprendiendo cosas nuevas y
+[01:18:14] te felicito de entrada por eso, cómo tú
+[01:18:17] el día de mañana puedes adaptarte a ese
+[01:18:18] cambio y no te preocupes, nosotros
+[01:18:20] estamos aquí para acompañarte, nosotros
+[01:18:22] estamos aquí para decirte, mira, esto
+[01:18:24] nuevo salió, esto se actualizó, vamos a
+[01:18:26] cambiar allí, pero lo que aprendes hoy
+[01:18:28] lo puedes aplicar, no te preocupes por
+[01:18:30] eso. Es como lo llevas luego a esa
+[01:18:32] transformación de procesos dentro de tu
+[01:18:33] empresa. Piensa más allá de la caja,
+[01:18:36] piensa más allá incluso de las
+[01:18:38] limitaciones que pueden haber hoy,
+[01:18:39] ¿vale? Esa es una tarea muy importante.
+[01:18:41] Así que vamos a subir un escalón más, un
+[01:18:45] escalón más de conocimiento y vamos a
+[01:18:48] explorar una guía que puede manejar tu
+[01:18:50] computadora, una guía que puede hacer
+[01:18:52] cosas por ti y trabajar dentro de tu
+[01:18:54] equipo. Y eso me parece sensacional,
+[01:18:57] Clud, si les soy muy sincera, si yo aquí
+[01:19:01] soy sincera contigo, es una de las
+[01:19:04] herramientas de inteligencia artificial
+[01:19:05] que a mí me encantan. Clot es
+[01:19:07] maravillosa y vamos a ver Cloud Cowar,
+[01:19:10] un recurso que está intermedio entre ser
+[01:19:13] un asistente y un agente de inteligencia
+[01:19:16] artificial. Está ahí en medio porque
+[01:19:19] responde a mis preguntas, puedo crear
+[01:19:21] asistentes, pero también puedo delegarle
+[01:19:22] tareas para que haga proceso solo. Mejor
+[01:19:24] dicho, yo te voy a enseñar el potencial.
+[01:19:28] Y quiero preguntar, profe, antes de
+[01:19:30] seguir, quiero preguntar si aquí las
+[01:19:32] personas que nos están viendo conocen
+[01:19:34] cloud o han utilizado clot, así sean su
+[01:19:37] versión gratuita, no pasa nada. Yo
+[01:19:38] incluso antes de iniciar la clase por
+[01:19:40] ahí, espero que esté Gerardo creo que se
+[01:19:42] llamaba, o Ricardo, no me acuerdo, está
+[01:19:44] que estás por ahí que quería aprender de
+[01:19:46] esta herramienta. Han utilizado clot,
+[01:19:48] pon ahí yo eh no o sí, mejor no o sí no
+[01:19:52] o sí. si han utilizado esta herramienta.
+[01:19:54] Si no, no pasa nada. No te preocupes,
+[01:19:56] quédate igual, vas a aprender mucho.
+[01:19:58] Pero quiero saber, hagamos un son deo,
+[01:20:01] un sondeo. Bueno, hay de todo, hay sí,
+[01:20:05] hay no, hay muy poco, pero la mayoría,
+[01:20:08] mira, aquí veo no si no m si son deo así
+[01:20:11] por encimita.
+[01:20:13] Yo creo que es como un 50, sí, un 50,
+[01:20:18] ¿no? Hay como que 50. Y vean, me encanta
+[01:20:21] porque muchas personas pueden llegar a
+[01:20:23] decir, "Es que como yo ya utilizo o
+[01:20:25] conozco esta herramienta, es la única
+[01:20:26] herramienta que existe." Y no, vean que
+[01:20:29] existen muchas herramientas y muchos
+[01:20:31] caminos y tú no te puedes cerrar a solo
+[01:20:33] conocer uno. Entonces, acá te enseñamos
+[01:20:35] varios.
+[01:20:36] Así es, profe. Lo que le decimos a
+[01:20:38] nuestros estudiantes, no se casen con
+[01:20:40] una herramienta y miren todo el espectro
+[01:20:42] de posibilidades y abanico de
+[01:20:43] oportunidades que tenemos. Entonces,
+[01:20:45] vamos a cloud over. Y aquí hay un paso
+[01:20:48] super importante porque miren, yo voy a
+[01:20:50] mostrarles la interfaz, ¿verdad?, donde
+[01:20:53] acabamos de trabajar nosotros. Aquí te
+[01:20:56] voy a mostrar. Esta es la interfaz de
+[01:20:58] Oh, acá.
+[01:21:01] Listo. Esta es la interfaz de cloud. Y
+[01:21:04] yo aquí estoy en el navegador. Mira, yo
+[01:21:05] estoy utilizando un navegador de Chrome.
+[01:21:07] Tú puedes utilizar cualquier navegador,
+[01:21:09] pero hay algo super importante que
+[01:21:11] tienes que tener en cuenta. Cuando tú
+[01:21:13] vienes acá ahora Cloud ha incluido o
+[01:21:19] mejor dicho ha unido, fusionado lo que
+[01:21:22] es cowork y lo que es el chat, pero su
+[01:21:26] principal valor o la ventaja más
+[01:21:30] increíble que tiene es que nosotros
+[01:21:31] podamos trabajar dentro de nuestra
+[01:21:32] computadora. Si te fijas, nosotros desde
+[01:21:35] el navegador no podemos trabajar desde
+[01:21:36] la computadora. Entonces, ¿qué hay que
+[01:21:38] hacer? Primer paso, ir a tu navegador y
+[01:21:41] descargar. Escribes cloud cloud desktop.
+[01:21:45] Listo, aquí lo buscas y acá vas a poder
+[01:21:48] ver download cloud eh cloud, así no más.
+[01:21:52] Entonces, das click y él va a reconocer
+[01:21:54] tu sistema operativo. Yo, por ejemplo,
+[01:21:56] estoy en un computador que maneja
+[01:21:57] Windows y simplemente vas a dar clic
+[01:22:00] acá. Si tienes Mac, si tienes Linux, le
+[01:22:02] vas a dar clic allí y él te va a
+[01:22:04] descargar el descargable o el ejecutable
+[01:22:07] para que puedas instalarlo. Le vas a dar
+[01:22:09] clic allí y esto te va a abrir una
+[01:22:12] ventana para que tú puedas hacer login
+[01:22:14] con tu cuenta. Vas a poder hacer login
+[01:22:16] sí vas a poder entrar, sí. Y aquí
+[01:22:19] importante,
+[01:22:21] cowor lo puedes utilizar en cuenta paga.
+[01:22:23] Listo. Ingrid, pero ¿por qué me estás
+[01:22:25] mostrando eso ahora? Porque yo quiero
+[01:22:27] que tú entiendas que hay mundo de
+[01:22:28] posibilidades con estas herramientas de
+[01:22:30] inteligencia artificial y que si el día
+[01:22:32] de mañana tú quieres invertir una
+[01:22:33] herramienta, sepas en qué herramienta
+[01:22:34] inviertes y cómo puedes apalancarte y
+[01:22:36] aprovecharla al máximo. Esta, mira, no
+[01:22:40] tiene nada de navegador, no se parece a
+[01:22:42] esta. Esta es el software que descargué
+[01:22:45] para que él pueda trabajar dentro de mi
+[01:22:47] computadora.
+[01:22:49] ¿Qué es increíble acá? Quiero que
+[01:22:50] prestes mucha atención y no vayas a
+[01:22:52] parpadear en ningún momento. [risas]
+[01:22:54] No parpadees porque te voy a mostrar
+[01:22:56] algo increíble. Acá fíjate que nosotros
+[01:22:58] tenemos esta sección. Si te fijas, ahora
+[01:23:01] me dice carpeta. Es decir, que yo puedo
+[01:23:03] seleccionar una carpeta dentro de mi
+[01:23:05] computadora para que él trabaje dentro
+[01:23:07] de esa carpeta, lo cual es sensacional,
+[01:23:09] es increíble.
+[01:23:11] Y vamos a pensar en esto. Quiero que
+[01:23:14] preguntarte, mejor dicho, voy a
+[01:23:16] preguntarte a ti que estás ahí. ¿Alguna
+[01:23:18] vez has descargado documentos en tu
+[01:23:19] computadora o soy solo la única que
+[01:23:21] descarga documentos en su PC? ¿Alguna
+[01:23:23] vez descargaste ese PDF, esa guía, esa
+[01:23:26] hoja de ruta, ese Excel, esa foto?
+[01:23:30] ¿Quién tenemos fotos en los
+[01:23:31] computadores? ¿Han descargado alguna de
+[01:23:33] esos documentos? Y quizás quedó por ahí
+[01:23:35] en el olvido en nuestra carpeta de
+[01:23:37] descargas. Profe, Say, ¿sí lo han hecho?
+[01:23:39] ¿No lo han hecho? ¿Qué me dicen las
+[01:23:42] personas? ¿Será que solo me pasa a mí?
+[01:23:45] [risas]
+[01:23:46] No, eso es claro. De hecho, ojalá y no
+[01:23:50] vean mi carpeta de descargas, profe,
+[01:23:52] porque no. Qué vergüenza. Qué no, acá me
+[01:23:56] dicen, eh, se me olvida, aquí hay un
+[01:23:58] montón de cosas, eso también está
+[01:24:00] terrible. No, no, no. Esas carpetas son
+[01:24:02] No, no, no.
+[01:24:03] Bueno, eso es super importante. ¿Por
+[01:24:05] qué? Porque si yo tengo una carpeta
+[01:24:09] donde tengo mucha información, eso va a
+[01:24:11] cambiar hoy. No parpadees y anótate
+[01:24:14] todo. Mira, yo tengo una carpeta acá y
+[01:24:17] voy a mostrártela porque es que esto lo
+[01:24:19] traemos con evidencias.
+[01:24:21] Yo tengo una carpeta dentro de mis
+[01:24:24] carpetas. [risas]
+[01:24:27] Espérame acá. Ya la encontré acá. Y hay
+[01:24:29] profe, hay profes
+[01:24:33] perdóname, esto sale en vivo, pero tengo
+[01:24:35] una carpeta con muchos documentos.
+[01:24:37] Omitamos eso. Tengo una carpeta [risas]
+[01:24:40] con diferentes tipos de documentos.
+[01:24:42] Tengo PDFs, docs, tengo incluso aquí
+[01:24:46] imágenes, tengo muchas cosas acá y yo
+[01:24:49] quiero organizar esta carpeta y ahí
+[01:24:51] viene lo más increíble de todo y es que
+[01:24:54] yo puedo seleccionar esta carpeta que
+[01:24:57] está en mi PC dentro de esta
+[01:24:58] herramienta. ¿Cómo lo hago? Mira, doy
+[01:24:59] clic acá y aquí me aparece esta opción
+[01:25:02] que dice agregar una carpeta. Vamos a
+[01:25:04] dar clic en agregar una carpeta y fíjate
+[01:25:06] que él me abre todo el ecosistema que
+[01:25:08] tengo dentro de mi computadora que voy a
+[01:25:10] poder acceder a mis archivos. Sí,
+[01:25:11] Ingrid, ¿qué pasa con la
+[01:25:12] confidencialidad? Tú le das acceso solo
+[01:25:15] a la a la carpeta donde quieres que
+[01:25:17] trabaje.
+[01:25:19] Solo a la carpeta donde quieres que él
+[01:25:20] opere. Entonces, yo voy a buscar mi
+[01:25:22] carpeta, me voy por aquí a escritorio,
+[01:25:23] voy a la carpeta de descargas y me va a
+[01:25:25] aparecer vacíos porque yo estoy
+[01:25:26] seleccionando una carpeta, no un
+[01:25:28] documento. Ojo con eso. Mira, selecciono
+[01:25:31] la carpeta, le doy aquí permitir y a mí
+[01:25:33] me encanta darle permitir porque yo
+[01:25:35] quiero ver qué es lo que él va a hacer.
+[01:25:37] Algunas personas le dan permitir
+[01:25:38] siempre, pero no. A mí me gusta estar
+[01:25:39] segura de que él va a operar en una sola
+[01:25:41] carpeta. Entonces, le doy permitir.
+[01:25:43] Listo. Y ahora fíjate que yo tengo acá
+[01:25:47] esta opción de descargas. Mm, ya está
+[01:25:52] posicionada y ubicada en la carpeta de
+[01:25:54] descargas. Me parece excelente. ¿Qué voy
+[01:25:58] a hacer entonces? Mira que acá yo
+[01:26:00] incluso tengo cómo seleccionar el
+[01:26:01] modelo, con qué modelo voy a trabajar y
+[01:26:03] tengo otra opción de manual o
+[01:26:05] automático. A mí personalmente para
+[01:26:08] algunos proyectos me gusta que maneje
+[01:26:09] automático, pero si es tu primera vez
+[01:26:12] interactuando con esta herramienta,
+[01:26:13] ponlo en manual, ¿listo? Porque tú vas a
+[01:26:15] ver el paso a paso que él va a hacer. Y
+[01:26:16] aquí lo que voy a hacer simplemente es
+[01:26:19] colocar un prom. Mira, voy a colocar
+[01:26:20] este prom y lo que le estoy diciendo acá
+[01:26:23] directamente a él es organiza los
+[01:26:27] documentos. A ver, otra vez que lo tapé.
+[01:26:30] Organiza los documentos que están en la
+[01:26:31] carpeta de descargas en subcarpetas
+[01:26:34] separadas por el tiempo. Esto me quedó
+[01:26:36] mal. Tipo de documento Word, PDF, Excel,
+[01:26:39] imágenes. Vamos a ver si nos comprende.
+[01:26:40] Yo creo que él me comprende porque yo lo
+[01:26:42] tengo entrenado y él sabe que a veces me
+[01:26:43] equivoco, pero no pasa absolutamente
+[01:26:45] nada. Mira esto. Dios mío, no me dejó
+[01:26:47] terminar. Y entendió la tarea. [risas]
+[01:26:50] Me encanta, me encanta esto. Organicé
+[01:26:53] los 53 archivos de descargas en cinco
+[01:26:56] supercarpetas. No quedó ninguno suelto
+[01:26:58] en la raíz. Vamos a ver eso. Vamos a
+[01:27:00] verlo. Vamos a ver esto porque me parece
+[01:27:02] fabuloso. A ver, aquí escritorio,
+[01:27:05] ¿verdad? Wow.
+[01:27:09] Wow, wow.
+[01:27:12] Piensa en una empresa que todo el tiempo
+[01:27:15] está descargando información de
+[01:27:17] reclutamiento, que cuando tú aplicas o
+[01:27:20] haces, por ejemplo, licitaciones,
+[01:27:22] necesitas que el root, que el
+[01:27:24] certificado, que el pasisalvo, que la
+[01:27:27] cédula, que esto, que lo otro, la la la
+[01:27:29] y tienes 10,000 documentos de diferentes
+[01:27:30] empresas que han licitado a un proyecto
+[01:27:33] y te vuelves un ocho con toda esa
+[01:27:35] documentación.
+[01:27:36] Wow, ahora la puedo organizar acá y
+[01:27:39] simple también puedo organizar, editar,
+[01:27:42] cambiar nombres, puedo hacer increíbles
+[01:27:45] cosas acá. Quiero que lo lleves hacia
+[01:27:49] cómo esto me permite optimizar mi
+[01:27:51] trabajo y mis procesos. Vamos a ver otro
+[01:27:53] ejemplo. Les dije que no parpadearan.
+[01:27:55] Espero que no estén parpadeando. Voy a
+[01:27:58] ir aquí de nuevo a un nuevo chat. Voy a
+[01:28:01] abrir, ay, perdóname. Acá, mira, nuevo
+[01:28:03] chat.
+[01:28:04] Y de nuevo vamos a ver otro ejemplo.
+[01:28:06] Vamos a ver un ejemplo muy personal
+[01:28:10] porque ya lo llevamos quizás a un
+[01:28:12] ejemplo de organización, operativo y
+[01:28:15] demás, pero piensa que tú estás incluso
+[01:28:18] en un proyecto, en un proyecto donde
+[01:28:19] tienes costos, donde tienes factura.
+[01:28:21] Quizás los contadores que mes a mes o
+[01:28:24] bimensualmente están recolectando
+[01:28:26] facturas de las empresas para
+[01:28:27] organizarla.
+[01:28:29] ¿Será que Cowor me ayuda con esto? ¿Será
+[01:28:33] que yo puedo pedir a Cowork que me ayude
+[01:28:36] a
+[01:28:37] organizar una tabla con todas las
+[01:28:40] facturas que yo tengo? Eso se vuelve
+[01:28:43] increíble. Profesar, yo quiero
+[01:28:46] preguntarle a los chicos si están
+[01:28:47] entendiendo el potencial. ¿Qué les
+[01:28:50] parece esto al chat? O sea, ¿están tan
+[01:28:53] emocionados como yo? ¿Están parpadeando?
+[01:28:55] Porque si están parpadeando se van a
+[01:28:56] perder de muchas cosas. Profe, ¿qué dice
+[01:28:58] el chat? [risas]
+[01:29:00] Profe, aquí nadie quiere parpadear. Aquí
+[01:29:02] se están dando el el potencial de
+[01:29:05] absolutamente todo y todo lo que pueden
+[01:29:07] llegar a lograr. Y eso que acaso lo
+[01:29:08] estamos mostrando este
+[01:29:11] primer abismo y este primer momento de
+[01:29:14] todo lo que podríamos llegar a realizar.
+[01:29:17] Es demasiado importante entender todo,
+[01:29:20] todos los beneficios que nos puede
+[01:29:22] llegar a traer, si la sabemos utilizar
+[01:29:24] bien y si la sabemos dirigir bien. Hay
+[01:29:26] algo que nosotros decimos acá muchísimo
+[01:29:28] y es que si tú no sabes dirigirla
+[01:29:31] porque, no sé, nos falta conocimiento,
+[01:29:34] nos falta dirección, ella no va a poder
+[01:29:36] sacar todo el potencial. Así que tú
+[01:29:38] tienes el timón y es é él es un Ferrari,
+[01:29:41] ¿no? Siempre decimos eso, profe.
+[01:29:43] Me encanta la analogía del Ferrari
+[01:29:45] porque
+[01:29:47] piensa que aquí en Bogotá, para los que
+[01:29:50] viven de pronto en Colombia, Bogotá es
+[01:29:52] una ciudad donde el tráfico pucha es
+[01:29:54] terrible.
+[01:29:56] ¿Tú te imaginas tener un Ferrari en
+[01:29:57] Bogotá? O sea, ay, wow, qué navezota.
+[01:30:00] Sí, pero tú crees que con todas esas
+[01:30:03] reducciones de velocidad que hay,
+[01:30:06] yo puedo sacarle el máximo provecho a
+[01:30:08] esa maquinota? ¿no? Y pasa exactamente
+[01:30:10] igual con estas herramientas de
+[01:30:12] inteligencia artificial, cómo yo puedo
+[01:30:15] apalancarme del potencial que tienen
+[01:30:18] cada una de estas herramientas para
+[01:30:20] poderlas llevar a otro nivel, o sea,
+[01:30:22] para poder potencializar
+[01:30:25] todo esto y de verdad sacar el jugo. No
+[01:30:28] vamos a invertir en una herramienta para
+[01:30:30] no hacer absolutamente nada o hacer lo
+[01:30:32] mínimo, explotar esos tokens y esos
+[01:30:35] recursos a lo que da y a lo máximo.
+[01:30:38] Vamos a ver otro ejemplo, ¿recuerdas la
+[01:30:40] factura? Vamos a ver un ejemplo más
+[01:30:41] personal.
+[01:30:43] Si yo estoy quizás en un proyecto o
+[01:30:46] personal, personal y no personal, puede
+[01:30:48] ser aplicable en cualquier área. Si yo
+[01:30:50] estoy, por ejemplo, en un proyecto en
+[01:30:52] donde puedo organizar facturas, ¿te
+[01:30:56] imaginas eso? el tiempo que yo me puedo
+[01:30:58] estar ahorrando ahí entre abrir
+[01:31:00] documento, abro el documento, miro dónde
+[01:31:02] está el costo, miro cuál es el concepto,
+[01:31:05] eh tengo que sacarlo en una tabla,
+[01:31:06] colocarlo en un Excel. Eso es tiempo,
+[01:31:09] chicos, eso es mucho tiempo. Entonces,
+[01:31:11] mira, vamos a hacer el mismo ejercicio.
+[01:31:13] Voy a tomar acá, voy a tomar aquí,
+[01:31:15] ¿dónde está? ¿Dónde está mi carpeta? Mi
+[01:31:17] carpeta, mi carpeta. Tengo muchas cosas
+[01:31:19] abiertas, chicos. Voy a tomar aquí mi
+[01:31:21] carpeta y voy a mostrarles un ejemplo de
+[01:31:24] una carpeta de facturas. Mira, ese es el
+[01:31:26] ejemplo con el que vamos a trabajar.
+[01:31:27] Yo tengo esta carpeta de facturas y en
+[01:31:29] esta carpeta de facturas voy a hacer lo
+[01:31:31] siguiente. ¿Qué significa lo siguiente?
+[01:31:34] Voy a mirar esto y puedo pedirle a mi
+[01:31:37] amigo Cow que me ayude en la
+[01:31:40] organización de este documento.
+[01:31:44] ¿Qué? De esta carpeta. ¿Qué? Sí, sí lo
+[01:31:48] puedo hacer. Entonces voy a hacer lo
+[01:31:50] siguiente. Recuerda, primer paso,
+[01:31:52] seleccionar el lugar, el área, el lugar
+[01:31:56] donde va a trabajar Cowor. Es super
+[01:31:58] importante eso. Entonces, voy a dar clic
+[01:32:00] acá, voy a agregar una carpeta y voy a
+[01:32:03] ir a donde está mi carpeta. Mira,
+[01:32:05] facturas. Entonces, aquí esta es la
+[01:32:07] carpeta que voy a seleccionar de nuevo.
+[01:32:09] Permitir, ¿cierto?
+[01:32:11] Y aquí voy a colocar cuál es esa o cuál
+[01:32:15] es ese prom que voy a darle a mi
+[01:32:18] herramienta. Yo tengo aquí un prom
+[01:32:20] preparado porque nosotros preparamos
+[01:32:23] estas clases con mucho amor y voy a
+[01:32:24] colocarlo acá. Entonces, ¿de qué me
+[01:32:26] aseguro? Me aseguro de tener la
+[01:32:29] indicación de estar ubicados dentro de
+[01:32:32] la carpeta que vamos a trabajar, de
+[01:32:33] colocarlo manual. Si quizás es tu primer
+[01:32:35] contacto con la herramienta, está
+[01:32:36] perfecto. Cuando le cuando tú tengas
+[01:32:39] bien establecido el proceso y sabes que
+[01:32:41] CWOR lo hace perfecto, déjalo
+[01:32:43] automático. Es una recomendación, algo
+[01:32:44] personal, ¿sí? Y el modelo que quiero
+[01:32:47] utilizar,
+[01:32:48] ¿qué pasa con los modelos? Los modelos
+[01:32:50] tú los vas a poder seleccionar de
+[01:32:51] acuerdo al tipo o al nivel de
+[01:32:53] razonamiento que tú quieras. Lo vas a
+[01:32:54] poder cambiar, los vas a poder
+[01:32:56] modificar, vas a poder hacer lo que tú
+[01:32:57] quieras. Entonces, voy a hacer lo
+[01:32:59] siguiente. Vamos a enviar aquí y voy a
+[01:33:01] darle que si lo que me sale en Windows
+[01:33:03] es una una como una solicitud de permiso
+[01:33:06] de que opere dentro de mi carpeta. Como
+[01:33:08] yo confío en CW, le digo que sí, no hay
+[01:33:10] ningún problema. Y acá, ¿qué estoy
+[01:33:12] pidiendo? Estoy organizando mis gastos y
+[01:33:16] los pongo en esta carpeta. ¿En cuál
+[01:33:18] carpeta que seleccionamos? ¿Te acuerdas?
+[01:33:21] En la carpeta de facturas.
+[01:33:23] Existen imágenes y documentos de
+[01:33:25] distintos formatos. Quiero que organices
+[01:33:26] un archivo en Excel. dentro de esa misma
+[01:33:28] carpeta para que puedas controlar mis
+[01:33:30] gastos de forma más eficiente. El
+[01:33:33] archivo debe contener fecha, valor,
+[01:33:35] descripción, proveedor y por acá le
+[01:33:37] coloco una notita. No es necesario
+[01:33:39] listar todos los ítems de una nota. Crea
+[01:33:42] un resumen en la descripción. ¿Por qué?
+[01:33:44] Porque muchas veces nosotros
+[01:33:46] vamos a mercar incluso o compramos
+[01:33:48] muchos utensilios en obra pasa mucho que
+[01:33:50] listan muchas cosas. Yo no quiero la
+[01:33:52] lista de todo, yo quiero un resumen.
+[01:33:54] Entonces, acá,
+[01:33:56] ¿qué va a ser? Cow va a entrar a la
+[01:33:59] carpeta,
+[01:34:01] va a mirar cada uno de los documentos y
+[01:34:04] me va a generar este nuevo archivo de
+[01:34:07] Excel con toda la información que tengo
+[01:34:10] dentro de esta carpeta. Esto lo hace en
+[01:34:13] minutos mientras tú y yo estamos
+[01:34:14] conversando acá. Esto tú lo puedes
+[01:34:17] llevar a un nivel de ejecución
+[01:34:19] increíble. Y ahí es donde te digo, o
+[01:34:21] sea, no quiero que mires solo el ejemplo
+[01:34:25] que estoy haciendo, sino que pienses más
+[01:34:26] allá de la caja y cómo lo aplicas esto
+[01:34:28] en tu día a día y cómo puedes
+[01:34:29] implementarlo. Mira, ejecutando los
+[01:34:31] comandos de la computadora, yo puedo
+[01:34:33] entrar y ver qué es lo que está
+[01:34:34] haciendo. Puedo mirar aquí cuáles son
+[01:34:35] los recursos que está utilizando.
+[01:34:37] Entonces, está utilizando el club
+[01:34:38] desktop. Puedo ver absolutamente todo lo
+[01:34:40] que está haciendo para mí. Esto es
+[01:34:43] increíble.
+[01:34:45] ¿Cuánto te demorarías si tú hicieras
+[01:34:47] esto manual? Por ejemplo, profe, yo
+[01:34:50] quiero preguntarte a ti,
+[01:34:53] ¿qué pasaría o qué hubiera pasado?
+[01:34:55] Porque ya pasó el tiempo, ya lo que fue
+[01:34:56] fue, ¿verdad? ¿Qué hubiera pasado si
+[01:34:58] nosotros hubiéramos tenido esto hace 8
+[01:35:00] años
+[01:35:02] cuando nació la empresa? Profe,
+[01:35:03] profe,
+[01:35:04] hubiera sido una maravilla, profe,
+[01:35:06] porque imagínate todas las facturas que
+[01:35:09] en ese momento también las ps de esa
+[01:35:11] época pues ni siquiera leían la
+[01:35:14] información de una factura manual,
+[01:35:16] teníamos que tipificar.
+[01:35:19] Entonces, imagínense, o sea, si esto
+[01:35:21] hubiera existido hace 8 años hubiera
+[01:35:24] sido maravilloso, porque aquí, vean,
+[01:35:27] depende de la persona, se puede demorar
+[01:35:29] una hora, 2 horas, 5, bueno, 5 minutos
+[01:35:34] es super rápido, 20 minutos, 30 minutos,
+[01:35:37] pero así sea, así sea que aquí este
+[01:35:41] cloud se demore, no sé, 10, 15 minutos
+[01:35:44] en hacerlo, te está ahorrando tiempo a
+[01:35:46] ti para que tú puedas hacer otras cosas
+[01:35:49] en ese momento. Así que maravilloso.
+[01:35:53] Así es, profe. Estas herramientas son
+[01:35:55] sensacionales.
+[01:35:56] Y recuerda que yo te mencioné lo del
+[01:35:59] tipo de modelo. Bueno, puede ser también
+[01:36:02] el tipo de modelo, pero mira, ya está
+[01:36:03] revisando los facturas. Pueden hacer
+[01:36:06] puede ser puede ser muchas cosas y ahí
+[01:36:08] está la importancia de que tú te estés.
+[01:36:10] Ah, mira, este modelo de razonamiento me
+[01:36:13] sirve para quizás tareas más sencillas.
+[01:36:15] Este modelo de razonamiento me sirve
+[01:36:17] quizás para tareas mucho más robustas.
+[01:36:20] ¿Qué me sirve? O sea, ¿para qué para qué
+[01:36:24] modelo o para qué actividad yo puedo
+[01:36:26] utilizar un modelo en concreto? Recuerda
+[01:36:29] el ejemplo del Ferrari, o sea, no
+[01:36:31] necesitamos un carro o quizás no
+[01:36:34] queremos un carro para una ciudad donde
+[01:36:36] no puedo sacarle el mayor jugo a ese
+[01:36:37] carro. No, no es posible. Necesitamos
+[01:36:40] estar de acuerdo con el modelo para así
+[01:36:42] también no consumir tantos recursos de
+[01:36:44] esta herramienta superpererosa. Un
+[01:36:46] modelo para cada tarea. Eso también es
+[01:36:49] importantísimo para que te lo lleves. Y
+[01:36:51] aquí estamos viendo un ejemplo más de
+[01:36:53] todo lo que podemos hacer. Ya estás
+[01:36:56] pensando en lo que vas a aplicar, ya
+[01:36:58] estás pensando en todo lo que tú vas a
+[01:37:00] implementar. Coloca ahí, sí, sí, sí, sí,
+[01:37:03] sí, sí, sí, sí, sí. Quiero ver ese chat
+[01:37:05] a reventar de sis porque aquí el
+[01:37:09] objetivo es abrir el abanico de
+[01:37:11] oportunidades. Aquí lo que está haciendo
+[01:37:12] es viéndolo. Mira, se leyó, se leyó, se
+[01:37:15] leyó. Está leyendo cada uno de los
+[01:37:16] comandos, leyó los archivos, se junta el
+[01:37:18] comando de la computadora, sigue los
+[01:37:20] pasos, pasos pasos a pasos. Profe, los
+[01:37:23] chicos están viendo, mira, está
+[01:37:24] guardando el archivo ya en mi
+[01:37:25] computadora. Aquí se demoró porque
+[01:37:27] escogí un modelo pequeño, pero vamos a
+[01:37:29] Mira, ya no no. Yo espero que hayas
+[01:37:31] muchos sit en ese chat, profe. Espérame
+[01:37:34] porque mira esto ya generó el archivo
+[01:37:37] acá. Control. O sea, si yo lo hubiera
+[01:37:39] hecho esto paso a paso, aquí hay una
+[01:37:41] cierta cantidad de documentos, pero
+[01:37:42] imagínate donde tuviera miles, millones.
+[01:37:45] Voy a bajar por acá. Míralo acá.
+[01:37:48] Wow. Mira esto, profe, qué organización,
+[01:37:52] ¿no? Lo mejor de todo es que identificó
+[01:37:55] que yo tenía eh facturas en otra moneda,
+[01:37:59] es decir, que no me está sumando dólares
+[01:38:00] con pesos colombianos. Mira, aquí me
+[01:38:02] dice una tabla resumen de cuánto en COP
+[01:38:05] y cuánto en en dólares. Wow, profe, esto
+[01:38:09] en 5 minutos creo que se demoró. Lo que
+[01:38:11] duramos hablando es demasiado increíble.
+[01:38:14] Todo esto me da un resumen incluso todo
+[01:38:17] lo que yo puedo hacer acá. O sea, no,
+[01:38:19] profe, para mí realmente esta es una de
+[01:38:22] las herramientas que donde tú comprendes
+[01:38:25] cómo funciona, le sacas el mayor jugo. Y
+[01:38:28] ahora nosotros ya vimos ese línea
+[01:38:32] intermedia entre un asistente y un
+[01:38:33] agente y el siguiente paso es aprender a
+[01:38:37] construir agentes de inteligencia
+[01:38:39] artificial. Recuerda el agente que puede
+[01:38:42] ejecutar tareas por ti, que hace tareas
+[01:38:45] para ti, que cumple con un objetivo para
+[01:38:47] ti, porque miren, esta fue la base para
+[01:38:52] entender la creación de una agente de
+[01:38:53] día desde cero, que lo vamos a hacer en
+[01:38:56] la clase del día de mañana y es por eso
+[01:39:00] que tengo un spoiler para todos ustedes
+[01:39:03] aquí que están super atentos. Quiero
+[01:39:05] mostrarles acá. Voy a voy a abrir aquí
+[01:39:08] mi mi mi página. Miren, vamos a hacer lo
+[01:39:11] siguiente. Voy a colocar acá un correo.
+[01:39:15] Voy a redactar un correo. Voy a colocar
+[01:39:18] acá dudas de master. Entonces, hola,
+[01:39:22] ¿cómo estás? Supercortoso, ¿cierto?
+[01:39:26] Quiero más información. Voy a colocar
+[01:39:29] acá más información
+[01:39:32] sobre Ay.
+[01:39:35] Ay, el máster listo de por ejemplo.
+[01:39:39] Saludos corteses Ingrid. ¿Cierto? Voy a
+[01:39:43] colocar esa información. Voy a colocar
+[01:39:44] aquí mi remitente, vamos a enviar este
+[01:39:46] correo y lo que voy a hacer ahora es
+[01:39:48] enviarlo. Okay. Enviarlo a dónde. Mira,
+[01:39:51] esto es lo que nosotros vamos a aprender
+[01:39:53] el día de mañana. Vamos a ver cómo
+[01:39:55] funciona este flujo de automatización
+[01:39:58] para que tú puedas ver las respuestas de
+[01:40:00] manera automática dentro de tu sistema.
+[01:40:05] Mira esto. Envía respuestas. ¿Cómo lo
+[01:40:07] puedo ver? Y acá si yo entro, mira esto,
+[01:40:12] tengo un correo que ha sido respondido
+[01:40:16] por un agente de IA donde me da incluso
+[01:40:19] el acceso a Daxus con la página
+[01:40:23] información. mi tono, cómo hablo, qué
+[01:40:25] digo. Mira, hola, Ingrid, sabe mi
+[01:40:28] nombre. Todo bien, gracias por
+[01:40:30] escribirnos. la formación de experto en
+[01:40:32] la inteligencia artificial, toda la
+[01:40:33] información, un lenguaje, un contexto,
+[01:40:37] todo lo que nosotros tenemos acá dentro
+[01:40:40] de la empresa automatizado en un agente.
+[01:40:44] Eso es realmente increíble porque yo
+[01:40:46] quiero que tú entiendas que automatizar
+[01:40:49] tareas con agentes de IA es la nueva
+[01:40:51] tendencia del mercado para los próximos
+[01:40:55] años. Eso no solamente lo digo yo, lo
+[01:40:58] hemos visto en el mercado y las noticias
+[01:41:00] y datos hablan por sí solos. Empresas en
+[01:41:04] Colombia avanzan hacia la IA agéntica,
+[01:41:07] pero el reto será la supervisión humana.
+[01:41:09] Por ejemplo, en México el 89% de los
+[01:41:12] líderes planea incorporar agentes de
+[01:41:14] este año. Chicos, esto es ya, esto es
+[01:41:17] hoy. Ya en Colombia el 90% prevé hacerlo
+[01:41:20] en los próximos 12 a 18 meses. ¿Qué
+[01:41:22] quiere decir eso? Que eso es ya también.
+[01:41:24] Ahora, países como Argentina, México,
+[01:41:27] Colombia registran pagos que van entre
+[01:41:29] los 10 y $ por hora. Por hora para estos
+[01:41:33] perfiles. El potencial de crecimiento es
+[01:41:35] enorme para los próximos años y empresas
+[01:41:37] incluso como Bimbo, para quien quizás
+[01:41:39] hemos escuchado esta multinacional, ya
+[01:41:42] está implementando más de 650 agentes de
+[01:41:44] día desplegados en áreas como servicio
+[01:41:46] al cliente, logística y ventas. Las
+[01:41:49] empresas ya están implementando cada una
+[01:41:51] de estas cosas y es por eso que es
+[01:41:54] superimportante
+[01:41:55] entender por qué pasa esto. Y es que
+[01:41:59] existe el miedo de decir, "La
+[01:42:02] inteligencia artificial nos va a quitar
+[01:42:03] el trabajo y no no serás reemplazado por
+[01:42:07] será reemplazado por alguien que
+[01:42:10] realmente la domine, por alguien que
+[01:42:13] entienda que el cambio y la
+[01:42:16] adaptabilidad es ahora. Y entendiendo la
+[01:42:19] importancia del cambio, es que vamos a
+[01:42:22] lograr
+[01:42:25] aplicar a estas vacantes, aplicar a cada
+[01:42:27] uno de estos negocios y aquellas
+[01:42:29] personas que tomen la decisión de
+[01:42:30] aprender van a ser quienes se destaquen.
+[01:42:32] Es así, es así, chicos. Es importante
+[01:42:35] que tú lo entiendas, ¿vale? Por eso
+[01:42:38] tienes que venir a la clase de mañana,
+[01:42:40] ¿vale? Y vamos a continuar con algo que
+[01:42:42] me encanta, porque recuerdan que tengo
+[01:42:44] una sorpresa para ustedes. Tengo un
+[01:42:47] regalo para quienes se quedaron hasta el
+[01:42:49] final y es un material especial que
+[01:42:50] preparamos con mucho amor para todos
+[01:42:52] ustedes. Voy a mostrarles a continuación
+[01:42:56] este superrealo que preparamos. Miren,
+[01:42:58] chicos, es un regalo o una guía, mejor
+[01:43:01] dicho, donde puedes armar tu mapa de
+[01:43:03] carrera con agentes de inteligencia
+[01:43:04] artificial. El primer agente a nuevas
+[01:43:06] oportunidades profesionales, cosas que
+[01:43:08] tú puedes hacer. Mira, parte uno, el
+[01:43:11] mapa, ecosistema, entendimiento,
+[01:43:12] planificación, construcción, cómo lo
+[01:43:14] creas paso a paso. Creas tu Wordbook,
+[01:43:16] hacia dónde vas, qué área profesional.
+[01:43:19] Tenemos un checklist. Este material es
+[01:43:20] increíble con una presentación premium,
+[01:43:23] genial, hecho con mucho, mucho amor.
+[01:43:26] Aquí agentes, mira cuáles son las
+[01:43:28] herramientas que puedes destinar a cada
+[01:43:29] uno de estos agentes que quieres hacer.
+[01:43:32] muy importante y es un regalo que hemos
+[01:43:34] preparado con mucho, mucho amor. Por
+[01:43:37] eso, en este momento el equipo va a
+[01:43:40] colocar el enlace en el chat y la
+[01:43:42] descripción. Ojo, es un regalo solo para
+[01:43:45] las personas que nos acompañaron en
+[01:43:48] vivo,
+[01:43:49] ¿vale? Ya puedes descargarlo allí. Y
+[01:43:53] quiero preguntarte algo. ¿Te está
+[01:43:56] gustando aprender con nuestra
+[01:43:57] metodología? Quiero que comentes yo en
+[01:43:59] el chat. ¿Te está gustando? Estás
+[01:44:01] aprendiendo, estás llevando tu
+[01:44:03] conocimiento a otro nivel, estás
+[01:44:05] entendiendo el potencial de todo lo que
+[01:44:06] puedes hacer. Profe, ¿qué dicen las
+[01:44:10] personas? Ay, yo yo yo en esos chats sí
+[01:44:16] les encanta nuestra metodología. Profe,
+[01:44:19] profe, qué metodología tan espectacular.
+[01:44:22] Y es que hay algo que quiero que les
+[01:44:23] quede s super claro y es que nosotros no
+[01:44:25] es que la hayamos creado de la noche a
+[01:44:27] la mañana, fue un proceso que hemos
+[01:44:30] testeado con cientos de empresas y con
+[01:44:31] cientos de alumnos para que ustedes al
+[01:44:33] final de cada clase, al final de cada
+[01:44:35] curso, entiendan todo el potencial que
+[01:44:38] pueden lograr con todos los métodos,
+[01:44:41] aprendizajes, inteligencia, con todas
+[01:44:43] las herramientas que existen en el
+[01:44:44] mercado laboral.
+[01:44:46] Así es, profe. Y me encanta ese
+[01:44:48] entusiasmo, me encanta que les encante
+[01:44:51] la metodología porque tengo algo super
+[01:44:54] importante que decirles a todos ustedes
+[01:44:56] y es que el día de mañana vamos a tener
+[01:44:59] la apertura de inscripciones para la
+[01:45:02] nueva corte de nuestro máster en
+[01:45:04] inteligencia artificial, nuestro
+[01:45:07] programa completo para dominar la IA con
+[01:45:09] una oferta superespecial de Black
+[01:45:11] Friday. Y esto me emociona muchísimo
+[01:45:13] porque para quienes quizás no conocen
+[01:45:15] quizás este evento maravilloso, el Black
+[01:45:18] Friday ocurre en noviembre y es un
+[01:45:21] periodo del año donde las empresas hacen
+[01:45:23] muchos, muchos descuentos, hacen grandes
+[01:45:28] descuentos, las grandes empresas del
+[01:45:30] mundo. Y es por eso que esta es la
+[01:45:33] última oportunidad para que tú puedas
+[01:45:36] ingresar a nuestro Máster en
+[01:45:37] inteligencia artificial con una oferta
+[01:45:40] exclusiva para este fin de año. Y sí,
+[01:45:44] nos hemos adelantado con este descuento
+[01:45:46] y decidimos hacer una oferta anticipada
+[01:45:48] porque vamos a abrir estas inscripciones
+[01:45:52] el día de mañana al finalizar la clase.
+[01:45:55] Y tú te preguntarás, yo mañana te voy a
+[01:45:57] dar más detalle, no te preocupes, pero
+[01:45:59] quiero darte un spoiler. ¿Qué viene acá?
+[01:46:01] Clases grabadas para ver a tu ritmo.
+[01:46:03] Seguimiento directo, nivel básico hasta
+[01:46:06] nivel avanzado. Soporte para preguntas.
+[01:46:09] Comunidad de estudiantes que la amamos.
+[01:46:11] Es una comunidad increíble. Certificados
+[01:46:13] profesionales y material premium. Tú
+[01:46:15] viste el material que te regalamos el
+[01:46:17] día de hoy. Ahora imagínate el material
+[01:46:19] que encuentras dentro de nuestra
+[01:46:20] academia. Es por eso que debes volver a
+[01:46:24] la clase de mañana, donde vamos a
+[01:46:27] construir nuestro primer agente con N8N
+[01:46:30] y vamos a construirlo de una manera
+[01:46:32] profesional. Una gente que de verdad,
+[01:46:35] chicos, ustedes van a decir, "¿Qué voy a
+[01:46:38] aprender todo eso en una clase?" Sí, las
+[01:46:41] bases de hoy te van a servir para
+[01:46:43] aprender y construir una gente muy
+[01:46:46] profesional mañana. Te espero mañana.
+[01:46:48] Tienes que agendarlo ya en tu
+[01:46:50] calendario. Agéndalo para venir mañana a
+[01:46:52] la clase porque es superimportante todo
+[01:46:54] lo que vamos a aprender. ¿Listo? Y aquí
+[01:46:57] les comparto la frase del día. Recuerden
+[01:47:00] que les dije que las iba la iba a
+[01:47:02] mencionar en cualquier momento. Ahorita
+[01:47:04] estoy avisando cuándo la menciono, pero
+[01:47:05] quizás mañana no. Quizás mañana la
+[01:47:07] mencione durante la clase, no sabemos en
+[01:47:09] qué momento. Anótatela, anótatela porque
+[01:47:12] es importante para que pidas tu
+[01:47:13] certificado de participación. ¿Listo? Y
+[01:47:17] antes de terminar de cerrar con broche
+[01:47:20] de oro esta excelente clase, tengo un
+[01:47:22] desafío para todos ustedes el día de hoy
+[01:47:25] y quiero que tomen su celular, ¿listo?
+[01:47:26] Tomen su celular y vayan a su Instagram.
+[01:47:30] Abran Instagram y busquen Daxus Latam. Y
+[01:47:33] en Dax Zlatam quiero que comenten la
+[01:47:35] primera foto que encuentran allí donde
+[01:47:37] estoy yo y comenta qué te pareció la
+[01:47:40] clase. Y adicional a eso quiero que
+[01:47:42] etiquetes a un amigo. Etiqueta esa
+[01:47:45] persona que tú dices, "Profe Ingrid,
+[01:47:47] Julanito de tal, Francisco, Diego, Sofi,
+[01:47:51] tienen que estar acá. Ellos tienen que
+[01:47:53] aprender todo lo que tenemos aquí." Y
+[01:47:55] claramente síguenos en nuestro perfil,
+[01:47:57] tanto en Instagram como aquí en YouTube,
+[01:47:59] que tenemos muchas cosas increíbles para
+[01:48:01] ustedes. Y vamos por este desafío hoy,
+[01:48:04] profe. Vamos a romper ese récord hoy en
+[01:48:06] clase en vivo porque yo sé que las
+[01:48:08] personas están superemocionadas como yo
+[01:48:11] con todo lo que hemos aprendido hoy.
+[01:48:12] ¿Qué dice esos comentarios? Por favor,
+[01:48:16] no es en el chat donde estamos hoy, es
+[01:48:18] en Instagram.
+[01:48:19] Es en Instagram. Recuerden seguirnos
+[01:48:22] y ir a la última. De hecho, por aquí hay
+[01:48:25] un comentario que me gustó mucho de
+[01:48:27] Dagne eh Valén, a pesar de que no
+[01:48:30] etiquetó a sus compañeritos, dice,
+[01:48:33] "Super mega increíble, con temas muy
+[01:48:35] relacionados que casi uno no sabía tanto
+[01:48:37] de la inteligencia artificial. Me
+[01:48:38] encanta la clase y seguiré juiciosa en
+[01:48:40] cada clase para tener más conocimiento
+[01:48:42] de lo que puede ayudar en mi formación
+[01:48:44] profesional. De eso se trata. De eso se
+[01:48:47] trata 100%. También, por ejemplo, acá
+[01:48:50] tenemos varias personas comentando,
+[01:48:52] profe, eso están como locos. Por
+[01:48:54] ejemplo, Alfonso, excelente clase,
+[01:48:57] profe, anímese. ¿Tú qué leíste por ahí?
+[01:48:59] Sí, profe, veo muchas como, "Qué
+[01:49:01] maravillosa esta clase, están
+[01:49:02] etiquetando a sus conocidos, amigos,
+[01:49:04] familiares y eso me encanta, está
+[01:49:06] perfecto." Pero, ¿y el comentario,
+[01:49:08] ¿dónde está el comentario, chicos? ¿Qué
+[01:49:10] les pareció? ¿Qué les encantó de esta
+[01:49:11] clase? Quiero saber. Cowork, ¿qué les
+[01:49:14] encantó? Los Hems, muy interesante.
+[01:49:17] Buena la clase, increíble, super bueno,
+[01:49:19] excelente, espectacular. Sí, estuvo
+[01:49:22] espectacular. Y el ánimo de ustedes,
+[01:49:23] chicos, estuvo increíble. Me encanta.
+[01:49:26] Pero quiero más, quiero más sazón,
+[01:49:28] batería y reggaetón. Quiero que me digan
+[01:49:30] más cosas allí en ese chat. Quiero saber
+[01:49:33] en los comentarios, en los comentarios,
+[01:49:35] perdónenme. A ver, aquí dice, eh, Mati
+[01:49:39] Vortex, "Me encantó la clase, aprendí
+[01:49:41] rápidamente sobre agentes de IA, buen
+[01:49:43] ritmo y dinámico. Eh, les va a servir y
+[01:49:46] comentó y etiquetó a sus colegas. Me
+[01:49:48] encanta. E aquí mira, profe eh Pine Pine
+[01:49:54] apple puede ser profesora, mi esposa
+[01:49:57] Luisa y yo. Miguel, estamos emocionados
+[01:49:59] desde Caracas, Venezuela. Fabio, Joan,
+[01:50:01] Andrés, únanse ahí. Te faltó colocar el
+[01:50:03] aro, pero me encanta. Una cosa este.
+[01:50:06] Dime, dime. Dale, dale.
+[01:50:08] Mira, mira, mira. Diego Fernando Trejos,
+[01:50:10] un nivel muy alto de información. Me
+[01:50:13] encantó el manejo tan profesional de la
+[01:50:16] profe Ingrid. Aquí C dice, "Tengo muchas
+[01:50:19] dudas, pero igual tengo mucha
+[01:50:21] disposición para aclararlas." Y es que
+[01:50:23] sí, claro, es me encanta que tengas
+[01:50:25] muchas dudas y me encanta que tengas
+[01:50:26] mucha apertura en aprendizaje porque eso
+[01:50:28] significa que te está comenzando a
+[01:50:30] llamar la atención y que te está
+[01:50:32] comenzando, mejor dicho, que estás
+[01:50:33] comenzando a decir, "Ay, esto tiene
+[01:50:35] demasiado potencial." Y me encanta
+[01:50:38] también lo que dijo Mamor, que dice
+[01:50:41] Maror, perdón, Maror. Yo Mamor, maror. Y
+[01:50:45] es excelente clase. Pensé que iba a ser
+[01:50:47] de lo mismo de siempre que uno muestra,
+[01:50:50] pero es que esto fue demasiado completo,
+[01:50:53] muy bueno. Y eso que solo fue la clase
+[01:50:55] uno, profe Ingrid, imagínate todo lo que
+[01:50:58] van a encontrar en las próximas clases.
+[01:51:01] ¿Tú qué alcanzas a leer por ahí, profe?
+[01:51:03] Brian dice, "Excelente clase. La no nos
+[01:51:05] reemplazará. Nosotros seremos quienes
+[01:51:07] adoptemos la habilidad de entenderla, de
+[01:51:08] hablar con ella para ir a un nivel más
+[01:51:10] allá de lo que nos pide o nos exige en
+[01:51:12] nuestras empresas. Definitivamente
+[01:51:14] profesionales diferenciados. Me encanta.
+[01:51:16] Tengo muchas, ah, bueno, sí, esa ya la
+[01:51:18] leí. Tengo muchas dudas, increíble
+[01:51:19] clase, me encanta. Pero, profe, ¿sabes
+[01:51:22] qué es lo que más me llama la atención
+[01:51:23] de todos os comentarios? que ustedes
+[01:51:26] están aprendiendo y eso me llena a mí
+[01:51:28] muchísimo el corazón porque de eso se
+[01:51:30] trata, de que lo que yo te estoy
+[01:51:31] enseñando de verdad tú digas, "Wow, qué
+[01:51:33] increíble poder aprender todas estas
+[01:51:35] cosas, me fascina." Y profe, creo que ya
+[01:51:38] llegamos a la meta y me encanta, profe,
+[01:51:41] veo puros excelente. Me gusta la clase.
+[01:51:43] Estaré mañana nuevamente y claro que sí,
+[01:51:46] los esperamos. Espectacular. Muchas
+[01:51:49] cosas. Profe, ¿tú ves algún otro
+[01:51:50] comentario de que quieras mencionar o te
+[01:51:52] despides de los chicos?
+[01:51:55] Profe, ay veo otro. Mira, muy buena, muy
+[01:51:57] interesante la inducendo
+[01:51:59] muchos comentarios.
+[01:52:00] Así es, me encanta. Y la
+[01:52:02] de hecho logramos la meta, profe.
+[01:52:04] Sí. Wow. Aquí dicen que está increíble
+[01:52:07] las personas.
+[01:52:08] Superamos, de hecho.
+[01:52:09] Wow. En serio, profe. Wow.
+[01:52:11] Sí, superado. Lo logramos en la clase de
+[01:52:14] hoy, profe.
+[01:52:16] Excelente. Me encanta. S. Vamos a leer y
+[01:52:18] darle mucho amor a todos sus
+[01:52:20] comentarios. Gracias, de verdad. Muchas
+[01:52:23] gracias a todos los que participaron.
+[01:52:24] Los vemos mañana. Mañana. Recuerden aquí
+[01:52:28] si no estás en el grupo de WhatsApp,
+[01:52:30] únete a través del enlace en la
+[01:52:32] descripción de YouTube. Aquí abajo, acá
+[01:52:34] abajo, abajo, abajo, en la descripción
+[01:52:36] vas a poder encontrar el enlace para
+[01:52:38] unirte a un a un grupo de WhatsApp si
+[01:52:40] todavía no estás en uno. Los materiales
+[01:52:42] de la clase de hoy serán enviados a los
+[01:52:44] grupos de WhatsApp cuando terminemos la
+[01:52:45] transmisión en vivo. Entonces, muy
+[01:52:47] pendientes allí. Y el regalo es
+[01:52:50] solamente para las personas que
+[01:52:51] estuvieron en vivo aquí
+[01:52:52] supercprometidas. Lo vamos a dejar en la
+[01:52:54] descripción de YouTube por unos
+[01:52:55] minutitos más para que puedan
+[01:52:57] descargarlo sin ningún problema. Quizás
+[01:52:59] algunos que llegaron tarde y ese regalo
+[01:53:01] es para ustedes con mucho amor. Así que
+[01:53:04] recuerden mañana por favor en sus en sus
+[01:53:08] teléfonos allí van a colocar la alarma
+[01:53:11] mañana 7:30 pm hora Colombia por el
+[01:53:15] canal de Daxos Latam. sigan nuestro
+[01:53:17] canal también para que les llegue la
+[01:53:19] notificación. Nos vemos porque vamos a
+[01:53:21] construir nuestro primer agente de
+[01:53:22] automatización con N8N y vamos a
+[01:53:26] aprender más más de lo que aprendimos
+[01:53:29] acá. Así que muchísimas gracias a todos
+[01:53:32] por venir y nos vemos el día de mañana.
+[01:53:35] Descansen. Adiós. Gracias. Nos vemos.
+[01:53:39] Ciao ciao ciao.

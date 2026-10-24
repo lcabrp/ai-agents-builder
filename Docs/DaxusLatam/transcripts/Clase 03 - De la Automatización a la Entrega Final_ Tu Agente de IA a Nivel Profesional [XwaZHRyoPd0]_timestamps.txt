@@ -1,0 +1,3437 @@
+[07:13] Mi nombre es Sócrates Cabral, ingeniero
+[07:15] industrial de profesión. Actualmente,
+[07:17] gracias a los cursos que he hecho con
+[07:19] los agentes, conocí una herramienta que
+[07:21] llama N89N y de verdad el cambio fue
+[07:24] mucho más alto porque proceso que se
+[07:26] hacían manuales en la compañía lo estoy
+[07:29] ahora automatizando eh de forma gradual
+[07:31] a través de estas herramientas. El
+[07:33] cambio fue totalmente brutal, un salto
+[07:36] exponencial, sub cargo, mejores bonos y
+[07:39] esto es lo que realmente hace la
+[07:42] diferencia en las empresas. una de las
+[07:44] mejores inversiones que he hecho en mi
+[07:45] vida, eh, por lo que he obtenido y por
+[07:48] lo bueno y seguir aprendiendo.
+[07:49] Pude obtener el trabajo en el que estoy
+[07:51] actualmente con el que aumenté un 25% de
+[07:53] mi salario. Es un trabajo híbrido, solo
+[07:55] voy tres veces a la semana a la oficina
+[07:57] y un año después me aumentaron el 10% de
+[08:00] mi salario.
+[08:01] Me inscribí al máster y lo que más me
+[08:03] desmarcó fue el método del prom Ideal,
+[08:05] una estructura para comunicarte con la
+[08:07] IA de forma precisa. Aprendí a eliminar
+[08:10] alucinaciones y errores hasta lograr
+[08:13] exactamente lo que necesitas de ella.
+[08:15] Hoy los aplico en mi día a día. Entrego
+[08:17] reportes en menor tiempo y reviso
+[08:19] muestras de auditoría más grandes. El
+[08:21] impacto fue tan poderoso, gracias a
+[08:23] Dios, que hoy soy jefe de auditoría.
+[08:25] Tuve un aumento de $500 mensuales
+[08:28] adicionales a los que ya ganaba. que
+[08:29] tuvieron crecimiento laboral y económico
+[08:32] triplicando mi salario en ese momento.
+[08:34] Gracias a todo lo que ofrece la
+[08:36] plataforma Daxus, logré triplicar mi
+[08:39] salario hoy en día,
+[08:40] ya que pasé de ser alguien que solo
+[08:41] llenaba tablas a un analista de business
+[08:44] intelligence de alto valor estratégico.
+[08:46] Hoy mi puesto no cambió, pero yo sí. Ya
+[08:50] he duplicado mi salario, mi voz tiene
+[08:53] peso en la organización y soy parte de
+[08:56] la toma de decisiones de mi sector.
+[08:58] Conseguí una oportunidad como director
+[09:00] de operaciones para una empresa en los
+[09:01] Estados Unidos también, donde a pesar de
+[09:03] que quizá la posición es un poco menor a
+[09:06] la que tenía, el salario es casi el
+[09:08] doble con muchas oportunidades
+[09:10] crecimiento.
+[09:11] Cambié el trabajo, aumenté mis ingresos
+[09:13] aproximadamente un 25%. Hoy en día soy
+[09:16] consultora, entonces tengo como varias
+[09:18] empresas y varios clientes.
+[09:20] Puedo decir que pasé de un sueldo mínimo
+[09:22] a tres veces mi salario, de tener 20
+[09:24] asesores a mi cargo a tener 200. Hoy soy
+[09:26] un jefe de operaciones que eh innova en
+[09:29] la inteligencia artificial. Hoy, de
+[09:31] hecho, me entregaron un nuevo bot, una
+[09:34] herramienta propia en la cual fui
+[09:35] cocreador.
+[09:36] Gracias a estos cursos, en 6 meses,
+[09:38] conseguí una promoción en la que aumenté
+[09:40] mi ingreso un 30%, lo cual fue muy
+[09:42] importante y muy motivador. Recomendaría
+[09:45] los cursos de Daxus a todas las personas
+[09:47] que se sientan así, que sientan que
+[09:49] puedan dar más, que saben que pueden dar
+[09:51] más.
+[10:03] Hola, hola a todos. ¿Cómo estamos? ¿Cómo
+[10:06] está la energía? ¿Cómo nos encontramos
+[10:09] en esta noche, nuestra tercera clase?
+[10:12] ¿Cómo están todos? Quiero saber, profe
+[10:15] Say, tú que estás allí tras bambalinas,
+[10:17] cuéntame cómo está la energía en el
+[10:19] chat, quiero saber.
+[10:21] Buenas y sean super bienvenidos también
+[10:24] por aquí tras bambalinas a la clase
+[10:26] número tres porque vamos a hacer nuestra
+[10:29] automatización pero con una entrega
+[10:31] final super pro nivel pro max elevado
+[10:35] mejor dicho 10 de 10 final no va más
+[10:38] punto final y pero por aquí la energía,
+[10:42] profe, altisisísima,
+[10:46] profe, me encanta ese entusiasmo, me
+[10:50] encanta
+[10:51] esa energía y hoy tenemos nuestra clase
+[10:54] número tres de inmersión en agentes de
+[10:56] inteligencia artificial. Hoy vamos a
+[10:59] pasar de esa automatización, incluso a
+[11:02] construir una nueva automatización para
+[11:04] entregarla con un nivel profesional.
+[11:06] Ayer ya construimos algo genial y hoy
+[11:08] vamos a crear otro proyecto desde cero
+[11:10] juntos. ¿Listo? Quiero saber para
+[11:13] iniciar esta espectacular aula dónde
+[11:17] están ya mis alumnos. ¿Quién ya se
+[11:20] convirtió en alumno de Daxus? Quiero que
+[11:22] comenten en el chat. Soy alumno, soy
+[11:25] alumna. Quiero darles la bienvenida,
+[11:28] quiero saludarlos. Profe, mencióname por
+[11:29] ahí alguno de nuestros alumnos, por
+[11:32] favor, que están super juiciosos y que
+[11:34] estén en esta aula me demuestra que
+[11:36] ustedes están comprometidos con su
+[11:38] formación. Profe, ¿están los presentes
+[11:40] nuestros alumnos? Sí, hay un montón de
+[11:43] personas y alumnos que están presentes
+[11:45] como Eric, Berito, María José, eh
+[11:49] Cristian, Héctor, Carmen, Daniel, Joel,
+[11:52] Paul, Emy, Ariel. Bueno, acá me podría
+[11:55] quedar un buen rato,
+[11:59] ¿no? Hay un montón, un montón. Hay
+[12:00] muchos, muchos que ya hacen parte de
+[12:01] nuestra comunidad.
+[12:02] Bueno, profe, de entrada bienvenidos a
+[12:05] todos ustedes. Nos alegra muchísimo que
+[12:06] estén aquí. Hoy, chicos, quiero que me
+[12:09] presten muchísima atención porque
+[12:11] tendremos sorpresas para quienes están
+[12:14] aquí en vivo. Recuerden que estamos en
+[12:16] apertura anticipada de Black Friday y
+[12:17] hemos preparado cosas increíbles para
+[12:20] todos ustedes. Recordemos un poco cómo
+[12:22] funciona nuestra inmersión. El día lunes
+[12:25] tuvimos nuestra primera clase,
+[12:26] aprendimos a comunicarnos con la
+[12:27] inteligencia artificial, conocimos los
+[12:29] asistentes. El día de ayer aprendimos y
+[12:31] construimos nuestra primera
+[12:32] automatización con N8N y construimos
+[12:36] nuestro primer agente. El día de hoy
+[12:38] vamos a dar un paso más en ese escalón
+[12:40] de conocimiento. Vamos a construir otra
+[12:42] automatización muy muy interesante y
+[12:44] vamos a construirla a un nivel
+[12:46] profesional, a un nivel donde dicen,
+[12:49] "Pucha, de verdad, tú sabes todo ese
+[12:51] conocimiento." Claro que sí. Y mañana
+[12:53] vamos a tener también una clase
+[12:55] increíble donde vamos a ver tres pasos
+[12:57] para transformar esos agentes de
+[12:59] inteligencia artificial en ingresos
+[13:01] extra. Así que tengo mucho conocimiento
+[13:03] para compartir con ustedes. Vamos a
+[13:05] seguir adelante. Recordemos las reglas
+[13:08] de nuestro certificado. Uno, participar
+[13:11] en vivo todos los días. Dos, anotar la
+[13:14] frase que la voy a decir en cualquier
+[13:16] momento. Y ustedes son testigos de eso.
+[13:18] En cualquier momento la voy a decir.
+[13:20] Tres. Vamos a enviar el formulario el
+[13:22] día sábado a través de los grupos de
+[13:23] WhatsApp, así que tienes que estar en
+[13:24] uno de esos grupos y quien acierte las
+[13:28] cuatro frases que estoy diciendo a lo
+[13:30] largo de estas clases, va a poder
+[13:31] expedir su certificado sin ningún
+[13:34] problema. ¿Vale? Coordinemos porque a mí
+[13:36] me encanta coordinar y tener compromisos
+[13:38] con ustedes. Hashtag hasta el final.
+[13:40] Quiero que me comenten allí en el chat.
+[13:43] se van a quedar conmigo hasta
+[13:45] absolutamente el último minuto de esta
+[13:47] clase para aprovechar todo el
+[13:48] conocimiento que tengo para ustedes.
+[13:51] Profe, hashag hasta el final. ¿Compretos
+[13:54] estamos todos? ¿Qué dice el chat?
+[13:56] Sí, profe, supercprometidos para llegar
+[13:59] hasta el final. Y aquí eso me encanta
+[14:01] porque cuántas personas habrán llegado a
+[14:03] la clase número uno, no están hoy y vean
+[14:07] de todo el conocimiento que se están
+[14:08] perdiendo. Recuerden que todo lo nuevo
+[14:11] siempre al principio puede parecer muy
+[14:13] muy muy alejado de nuestra realidad,
+[14:15] pero entre más esfuerzo y más compromiso
+[14:18] nos pongamos para llegar hasta el final,
+[14:19] lo vamos a lograr.
+[14:21] Así es, profe. Eso es completamente
+[14:24] verdadero. Recordemos también para
+[14:26] coordinar van a recibir los materiales y
+[14:28] todos los promps que yo estoy ejecutando
+[14:30] en esta clase cuando finalice la clase.
+[14:33] No ejecutenmigo,
+[14:35] sigan adelante. Van a tener la
+[14:36] oportunidad de poder repetir de nuevo
+[14:38] esta clase y que puedan hacer paso a
+[14:39] paso, pausarla y demás. Estamos en vivo.
+[14:42] Entonces, sigue el libro de la clase y
+[14:44] anótate todo lo que te voy a contar hoy.
+[14:46] La duración de la clase es
+[14:47] aproximadamente 1 hora y 45 minutos para
+[14:50] que tú apartes de ese espacio y lo
+[14:52] destines a aprender muchísimo conmigo,
+[14:55] ¿vale? Ayer nosotros creamos un agente
+[14:59] profesional, ¿lo recuerdas? creamos un
+[15:01] agente muy muy completo que leía los
+[15:04] correos de soporte, entendía cada una de
+[15:07] las solicitudes y respondía solito. Y
+[15:10] ustedes son testigos de eso porque yo vi
+[15:11] algunos de ustedes enviando correos,
+[15:14] preguntando y demás, está funcionando y
+[15:16] funciona para cada una de sus
+[15:18] necesidades. Quedó cheque, quedó
+[15:20] funcionando. Es espectacular. Pero hoy
+[15:23] vamos a explorar nuevas posibilidades
+[15:26] con inteligencia artificial. Vamos a
+[15:28] recorrer otros senderos. Esta clase de
+[15:31] hoy, chicos, quiero decirles con mucha
+[15:33] alegría que es una clase exclusiva,
+[15:37] completamente nueva para ustedes. Es la
+[15:39] primera vez que vamos a dar esta clase
+[15:42] en vivo y gratuita, donde vamos a
+[15:44] explorar diferentes herramientas y vamos
+[15:46] a combinar diferentes recursos para
+[15:48] construir una solución, siempre con un
+[15:51] contexto que ahora te lo voy a dar. ¿Qué
+[15:52] vamos a trabajar en esta clase, profe
+[15:54] Ingita? Vamos a trabajar un formulario
+[15:56] de N8N que va a recibir los datos de
+[15:59] candidatos y su currículum en PDF, su
+[16:02] hoja de vida, como tú lo entiendas, esa
+[16:05] hoja de vida que muestra toda nuestra
+[16:06] experiencia. Eso es lo que va a recibir
+[16:08] este formulario. Vamos a trabajar con un
+[16:10] modelo de Antropic. Tú que te
+[16:11] preguntabas, "Profe, yo puedo trabajar
+[16:13] otros modelos diferentes". Sí, claro que
+[16:14] sí, los vas a poder trabajar y hoy te lo
+[16:16] voy a mostrar. Vamos a conectar esa base
+[16:19] de datos donde vamos a almacenar toda
+[16:20] esa información a clot. Fantástico,
+[16:23] fenomenal, porque es una herramienta que
+[16:25] está sonando muchísimo en el mercado. Y
+[16:28] por último, vamos a explorar artefactos
+[16:31] para construir un panel interactivo
+[16:34] creado a partir de un solo prompt. Así
+[16:38] es, con una comunicación efectiva. Así
+[16:40] que vamos a construir un nuevo proyecto
+[16:43] a partir de este contexto del cual yo te
+[16:45] cuento, un contexto real, un contexto
+[16:48] que se vive en las organizaciones. Vamos
+[16:51] a ver. Listo, todos s super preparados.
+[16:54] Profe, escriban allí en el chat, "yo yo
+[16:56] yo yoo yo." Sí, están preparadísimos
+[16:59] para todo lo que tengo que contarles hoy
+[17:01] porque quiero que saquen la libreta y el
+[17:03] papel. Tengo mucho conocimiento para
+[17:05] compartir. ¿Listo? Así que como ayer voy
+[17:08] a derrochar conocimiento. Profe, ¿sí
+[17:11] estamos preparados? ¿Están preparadas
+[17:12] las personas? Claro que sí. s super
+[17:15] preparados para seguir aprendiendo, para
+[17:17] romperla y para volverse esos
+[17:19] profesionales del futuro, pero hoy
+[17:21] mismo.
+[17:23] Así es, me encanta. Listo, continuamos
+[17:25] entonces. Proyecto Contexto. Pongámonos
+[17:28] nuestro sombrero de constructores de
+[17:31] agentes de inteligencia artificial y
+[17:33] automatizaciones.
+[17:35] Luma Marketing es una agencia que está
+[17:38] creciendo y abrió nuevas vacantes.
+[17:41] Esto suele pasar en las empresas cuando
+[17:43] una empresa escala, crece, aumenta su
+[17:47] personal. Es natural, ¿verdad? Porque
+[17:49] recuerden, la inteligencia artificial no
+[17:51] nos reemplaza. seremos reemplazados por
+[17:53] personas que saben manejar estas
+[17:55] herramientas de inteligencia artificial.
+[17:57] ¿Qué pasa? ¿Cuál es ese problema que
+[17:59] vamos a resolver?
+[18:01] Cada vacante, quiero que mires acá, cada
+[18:03] vacante recibe decenas de currículums en
+[18:06] PDFs y el equipo de recursos humanos,
+[18:09] RRH,
+[18:10] es recursos humanos, necesita evaluar a
+[18:13] todos con el mismo criterio, sin pasar
+[18:17] días leyéndolos uno por uno.
+[18:21] ¿Será que este no es un caso de la vida
+[18:22] real? ¿Será que aquí mis reclutadores,
+[18:24] mis personas que están de recursos
+[18:26] humanos no han pasado por esto? Miren
+[18:28] chicos, ese es un problema que nosotros
+[18:31] encontramos en las organizaciones.
+[18:34] Muchas veces cuando nosotros trabajamos,
+[18:37] por ejemplo, en una organización que
+[18:38] está creciendo, quizás no tenemos ese
+[18:41] departamento de reclutamiento creado.
+[18:44] Entonces, ¿qué es lo que pasa?
+[18:46] tercerizamos ese proceso. Entonces,
+[18:48] quizás contratamos alguna agencia
+[18:50] externa que puede que no conozca bien el
+[18:52] proceso o la empresa por dentro, los
+[18:56] costos de tercerizar se aumentan, no
+[18:58] solamente lo que tú pagas, sino que
+[19:00] luego dicen, "No, mira, necesitamos esta
+[19:01] otra información, necesitamos pagar esta
+[19:03] otra plataforma."
+[19:05] hay incremento de costos, hay
+[19:07] conflictos, hay problemas quizás o
+[19:10] muchas veces las empresas incluso se
+[19:12] quedan con esa información de todos los
+[19:13] candidatos que se presentaron para esa
+[19:15] vacante y en un mes tú dices, "Mira, voy
+[19:17] a abrir otra vacante para ese mismo
+[19:19] puesto." ¿Y quién tiene la data? Pues la
+[19:21] tercera, la la empresa con la que tú
+[19:24] tercerizaste ese servicio. Son cosas que
+[19:26] suelen pasar. O incluso nosotros abrimos
+[19:29] vacantes en LinkedIn y llegan muchísimos
+[19:31] correos, eh, correos no, sino va
+[19:34] personas presentándose a ese puesto y
+[19:36] muchas de ellas incluso quizás no están
+[19:38] preparadas o no aplican para esa vacante
+[19:40] en específico.
+[19:42] Es un problema real, es un problema que
+[19:44] nosotros podemos encontrar en el sector
+[19:46] real y para este problema también
+[19:48] nosotros podemos construir soluciones y
+[19:50] automatizaciones con agentes de
+[19:52] inteligencia artificial. Y eso es lo que
+[19:54] yo te voy a enseñar en esta noche.
+[19:56] ¿Listo? Aquí también hay algo super
+[19:59] importante y es entender que, chicos,
+[20:02] automatizar procesos como estos nos
+[20:06] permiten llevar soluciones reales al
+[20:08] mercado, al mercado laboral e
+[20:11] implementarlos incluso en tu área, en tu
+[20:13] sector, si esto lo necesitan en tu
+[20:15] empresa. Tú puedes incluso hacerlo. Pero
+[20:17] recordemos esto que también es demasiado
+[20:20] importante e interesante. Ninguna
+[20:22] automatización empieza en la
+[20:24] herramienta. ¿Te acuerdas? Nosotros lo
+[20:26] hablamos ayer. Ayer hablamos de que
+[20:29] necesitamos conocer ese flujo del
+[20:32] proceso. Es superneario. Y para este
+[20:35] caso y absolutamente todos los casos de
+[20:38] cualquier proceso o actividad que tú
+[20:40] quieras automatizar, necesitas conocer
+[20:43] de pie, de pie a p, el proceso de inicio
+[20:46] a fin, esa actividad que se ejecuta en
+[20:50] cada una de ellas. Por eso, para este
+[20:53] caso vamos a tener una descripción de la
+[20:55] rutina, el mismo método. Mira que es
+[20:58] igual como lo vimos ayer, pero es igual
+[21:00] y extremadamente importante. Plantémonos
+[21:04] acá. Proceso de selección. Si hay un
+[21:07] área que necesita una automatización
+[21:09] para el proceso de selección, necesito
+[21:11] conocer los pasos. Voy y me siento,
+[21:14] hablo con la persona que se encarga de
+[21:16] hacer todo este recogimiento o
+[21:18] recolectar las hojas de vida y
+[21:19] empezamos. Mira, el primer paso es que
+[21:22] el candidato pues envía su hoja de vida
+[21:24] o su currículum. El segundo paso es que
+[21:26] recursos humanos se encarga de descargar
+[21:28] el PDF o los archivos y los lee. El
+[21:32] tercer paso es comparar el perfil,
+[21:35] míralo acá, con los requisitos de esta
+[21:37] vacante, que también es extremadamente
+[21:39] importante y muchas veces cometemos
+[21:41] errores con enviar perfiles incluso muy
+[21:43] genéricos. Entonces, quizás llegan
+[21:44] muchas personas que puede que no
+[21:47] apliquen tan específico para ese cargo o
+[21:50] no somos lo suficientemente claros en
+[21:52] esa vacante. Por eso es importante
+[21:54] entender qué vamos a aplicar y cómo lo
+[21:57] vamos a aplicar. Cuarto, se da una nota
+[22:00] y escribe una evaluación acerca de ese
+[22:03] perfil. aplica, no aplica, quizás es un
+[22:06] posible candidato o definitivamente el
+[22:08] perfil no encaja en la vacante que se
+[22:10] está buscando. Quinto, registra todo en
+[22:13] una hoja de cálculo. Y sexto, decide a
+[22:16] quién llamar a la entrevista, o sea, ese
+[22:18] filtro que se hace para validar quién
+[22:21] aplica, quién no, quién si está
+[22:22] preparado y con quién podemos conversar
+[22:24] para ir de pronto a una prueba técnica,
+[22:27] todos esos siguientes pasos que pasan en
+[22:29] ese reclutamiento que existe dentro de
+[22:31] las organizaciones.
+[22:33] ¿Qué pasa a continuación? ¿Qué parte
+[22:35] asume la gente? ¿Recuerdas? Ayer también
+[22:37] vimos un ejemplo que tú dices, "No, pero
+[22:39] profe, entonces eso lo hago con un
+[22:40] asistente." Mirémoslos, con un asistente
+[22:44] igual el recurso humano, o mejor dicho,
+[22:46] hoy el recurso humano todavía se encarga
+[22:48] de todo el proceso. El recurso humano se
+[22:50] encarga de recibir el currículum, de
+[22:53] leer, de comparar la vacante, de la
+[22:54] nota, de registrar la hoja, de decidir
+[22:57] la entrevista y quizás la persona de
+[22:59] recursos humanos consulta con su
+[23:00] asistente, pero con un agente, con un
+[23:04] agente el la persona de recursos humanos
+[23:07] solo se encarga de decidir, fíjate en
+[23:09] esto, todo el flujo de proceso yo se lo
+[23:11] puedo delegar a un agente de
+[23:13] inteligencia artificial. Todo el flujo
+[23:15] de proceso se lo puedo dar a esa agente,
+[23:18] a esa eh herramienta que yo voy a
+[23:21] entrenar para que me ayude en este
+[23:22] proceso. La decisión final siempre va a
+[23:26] seguir siendo de la persona de recursos
+[23:29] humanos. Todo lo que sea crítico, todo
+[23:32] lo que sea toma de decisiones, todo lo
+[23:34] que sea como para invertir, todo eso va
+[23:37] a seguir siendo tarea del humano. ¿Por
+[23:39] qué? Porque son procesos importantes.
+[23:43] Pensemos en lo operativo cuando queremos
+[23:44] delegar. ¿Vale? Entonces, tengo un
+[23:47] spoiler, así como les mostré el día de
+[23:49] ayer, de lo que vamos a crear en esta
+[23:51] clase. Ese es el flujo que vamos a
+[23:53] construir juntos. Te voy a guiar paso a
+[23:55] paso y quiero decirte de nuevo, quiero
+[23:58] que me prestes muchísima atención y no
+[24:00] ejecutes conmigo. ¿Vale? Voy a
+[24:02] mostrártelo aquí.
+[24:04] tengo, voy a mostrarles, tengo el
+[24:07] formulario y si se fijan acá, mira, dice
+[24:10] vacante la lista de datos junior.
+[24:12] Entonces voy a enviar una simulación y
+[24:15] voy a colocar aquí, mira, Andrés Felipe
+[24:18] y aquí voy a colocar andremplo.com,
+[24:24] sí, un ejemplo. Y voy a adjuntar una
+[24:26] hoja de vida acá, mira, por aquí ya
+[24:28] tengo una preparada. Voy a adjuntarla y
+[24:30] simplemente voy a darle enviar. Voy a
+[24:32] subir este documento. Este es un
+[24:34] formulario que a mí me lo facilita la
+[24:36] misma interfaz de N8N, lo cual se vuelve
+[24:40] fabuloso porque yo puedo entonces ver
+[24:42] ahí el registro o mejor dicho colocar
+[24:45] los parámetros campos para registrar esa
+[24:47] información. Y fíjense en esto, lo acabo
+[24:48] de enviar. Mira, Andrés Felipe, el
+[24:51] correo, ¿cierto? El que te acabo de
+[24:53] mostrar, el ejemplo, administración, una
+[24:56] calificación. U, profe, ¿cómo así?
+[24:58] incluso un mensaje de contacto. Esto es
+[25:01] lo que yo te voy a enseñar en esta
+[25:04] clase, ¿vale? Así que yo quiero
+[25:07] preguntar, profes, yo quiero preguntar
+[25:10] cómo está la energía en el chat. Yo
+[25:13] quiero saber si ustedes están igual de
+[25:14] emocionados que yo, porque esto es
+[25:16] inédito, esto es primicia, no habíamos
+[25:18] tenido esta clase y me encanta compartir
+[25:20] todo este conocimiento. Quiero saber si
+[25:22] estamos preparados para colocar manos a
+[25:24] la obra y comenzar a resolver nuestro
+[25:27] proyecto. Profe, ¿cómo está el chat?
+[25:29] Profe, están volando y mira acá me
+[25:32] encanta, me encanta porque es que ay, es
+[25:34] que yo ya había venido, es que yo ya
+[25:36] había asistido, ¿no? Esta clase se la
+[25:38] van a perder porque nosotros siempre
+[25:40] traemos nueva información, traemos
+[25:42] cambios, traemos actualizaciones, así
+[25:44] que ninguna de nuestras clases siempre,
+[25:46] nunca es igual. Y en esta última
+[25:48] inmersión que vamos a tener de agentes
+[25:50] en el año, ¿qué mejor que cerrarla con
+[25:52] este que con esta clase super nueva
+[25:55] sacada de paquete?
+[25:56] Así es, profe. Yo ya les he venido
+[25:58] diciendo que es mi última clase de
+[26:00] agentes, así que por favor aprovéchenla
+[26:02] y presten muchísima atención. Vamos a
+[26:04] iniciar. Entonces, vamos a resolver este
+[26:07] proyecto que traemos y lo primero que
+[26:09] voy a hacer es abrir mi cuenta de N8N.
+[26:13] Miren, ustedes dirán, "Profe, ¿ustedes
+[26:15] no nos leen? ¿Ustedes no nos ven?"
+[26:17] Yo sé que ustedes ayer tuvieron quizás
+[26:19] problemas para entrar o crear su cuenta
+[26:21] de N8N. Por favor, solo refresquen la
+[26:24] página de nuevo o vuelvan a darle clic
+[26:26] al botón de crear. Pero eso lo hacen
+[26:28] mañana. Hoy no, por favor, hoy me
+[26:30] prestan atención. Listo, estoy de nuevo
+[26:32] en el panel, ¿cierto? Ustedes en este
+[26:35] caso tendrán solamente un flujo de
+[26:37] automatización, que es el que creamos el
+[26:38] día de ayer, y no les va a aparecer
+[26:40] absolutamente nada más. Vamos a dar
+[26:42] crear nuevo flujo de trabajo,
+[26:44] exactamente igual como hicimos el día de
+[26:46] ayer. Tenemos un lienzo en blanco. Me
+[26:48] encanta llamarle lienzo porque aquí los
+[26:50] artistas quizás me entenderán. Cuando
+[26:52] tienes un lienzo en blanco puedes crear
+[26:54] e imaginar muchas cosas increíbles. Y
+[26:57] aquí con las automatizaciones tu
+[26:59] imaginación es el límite. Así de
+[27:01] sencillo. Vale, pero es importante
+[27:03] entender el proceso, es importante
+[27:04] entender cada uno de las cosas que vamos
+[27:07] a construir. Así que iniciemos. ¿Qué
+[27:10] tiene que suceder para que este flujo de
+[27:13] automatización suceda? ¿Te acuerdas?
+[27:16] Hicimos un mapa de ese proceso, hicimos
+[27:17] un mapa de esas actividades. Lo primero
+[27:19] que tiene que suceder es recibir
+[27:22] el formulario o mejor dicho recibir la
+[27:25] información por un formulario de ese
+[27:28] candidato o esa persona que se quiere
+[27:30] postular a esa vacante o a esa
+[27:32] entrevista. ¿Qué vamos a hacer? Voy a
+[27:35] utilizar, préstame mucha atención, voy a
+[27:37] utilizar un formulario que tiene
+[27:39] implementado N8N. Profe, Ingrid, ¿puedo
+[27:42] implementar un formulario externo de
+[27:45] otra plataforma? Sí, puedo implementar
+[27:48] un formulario de Tali, de Forms. Sí,
+[27:52] puedes hacerlo siempre y cuando tenga la
+[27:53] integración. Está perfecto. Lo puedes
+[27:56] hacer. Incluso conectarlo a un sistema
+[27:58] donde ya tengas un formulario. Lo puedes
+[27:59] hacer. ¿Cómo lo hacemos, profe?
+[28:02] Para conectar el formulario de N8N,
+[28:04] igual que ayer, puedo darle clic en este
+[28:06] botoncito de más. Míralo acá. ¿Cómo voy
+[28:09] a buscar mi formulario? Voy a colocar
+[28:11] acá forms. Y mira que acá me aparece la
+[28:14] opción de N8N formulario.
+[28:17] Sencillo, fácil, presta muchísima
+[28:20] atención. Voy a darle clic en esto y
+[28:23] mira que aquí me aparece entonces un
+[28:25] evento de un formulario, de un nuevo
+[28:26] formulario. Simplemente le doy clic y me
+[28:29] va a aparecer esta ventana. ¿Recuerdan
+[28:31] ayer lo que aprendimos? ¿Cuáles son esos
+[28:33] ventanas que tiene nuestro formulario en
+[28:35] N8N? Colóquenlo allí en el chat si nos
+[28:37] acordamos. Una entrada, unos parámetros
+[28:41] y una salida. Entonces esto es E P S
+[28:47] para generar recordación. Nunca se nos
+[28:49] va a olvidar. EPS. Este va a ser mi
+[28:51] formulario.
+[28:52] Puedo venir y cambiarle de una vez el
+[28:55] orden, no importa. Puedo venir y
+[28:56] cambiarle el nombre. Entonces, voy a
+[28:57] poner acá formulario, porque es mi
+[28:59] formulario con el que voy a empezar a
+[29:01] trabajar. ¿Qué es lo que voy a hacer?
+[29:03] Voy a implementar o voy a colocar, mira,
+[29:06] que aquí yo tengo o puedo colocar un
+[29:10] título, ¿sí? Y acá abajo me aparece
+[29:13] descripción.
+[29:14] Entonces, puedo colocar esas dos cosas
+[29:16] acá. Voy a colocar aquí para mi título
+[29:20] vacante, ¿verdad? Vamos a colocarlo.
+[29:23] Vamos a pensar en un título y voy a
+[29:25] colocar acá vacante.
+[29:28] Vacante
+[29:29] analista de datos junior. Se va a ser el
+[29:33] ejemplo que vamos a trabajar, el spoiler
+[29:35] que te di. Y en la descripción tú puedes
+[29:38] colocar una descripción quizás de la
+[29:40] vacante, quizás de cómo vas a llenar el
+[29:42] formulario o si quieres en otra parte de
+[29:45] esa visualización colocarla. Si la
+[29:48] tienes en tu página web, yo la tengo la
+[29:49] descripción en otro lugar, no pasa nada.
+[29:51] Pero puedes colocar una descripción de
+[29:52] esa vacante. Yo voy a colocar acá, envía
+[29:56] tu hoja de vida, ¿cierto? En PDF. Eso es
+[30:00] lo que necesitamos. Nos contaremos
+[30:05] contigo.
+[30:06] Esa va a ser mi descripción. Así voy a
+[30:08] utilizar mi formulario. Este va a ser mi
+[30:10] título y esta va a ser mi descripción.
+[30:12] Ingrid, ¿cómo agrego esos campos o esas
+[30:15] casillas para que el candidato ingrese
+[30:19] la información? Es muy sencillo. Mira,
+[30:21] yo bajo un poquito por acá y me aparece
+[30:23] esta sección de elementos.
+[30:27] Si ves, aparece un botoncito acá. Yo
+[30:30] puedo agregar esas casillas, esos
+[30:33] paneles que nosotros vimos como
+[30:35] elementos. Cuando yo ingreso, me van a
+[30:37] aparecer aquí muchos tipos de elementos.
+[30:42] El primer elemento que yo voy a trabajar
+[30:44] es para almacenar y guardar el nombre.
+[30:48] Entonces, mira, por ejemplo, aquí me
+[30:50] aparece como en grisecito, como
+[30:53] predeterminado, como un ejemplo, que
+[30:56] puedo colocar ahí, pero yo voy a colocar
+[30:57] aquí nombre y puedo incluso colocar
+[31:01] nombre completo. Listo, eso lo puedo
+[31:03] hacer. Voy a ejecutar, mira esto, voy a
+[31:06] ejecutar aquí mi formulario. Este nodo,
+[31:11] este nodo lo voy a ejecutar. Cuando yo
+[31:13] lo ejecuto, me va a aparecer una
+[31:14] previsualización porque aún seguimos en
+[31:16] test, una previsualización de ese
+[31:18] formulario.
+[31:20] Profe, pues mira, aquí ya me aparece la
+[31:23] vacante, el título, el texto y la
+[31:26] casilla para colocar el nombre completo.
+[31:28] Todo eso lo puedo colocar acá. Y yo
+[31:31] puedo ir agregando las los las casillas,
+[31:34] los parámetros, los campos, cuántos tú
+[31:38] quieras, la los campos que tú necesites,
+[31:41] los campos que tú veas necesarios.
+[31:44] ¿Listo? Y como te dije, esto o este
+[31:47] formulario puede ser de la herramienta
+[31:48] que tú desees. Simplemente lo que voy a
+[31:51] hacer en este caso es cerrar esta
+[31:52] ventana emergente. Voy a cerrarla.
+[31:55] Voy a detener porque no he enviado
+[31:57] ninguna información, o sea, el
+[31:59] formulario no está recibiendo ninguna
+[32:01] información y voy a seguir completando
+[32:03] cada uno de estos campos. ¿Listo? ¿Qué
+[32:05] voy a hacer? Voy a agregarle otro.
+[32:07] Profe, ¿cómo se agrega otro campo de
+[32:09] esos? Vas a venir acá y vas a colocar
+[32:12] agregar elementos o añadir elementos al
+[32:15] formulario. Le damos clic en este botón
+[32:18] y se me va a desplegar otra vez este
+[32:20] campo para que yo pueda colocar
+[32:22] información. Aquí hay un campo que dice
+[32:25] elementos o tipo de elemento. Ese es el
+[32:27] tipo de dato que puedo ingresar. Si yo
+[32:29] ingreso, puedo ver muchos tipos de datos
+[32:32] que yo podía ingresar acá. Y fíjate que
+[32:34] hay un campo predeterminado que dice
+[32:36] email. ¿Será que yo necesito el email de
+[32:39] mi posible candidato? Sí, puede ser. Tú
+[32:43] lo puedes construir como tú desees. Voy
+[32:45] a seleccionar email y ahora aquí voy a
+[32:48] colocar correo o email. Puedo colocar
+[32:50] solo email. Vamos a dejarlo de esta
+[32:53] manera. Si yo ejecuto de nuevo, puedo ir
+[32:56] viendo una manera o una previsualización
+[33:00] de este formulario. Tengo los campos,
+[33:02] puedo ir mirando cómo está la
+[33:04] estructura, puedo hacerlo. Muy sencillo.
+[33:06] Vamos a hacer de nuevo y agregar otro
+[33:09] atributo o otro elemento. ¿Cómo lo hago?
+[33:13] Otra vez elementos.
+[33:15] Y acá lo que yo quiero para este
+[33:18] ejercicio que quiero mostrarte es
+[33:20] recibir también su hoja de vida. Para
+[33:23] ese campo lo que voy a utilizar es este
+[33:27] tipo de dato que es file, que es de
+[33:29] documento.
+[33:30] Así que le doy clic acá y me va a
+[33:32] permitir aquí igual colocar un nombre
+[33:35] para ese cambio. Simplemente le puedo
+[33:37] colocar adjunta
+[33:40] adjunta hoja de vida, ¿cierto? Muchas
+[33:43] veces lo vemos así en los formularios. O
+[33:46] solo le pongo hoja de vida. Pueden ser
+[33:48] las dos cosas. Tú lo puedes llamar como
+[33:49] tú quieras. Voy a darle clic de nuevo en
+[33:52] ejecutar y mira que de nuevo me aparece,
+[33:56] pero con el campo de hoja de vida. Así
+[33:58] tú puedes ir mirando, así tú puedes ir
+[34:00] testeando. Todo eso lo puedes ir
+[34:01] haciendo tú. ¿Listo? Perfecto. ¿Qué
+[34:04] puedo hacer ahora? Yo puedo digitar o
+[34:06] puedo ingresar la información para
+[34:09] capturar la información del candidato.
+[34:12] ¿Recuerdas que hicimos esto también ayer
+[34:14] con el correo electrónico? Trajimos la
+[34:16] información del email. Ahora yo necesito
+[34:19] extraer la información de esa hoja de
+[34:21] vida. El nombre, el email, absolutamente
+[34:24] todo. Voy a colocar acá Andrés Felipe y
+[34:28] voy a colocar acá Andrés. Mira qué
+[34:32] aquí tengo incluso una advertencia.
+[34:35] Este correo es inválido. ¿Por qué?
+[34:36] Porque solo estoy colocando el nombre.
+[34:39] Tiene que tener como una estructura de
+[34:41] correo electrónico porque el campo que
+[34:43] yo definí es de correo electrónico.
+[34:46] Vamos ahí. Entonces, voy a completarlo.
+[34:48] @ ejemplo.
+[34:51] Comom y mira, se quita eso rojo, la
+[34:54] advertencia. Profe, ¿puedo ponerle
+[34:56] también un atributo para que sea
+[34:57] obligatorio? Sí, también lo puedes
+[34:59] hacer. Todo eso lo puedes hacer acá. Y
+[35:01] aquí voy a adjuntar mi documento, así
+[35:03] como lo hicimos en el ejemplo. Eso es
+[35:04] fabuloso. Aquí ya tengo una hoja de
+[35:06] vida. Puedo adjuntarlo y fíjate que
+[35:08] puedo ver la previsualización de cómo
+[35:10] cargo el documento allí. Voy a darle
+[35:13] enviar o sumit. Listo. Vamos a darle
+[35:15] acá. Y mira que me aparece entonces que
+[35:17] el formulario fue enviado. Yo puedo ya
+[35:19] cerrar esta ventana emergente. Yo la
+[35:21] cierro acá y ahora tengo la data
+[35:24] capturada. Voy a mostrártelo en esquema.
+[35:26] Mira que aquí tengo. Mm. Mira, profe,
+[35:29] tengo el nombre completo, tengo el email
+[35:31] y tengo otro tipo de dato acá donde
+[35:34] tengo mi documento. Fíjate que es este,
+[35:36] dice punto PDF. ¿Lo alcanzas a
+[35:39] visualizar? Este es el archivo que yo
+[35:41] adjunté
+[35:42] en este formulario, es decir, que yo ya
+[35:45] tengo información capturada y con la
+[35:47] cual puedo tratar dentro de N8N. Vamos a
+[35:51] continuar. Ya he capturado mi
+[35:55] información en el formulario. Eso es lo
+[35:56] que he hecho hasta ahora. Y mira, tengo
+[35:58] mi nodo, mi cajita en verde. Ya este
+[36:02] proceso quedó. Check. Ya recibí, ya
+[36:05] tengo mi posible candidato aquí, así que
+[36:08] podemos hacerle un chulito. Lo tengo,
+[36:11] ¿cierto? ¿Qué sigue? ¿Cuál es ese
+[36:14] siguiente paso? Hay algo super
+[36:17] importante y es que voy a regresarme al
+[36:19] formulario. Mira aquí si lo vuelvo a
+[36:22] colocar en el esquema,
+[36:25] ¿será que
+[36:27] decir hoja de vida andrés gómez.pdf me
+[36:30] dice algo.
+[36:32] Yo no estoy leyendo todavía la
+[36:34] información que está contenida o que
+[36:36] contiene ese PDF.
+[36:38] Para hacer eso, necesito primero extraer
+[36:43] la información de ese PDF. Profe, ¿cómo
+[36:46] así? Bueno, voy a mostrarte aquí cómo
+[36:50] puedo hacer esto. Aquí yo puedo agregar
+[36:54] un nodo, mira, que se llama extraer
+[36:59] o extract
+[37:01] from file.
+[37:04] Profe, no entiendo. Voy a traducir la
+[37:06] página aquí. Mira, extrae el archivo.
+[37:11] Muy diciente. Ah, es decir, que puedo
+[37:13] utilizar ese nodo para extraer
+[37:15] información de un documento. Ayer quizás
+[37:18] algunos de ustedes preguntaron, "Profe,
+[37:19] ¿y del correo también lo puedo extraer?"
+[37:21] Sí, es exactamente igual como te lo voy
+[37:23] a mostrar. Simplemente le agregas ese
+[37:25] nodo para que cuando llegue la
+[37:27] información del email lo captures.
+[37:28] ¿Listo? Lo tomes, lo saques de la
+[37:30] nevera. ¿Te acuerdas del ejemplo de la
+[37:31] nevera? hagas exactamente eso. Voy a
+[37:34] agregar mi nodo de extraer el archivo. Y
+[37:38] si te fijas, hay 12 opción acciones,
+[37:40] perdón, acciones, voy a ponerlo otra vez
+[37:42] en inglés, 12 acciones de poder extraer
+[37:45] diferentes tipos de archivos. Profe, si
+[37:49] recibo un Excel, profe, si recibo un
+[37:51] Jason, profe, si recibo un PDF, todo lo
+[37:54] tenemos acá, lo podemos extraer.
+[37:56] Entonces, tenemos un PDF, ¿recuerdas?
+[37:59] Adjunte un PDF. Acá dice extraer PDF.
+[38:02] Voy a seleccionar esta opción y acá a
+[38:06] este nodo también le puedo cambiar el
+[38:07] nombre. Extrae
+[38:10] información o extrae hoja de vida. Mira,
+[38:13] ya extrae la hoja de vida. Le puedo dar
+[38:15] este nombrecito acá. Se lo estoy
+[38:16] cambiando. ¿Qué pasa ahora? Mira que
+[38:20] esta información viene en un tipo de
+[38:22] dato binal. Ahorita no vamos a entrar
+[38:24] tanto en temas técnicos, qué tipo de
+[38:26] dato significa ese. Quiero que confíes
+[38:29] en mí.
+[38:30] Sígueme paso a paso. Anota allí lo que
+[38:33] te voy a decir. Cuando tú agregas este
+[38:35] nodo por defecto, él te va a mostrar
+[38:39] esta opción o este nombre de data, pero
+[38:41] mira que este documento o este archivo
+[38:44] dice HB. Entonces, lo que yo tengo que
+[38:47] hacer acá es cambiar esta variable, este
+[38:51] input, por el nombre del archivo.
+[38:53] Entonces, coloco y me aseguro de que
+[38:55] este archivo se llame exactamente igual.
+[38:58] Eso es lo que tengo que hacer.
+[39:00] Voy a darle ejecutar, mira. Mm. Voy a
+[39:04] bajar por acá. Bajo, bajo, bajo. A ti,
+[39:07] ¿qué se te parece todo esto? Todo esto,
+[39:10] ¿a ti qué se te parece? A información.
+[39:14] A la información que estaba dentro del
+[39:16] PDF. ¿Qué hice? Extraí toda esa
+[39:20] información. Eso es lo que yo acabo de
+[39:24] hacer. Ahora, ¿recuerdas que ayer vimos
+[39:28] también algo superimportante después de
+[39:31] tomar toda o de recibir toda esa
+[39:33] información? ¿Te acuerdas? Quiero que lo
+[39:35] escribas por ahí en el chat quizás.
+[39:36] Escríbelo, escríbelo. ¿Te acuerdas de
+[39:38] cuál es ese siguiente proceso?
+[39:41] Procesamiento.
+[39:43] Tenemos que procesar toda esa
+[39:44] información y tomar de estos dos nodos
+[39:48] toda la data que yo necesito para
+[39:50] trabajar. Así que vamos a hacer eso. Voy
+[39:53] a dar clic acá de nuevo en mi botoncito
+[39:55] de más para agregar nodos y el campo que
+[39:58] utilizamos el día de ayer fue edit.
+[40:01] Entonces, hoy voy a utilizar el mismo
+[40:04] campo. Me funciona exactamente igual.
+[40:06] Voy a seleccionarlo. Profe, el orden
+[40:08] importa. Importa cuando tú creas el
+[40:11] flujo desde el inicio, cuando vas a
+[40:13] extraer la información. Es importante
+[40:14] hacer el procesamiento. Sí, claro.
+[40:16] Piensa que si el día de mañana tú
+[40:18] quieres cambiar el ejercicio que hicimos
+[40:20] ayer por ejemplo Outlook, que se puede,
+[40:24] es importante que ya tengas procesada la
+[40:26] información y simplemente cambias el
+[40:28] nodo inicial. Eso es super importante.
+[40:29] Anótatelo ahí. ¿Lo anotaste? Tip
+[40:32] importante, procesar la información. Voy
+[40:36] a cambiarle el nombre a mi nodo de una
+[40:37] vez. Procesamiento.
+[40:41] Listo. Voy a procesar.
+[40:43] ¿Qué vamos a hacer? Hay algo
+[40:45] superinesante que te voy a enseñar hoy,
+[40:47] porque te lo dije desde el inicio, esta
+[40:49] clase es nueva, es inedita. Aquí en mi
+[40:53] estructura voy a vamos a repasarla de
+[40:55] nuevo. Entrada, parámetro y salida.
+[41:00] En mi entrada yo puedo ver, aquí estoy
+[41:03] en la entrada entrada, yo puedo ver los
+[41:06] datos de los nodos anteriores, o sea, yo
+[41:09] puedo ver todo lo que ha ingresado antes
+[41:11] del nodo en donde estoy ubicada. ¿Qué
+[41:14] quiere decir eso, profe Ingrid? que yo
+[41:16] de aquí del formulario, mira, yo puedo
+[41:18] capturar el nombre completo, el email y
+[41:22] de extrae hoja de vida puedo capturar
+[41:25] todo el texto que ya convertí o que ya
+[41:28] puedo leer de mi PDF. Vamos a hacerla de
+[41:31] formulario. Mira, estoy en formulario.
+[41:35] ¿Qué me voy a tomar o qué me voy a
+[41:36] llevar? El el nombre completo y el
+[41:39] correo. ¿Cómo lo hicimos ayer? Mira con
+[41:42] mi manito. Mírala, mírala mi manito. Yo
+[41:45] tomo y suelto acá y listo. Esto no vamos
+[41:48] a fijarnos en esto. Recuerda, no nos
+[41:50] vamos a asustar. No nos vamos a asustar.
+[41:52] ¿Cierto? No me asusto. No me asusto con
+[41:54] la información nueva que me está dando
+[41:55] hoy la profe. Y acá yo puedo ver el
+[41:58] nombre de Andrés y puedo guardarlo como
+[42:00] nombre completo. ¿Qué voy a hacer?
+[42:02] Sigamos. ¿Qué otra información necesito?
+[42:04] El email. Entonces, tomo mi email. Mira,
+[42:07] lo tomo y lo suelto acá.
+[42:09] El email ya viene con este nombre. Ah,
+[42:11] listo. Dejémoslo así. Y mira, tengo aquí
+[42:13] el nombre también. ¿Qué otra información
+[42:15] puedo traerme? Voy a ir aquí al nodo.
+[42:18] Mira, me estoy pasando acá, al nodo que
+[42:20] antecede a mi procesamiento a extrae
+[42:23] hoja de vida. Por eso es importante
+[42:25] también ser dicientes en estos nodos,
+[42:28] llamarlos con un nombre donde yo pueda
+[42:29] entender qué estoy haciendo en cada uno
+[42:31] de esos pasos. Anótatelo ahí. llamar los
+[42:34] nodos dicientes que sean nombres que me
+[42:38] hagan entender qué es lo que estoy
+[42:39] haciendo en ese paso. Voy a ir a extraer
+[42:42] hoja de vida y voy a tomar por acá.
+[42:45] Mira, yo bajo, veo mucha información.
+[42:47] Esta información no me va a agregar
+[42:48] valor. ¿Recuerdas la torta? La torta de
+[42:50] zanahoria que hicimos ayer? ¿Será que yo
+[42:52] necesito la carne, el tomate? ¿Necesito
+[42:56] el vino que tengo en la nevera para
+[42:58] hacer mi torta? No, necesito, por
+[43:00] ejemplo, la harina. Entonces, necesito
+[43:02] todo el texto para dar o para tomar,
+[43:05] capturar toda la información de esta
+[43:07] persona que se está presentando a mi
+[43:08] vacante. Lo mismo, mira, texto, lo tomo
+[43:12] y lo suelto acá. Listo. Y aquí lo puedo
+[43:15] llamar como hoja de vida. Le cambio el
+[43:17] nombre de texto y lo llamo hoja de vida.
+[43:19] Y aquí voy a tener toda la información
+[43:22] que estaba dentro de ese eh archivo PDF.
+[43:26] Voy a dar clic en ejecutar. Mira. Mm.
+[43:30] Profe, ya tengo mis ingredientes. Ya
+[43:32] tengo los ingredientes con los que yo
+[43:34] puedo empezar a trabajar entonces y
+[43:37] seguir construyendo mi automatización.
+[43:40] Quiero que vean lo que hemos construido,
+[43:42] lo que hemos hecho en pocos minutos.
+[43:47] ¿Vale? ¿Qué hice? Presten muchísima
+[43:50] atención. Acá recibí la información en
+[43:53] mi formulario y de paso voy a hacer un
+[43:55] algo muy importante y es pinear esta
+[43:57] información. Voy a ponerle un pin para
+[43:58] que se ponga moradita, ¿te acuerdas?
+[44:00] ¿Por qué hacemos el pin? ¿Por qué
+[44:02] hacemos el pin? Para no estar ejecutando
+[44:05] muchas veces el formulario y estar
+[44:07] enviando la información. Entonces, yo le
+[44:09] pongo como un ancla, lo pineo, lo fijo a
+[44:13] mi información.
+[44:15] Si yo me pongo un poco técnica, aquí
+[44:18] profes, hay, por ejemplo, yo hice una
+[44:21] extracción de la información, yo hice
+[44:24] una transformación y un procesamiento de
+[44:26] este de esta información que estoy
+[44:28] recibiendo. Eso fue lo que hice. Extraje
+[44:31] la información, la procesé y ahora tengo
+[44:34] la información lista para trabajarla.
+[44:36] Profesay, tú eres experta en este tema
+[44:39] de análisis de datos. ¿Cuánto tiempo no
+[44:42] nos tomaría hacer eso en crudo? O
+[44:44] incluso una tarea operativa de la
+[44:46] persona que está encargada de recibir,
+[44:48] ir a la página, descargar la
+[44:50] información, luego almacenarla en una
+[44:52] carpeta, luego reunirla, luego pasar
+[44:54] tipificar cada uno de los datos. ¿Cuánto
+[44:56] tiempo no nos llevaría a hacer eso,
+[44:57] profe?
+[44:59] Bueno, pues depende de qué de qué tan
+[45:02] experto sea, de qué herramientas voy a
+[45:04] utilizar. La base de tas está
+[45:06] normalizada. tengo que tipificar mucho.
+[45:09] ¿Cuál es el origen de la base de datos?
+[45:11] ¿Está en crudo? ¿No es tan crudo? O sea,
+[45:13] primero tenemos que revisar bastantes
+[45:15] cosas. Probablemente después nos toque
+[45:17] subirle algún programa de ese
+[45:19] visualizador, después transformarlo tal
+[45:21] vez si no sé, utilizo Power BI, utilizar
+[45:25] el lenguaje de programación de Power BI,
+[45:28] transformar y hacer DAX. Bueno, hay hay
+[45:31] varias cosas avanzadas que para los que
+[45:32] tal vez saben, Power BI van a decir,
+[45:34] "Ah, está fácil, pero ojo, van a estar
+[45:36] fácil porque conocen las herramientas."
+[45:38] Claro,
+[45:38] pero si no tal vez les estoy hablando en
+[45:40] chino mandarín. Entonces, que
+[45:45] pean que que haga ni siquiera ni
+[45:47] siquiera están aprendiendo la
+[45:48] herramienta. Aquí solamente están
+[45:50] aprendiendo a moverse entre ella.
+[45:53] Así es, profe. Y es que eso es lo que me
+[45:56] encanta de N8N, que al principio sí,
+[45:59] profe, tú me estás hablando en chino,
+[46:00] eso parece muy difícil. Yo ayer también
+[46:03] los vi, decían, "No, eso está
+[46:04] dificilisisísimo." No es difícil,
+[46:06] chicos. Eso se trata de práctica y de
+[46:08] tener una buena guía, una buena
+[46:10] dirección para que tú puedas aprender de
+[46:12] la manera correcta. Sigamos. Vamos a
+[46:15] seguir con nuestro flujo y a construir
+[46:17] nuestro proyecto. Recordemos, he
+[46:20] capturado la información, he extraído la
+[46:23] información del PDF y he procesado y
+[46:26] tomado los ingredientes con los que yo
+[46:27] voy a trabajar, la información con la
+[46:29] que voy a trabajar de ahora en adelante.
+[46:32] ¿Qué voy a hacer ahora? Ahora lo que yo
+[46:34] puedo hacer es agregar ese nodo o ese
+[46:38] módulo de agente de inteligencia
+[46:40] artificial que me va a ayudar. ¿Listo?
+[46:43] ¿Cómo lo hago, profe Ingrid? Recuerda,
+[46:46] mira, puedo venir acá, hago clic en el
+[46:49] botoncito de más y busco dentro de todas
+[46:51] mis herramientas AI agets. Míralo aquí.
+[46:56] Listo. Entonces, doy clic en este nodo y
+[47:00] de nuevo me va a aparecer estas
+[47:01] opciones. Entrada, parámetros y salida.
+[47:06] Profe, eso está en rojo, eso está mal,
+[47:09] eso no nos va a funcionar. Bueno,
+[47:12] tenemos que cambiar la fuente o el
+[47:14] origen para definirlo nosotros mismos.
+[47:17] Entonces, ya me habilita este campo de
+[47:18] prom para que yo pueda colocar los datos
+[47:20] e información con la que yo quiero
+[47:21] trabajar. Listo. ¿Cómo lo hago? Puedo
+[47:24] colocar aquí, mira, nombre de candidato.
+[47:28] Candidato. Puedo colocarle solo nombre,
+[47:31] puedo colocarle eh nombre del
+[47:32] postulante, puedo colocarle lo que tú
+[47:34] quieras, lo puedes personalizar como
+[47:36] quieras. Entonces, yo lo coloco acá y
+[47:38] mira, me lo agrega. ¿Qué más quiero? El
+[47:40] email. Puedo ponerlo acá esta
+[47:43] información. Entonces suelto aquí mi
+[47:45] mail, ¿cierto? Como lo hicimos ayer.
+[47:48] Hoja de vida. Entonces tengo acá la
+[47:50] información de mi hoja de vida. Profe,
+[47:51] lo estás haciendo muy rápido. Mira,
+[47:53] estoy tomando esta información y la
+[47:56] estoy guardando aquí dentro de este
+[47:58] campo. Profe, eso se ve en chino. Eso yo
+[48:01] no lo entiendo. Recuerda que tenemos acá
+[48:04] una pestañita. Ay, una pestañita que
+[48:06] está apuntando como hacia arriba. Y yo
+[48:08] puedo entrar y ah, mira, aquí ya veo la
+[48:11] información completa, ya incluso puedo
+[48:13] tener una previsualización de lo que hay
+[48:15] o la información que existe en esa hoja
+[48:17] de vida. Esto no es fabuloso, o sea,
+[48:19] increíble. Tengo información con la que
+[48:21] puedo trabajar, tengo información que
+[48:23] puedo tratar. ¿Listo? Entonces, ¿puedo
+[48:26] hacer este paso? ¿Cuál es el siguiente
+[48:28] paso? ¿Recuerdas las patitas? las
+[48:30] patitas de de la gente o eh los Sí, las
+[48:36] patitas, lo que sale lo que sale, mi
+[48:39] gente. Bueno, mira, aquí puedo definir
+[48:42] un modelo. Ustedes ayer también
+[48:43] preguntaban, "Profe, pero si yo quiero
+[48:45] utilizar, no sé, eh, Antropic, profe,
+[48:49] no, pero si yo quiero utilizar, por
+[48:52] ejemplo, eh, Open II, puedes
+[48:56] seleccionarlo. Mira la cantidad de
+[48:57] modelos que nos deja seleccionar eh N8N.
+[49:01] Y es por eso que nos encanta N8N porque
+[49:04] nos da la flexibilidad de elegir la
+[49:07] herramienta de inteligencia artificial o
+[49:08] el modelo de inteligencia artificial qué
+[49:10] mejor se adecúe a cada aplicación, qué
+[49:13] mejor se adecúe a cada caso en
+[49:15] específico al cual yo quiero eh
+[49:17] desarrollar esta automatización en sí.
+[49:19] ¿Qué voy a hacer entonces? Voy a ir acá
+[49:21] y vamos a utilizar un nuevo modelo.
+[49:23] Mira, voy a utilizar el modelo de
+[49:24] Antropic. Entonces, selecciono acá y él
+[49:28] me va a dar, a ti te va a aparecer, yo
+[49:30] ya he gastado algunos créditos, me va a
+[49:31] aparecer así como que tengo $.82
+[49:35] para gastar, que me quedan de mi cuenta
+[49:37] de de ese crédito gratuito que me da N8N
+[49:41] y que puedo utilizar. Entonces, voy a
+[49:44] seleccionarlo y aquí yo puedo también
+[49:47] utilizar los modelos que ellos tengan
+[49:48] disponibles. Por ejemplo, puedo utilizar
+[49:51] Hequs, Sonet, Opus, Fables, puedo
+[49:54] utilizar el que yo quiera, voy a
+[49:55] utilizar este. Y aquí también algo muy
+[49:58] importante que yo les recomiendo,
+[49:59] chicos, si ustedes están calibrando muy
+[50:01] bien a su agente, se le está dando la
+[50:02] información suficiente, no necesitan
+[50:04] utilizar un modelo tan avanzado para
+[50:06] procesamiento de información, porque
+[50:08] igual necesitas es que él revise la
+[50:10] información y que te entregue una
+[50:11] respuesta. Eso también. Anótatelo ahí.
+[50:13] Importante. Voy a cerrar acá y mira que
+[50:17] entonces yo ya tengo agregado un modelo
+[50:20] de inteligencia artificial.
+[50:23] Voy a ejecutar de nuevo mi nodo.
+[50:25] Recuerda que aquí pinea, pineé o anclé
+[50:29] mi información, por eso me aparece en
+[50:30] moradito. Y ahora él va a ir a consultar
+[50:33] entonces en Antropic y tomar esta
+[50:35] información y darme una respuesta.
+[50:37] Ayer también vi algunos comentarios de
+[50:40] ustedes de, "Profe, ¿será que yo
+[50:42] necesito pagar la herramienta de N8N?"
+[50:45] Quiero que pienses en lo siguiente.
+[50:48] N8N te da 14 días de prueba gratuita y
+[50:51] adicional a eso te da créditos con
+[50:55] diferentes modelos de inteligencia
+[50:56] artificial que tú puedes testear. 14
+[50:59] días, $2 en APIs o mejor dicho de
+[51:02] modelos de inteligencia artificial que
+[51:04] puedes probar para estudiar. Eso te
+[51:06] sirve para aprender algo nuevo. Eso te
+[51:09] va a servir para estudiar lo que yo te
+[51:11] estoy enseñando el día de hoy. Pero
+[51:13] quiero que pienses en una situación de
+[51:16] tu empresa. Cuando tú quieres
+[51:17] desarrollar cosas más avanzadas, cuando
+[51:19] la productividad mejora, por supuesto,
+[51:23] claro que debes pagar, debes invertir en
+[51:26] las herramientas para poderle sacar el
+[51:28] mayor provecho. Quiero que pienses
+[51:31] que la lógica del negocio va a seguir
+[51:34] siendo exactamente la misma. Tú tienes
+[51:36] que invertir, tú tienes que sembrar para
+[51:37] luego cosechar. Piensa en un fotógrafo.
+[51:40] ¿Será que un fotógrafo
+[51:42] eh puede ir a mostrarle a sus clientes
+[51:45] las fotos profesionales que hace sin una
+[51:48] cámara?
+[51:49] El fotógrafo invierte en su cámara, en
+[51:51] su buena herramienta para poder
+[51:53] trabajar, poder sacar sus fotos
+[51:55] profesionales e ir al público a
+[51:57] ofrecerle. Es una inversión que tú
+[51:59] haces. No lo mires como un gasto, como
+[52:00] un costo. Esto que te estoy enseñando
+[52:03] hoy te va a permitir practicar,
+[52:05] practicar y aprender con lo gratuito,
+[52:08] incluso. Por eso la hemos traído. Piensa
+[52:10] en ello. Listo. Ya ustedé mi flujo.
+[52:13] Entonces voy a entrar la gente y mira
+[52:15] que acá me dice, "Como no indicaste que
+[52:18] necesitas, mira, como no indicaste que
+[52:20] necesitas, hice una evaluación general
+[52:23] de la hoja de vida. ¿Te acuerdas que yo
+[52:25] te dije que las herramientas de
+[52:26] inteligencia artificial siempre te van a
+[52:29] dar una respuesta? Siempre. Yo no he
+[52:31] visto la primera herramienta que diga,
+[52:33] "No sé, no sé, no te respondo, no sé,
+[52:36] salgo del chat, eso no pasa." Entonces
+[52:39] acá él me está dando, ¿divina qué? Una
+[52:41] respuesta genérica.
+[52:45] ¿Qué tengo que hacer?
+[52:47] entrenar a mi agente. Nosotros la
+[52:50] primera clase, quiz rápido, la primera
+[52:53] clase aprendimos un método. Aprendimos
+[52:57] un método para hablar y entrenar a los
+[53:00] agentes de inteligencia artificial para
+[53:02] conseguir respuestas de calidad.
+[53:05] Recordamos nuestro método profes. Yo
+[53:07] quiero preguntarle a los estudiantes.
+[53:10] Ideal
+[53:11] por aquí ideal, profe. Es que no te
+[53:14] dejaron ni terminar. O sea, yo quiero
+[53:16] que sepas que en el chat desde tu un
+[53:19] métoditos ideal, idealis que no me no me
+[53:22] dejaron ni siquiera responder.
+[53:25] Ideal, profe.
+[53:26] Me encanta. Me encanta, profe.
+[53:28] Excelente. Entonces, estamos
+[53:30] aprendiendo. Me encanta que estemos
+[53:32] aprendiendo. Tenemos un método ideal. Yo
+[53:35] tengo preparado por acá un prompt que te
+[53:39] voy a mostrar. Déjame por aquí lo tengo.
+[53:44] Tengo un prompt que traje para esta
+[53:46] clase y lo que voy a hacer en este
+[53:48] momento es tomar este prompt que tú vas
+[53:51] a recibir en los materiales. No te
+[53:52] preocupes por eso. Tú vas a tener acceso
+[53:54] a ese material.
+[53:56] ¿Dónde pegamos esa calibración? ¿Dónde
+[53:58] entrenamos a esa gente? También lo
+[53:59] vimos. Mira, voy a entrar al agente y
+[54:02] acá vamos a dar clic en agregar
+[54:05] opciones.
+[54:07] Mensaje del sistema, ¿cierto? Mensaje al
+[54:09] sistema. Y acá voy a poder colocar todo
+[54:12] mi pronto. Ay, profe, muy rápido. Mira
+[54:16] qué tengo acá. Tengo mi método ideal. Le
+[54:21] estoy diciendo quién eres, que me apoya
+[54:23] el reclutador. Le estoy dando mi
+[54:25] intención. Tiene que evaluar qué tanto
+[54:27] se ajusta cada candidato a la vacante y
+[54:30] deja un resultado registrado en un
+[54:32] documento que luego también vamos a
+[54:34] implementar porque ya lo aprendimos, ya
+[54:35] hemos aprendido muchas cosas y buenas
+[54:37] prácticas. Tengo mi detalle y el
+[54:40] detalle, mira que incluye la vacante.
+[54:42] Ah, mira, tengo una vacante para
+[54:44] analista de datos junior del Luma
+[54:46] Marketing. ¿Cuáles son esos requisitos
+[54:48] obligatorios? Excel intermedio, nociones
+[54:51] de SQL, experiencia, cuáles son esos
+[54:53] diferenciales. Aquí tengo algunos
+[54:55] ejemplos. Y los ejemplos, fíjate que
+[54:58] aquí en este caso en específico, yo le
+[54:59] estoy dando la entrada de datos que va a
+[55:01] recibir.
+[55:03] Tú puedes darle los ejemplos que tú
+[55:04] quieras. Hemos aprendido el método,
+[55:06] responde las preguntas del método y acá
+[55:08] yo le estoy dando una calificación.
+[55:10] Fíjate entonces, ¿qué le estoy diciendo?
+[55:13] Para mi calificación de 8 a 10 cumple
+[55:17] con los con lo obligatorio. Yo sé que
+[55:19] algunos preguntaron ayer sobre el tema
+[55:21] de eh el parámetro que teníamos dentro
+[55:24] de nuestra automatización en el correo.
+[55:27] Bueno, ese parámetro lo defines tú, ese
+[55:29] criterio lo defines tú y aquí yo lo
+[55:32] estoy definiendo como una calificación.
+[55:34] va a variar de nombre, va a variar
+[55:36] dependiendo del área, va a variar si no
+[55:38] es confianza de la gente o si es
+[55:41] confianza, va a variar, va a depender.
+[55:43] Yo lo estoy dando como una calificación
+[55:45] aquí, mira, de cinco a siete cumple
+[55:48] parcialmente. Entonces, lo que va a
+[55:50] hacer el reclutador es mirar si
+[55:51] realmente ese perfil aplica. De er a
+[55:54] cuatro, pues no cumple, cumple muy poco,
+[55:57] ¿no? No es un candidato, un perfil que
+[55:59] se adecuye a lo que estamos buscando.
+[56:01] Tengo otras variables, tengo una acción,
+[56:04] tengo una L de límite, tengo todo mi
+[56:06] método ideal. Quizás tú digas, "Profe,
+[56:10] ¿y esos asteriscos extraños que aparecen
+[56:13] ahí?" Bueno, quiero contarte que esto es
+[56:16] un tipo de comunicación que se llama
+[56:18] Markdown, con la que yo me puedo
+[56:20] comunicar con el agente de inteligencia
+[56:23] artificial y así el sistema va a
+[56:24] comprender qué es prioridad y qué no.
+[56:27] Mira que acá si yo subo por aquí tengo
+[56:31] una opción de mark down. Si le doy clic
+[56:33] aquí yo puedo ver como el agente está
+[56:38] entendiendo la información que le estoy
+[56:40] dando. Okay. Él sabe que esto es un
+[56:43] título. Mira que esto es un párrafo, que
+[56:45] estos son puntitos, que aquí tengo los
+[56:48] ejemplos, que tengo otros puntos, que
+[56:50] tengo unos subpuntos, mira, para la
+[56:53] calificación. Mm, claro, ahí ya es
+[56:56] legible para nosotros. Pero esta
+[56:58] estructura nos ayuda también mucho a
+[57:00] comunicarnos con los agentes de
+[57:01] inteligencia artificial. Anótatelo allí.
+[57:04] Mard. Listo. Ya he entrenado a mi
+[57:06] agente, ya tengo toda la información. Yo
+[57:09] tengo aquí toda la data que necesito.
+[57:11] ¿Cómo lo va a calificar? ¿Cuál es su
+[57:12] límite? Tengo todo. Tú vas a recibir
+[57:15] esto en los materiales cuando
+[57:17] finalicemos la clase, no te preocupes.
+[57:20] Puedo darle ejecutar. Como yo tengo
+[57:22] anclada mi información, no tengo que
+[57:23] llenar de nuevo el formulario. Ingrid,
+[57:26] ¿por qué tenemos que hacerlo? manual
+[57:27] todas las veces porque estamos
+[57:28] testeando.
+[57:30] ¿Te acuerdas que te dije ayer que es
+[57:31] importante testear cada uno de los
+[57:33] parámetros? Que es importante testear
+[57:35] los nodos. Eso es lo que estamos
+[57:37] haciendo. Para entregar un producto
+[57:39] bueno, para entregar una automatización
+[57:40] buena, tengo que mirar los parámetros.
+[57:42] Voy a entrar la gente y mira, aquí me
+[57:45] dice que todavía no tiene acceso a la
+[57:46] herramienta. Entonces, vamos a darle
+[57:49] acceso a la herramienta. ¿Dónde podría
+[57:51] yo almacenar esta información? Ayer lo
+[57:53] vimos. ¿Listo? Ayer vimos que podemos
+[57:57] utilizar incluso una hoja de cálculo
+[57:59] para poder guardar esta data, para
+[58:02] guardar esta info. ¿Qué voy a hacer? Yo
+[58:05] puedo utilizar una hoja de cálculo de
+[58:09] Google Sheets. También lo puedo hacer.
+[58:11] Hay otras, muchas más, sí, que las
+[58:14] puedes implementar. Sí.
+[58:16] Entonces, aquí yo tengo mi hoja de
+[58:18] cálculo.
+[58:20] Piensa conmigo, ¿qué información será
+[58:22] importante incluir dentro de este
+[58:24] proceso? Yo he definido algunos
+[58:26] parámetros. Entonces, ¿qué definí?
+[58:29] Definí la fecha, definí el nombre,
+[58:31] definí el contacto, definí el resumen de
+[58:34] la hoja de vida que la gente me va a
+[58:36] ayudar a implementar. Definir la
+[58:38] calificación y definir un mensaje de
+[58:41] contacto que puedo o que el reclutador
+[58:44] puede enviar. a esta persona o incluso
+[58:48] yo puedo agregarle un nodo para que mi
+[58:50] automatización lo haga dependiendo de
+[58:51] esa calificación. Es que la imaginación
+[58:55] es el límite, de verdad, la imaginación
+[58:56] es el límite cuando nosotros vemos esto.
+[58:58] Si yo ya tengo guardada la información,
+[59:00] al mismo flujo le puedo decir que la
+[59:01] revise, que valide qué calificación le
+[59:04] dio mi agente, puedo hacer un agente
+[59:06] orquestador, luego estagente, mejor
+[59:07] dicho, muchas, muchas cosas
+[59:10] interesantes. ¿Qué voy a hacer? voy a
+[59:13] unir o voy a conectar esta hoja de de
+[59:16] dato o este Google Sheet. Voy a regresar
+[59:19] a mi N8N. Estoy en N8N. Recuerdan que
+[59:22] tenemos aquí otro piecito, otra patita
+[59:25] de tools. Entonces, voy a dar clic en
+[59:27] este más
+[59:29] y voy a buscar la hoja Google Sheets.
+[59:33] Míralo acá. Tarán. Y dice tool.
+[59:37] Importantísimo que diga tool porque es
+[59:39] la herramienta. ¿Qué voy a hacer?
+[59:42] vas a hacer exactamente lo mismo. Vienes
+[59:44] y te conectas. Si ya tienes tu cuenta 8
+[59:47] y tienes logueadas las credenciales, no
+[59:49] tienes que hacerla de nuevo. Mira que yo
+[59:51] no hice de nuevo. Y aquí voy a cambiar
+[59:53] la operación. ¿Por qué de nuevo? Lo que
+[59:55] yo estoy haciendo es almacenando
+[59:56] información en esta base de datos o en
+[59:58] esta hoja de cálculo. Voy a subir por
+[01:00:00] acá y voy a agregar appen routad. Y aquí
+[01:00:04] lo que voy a hacer es seleccionar esa
+[01:00:06] hoja de cálculo, esa hoja donde voy a
+[01:00:09] almacenar mi información. ¿Recuerdas que
+[01:00:13] yo te dije que cuando lo conectas a
+[01:00:15] Google Sheet, él va a leer todos los
+[01:00:18] Exceles que tú tengas? Mira, exactamente
+[01:00:20] igual. Incluso está el que trabajamos
+[01:00:21] ayer. Mira, y aquí está el de evaluación
+[01:00:25] CB, que es el que estoy utilizando.
+[01:00:27] Asegúrate de quizás no nombrar todos los
+[01:00:29] ejercicios que hagas del mismo nombre
+[01:00:31] porque te vas a enredar. Entonces, mira
+[01:00:33] que yo me aseguro de que tiene el mismo
+[01:00:35] nombre. Evaluación CB. Evaluación CB.
+[01:00:38] Voy a seleccionarlo y aquí él va a
+[01:00:41] identificar. Voy a mostrarte
+[01:00:43] con la hoja uno. Selecciono la hoja uno
+[01:00:45] porque solo tengo una hoja aquí en mi
+[01:00:47] hoja de cálculo y como parte de magia
+[01:00:51] otra vez me va a mostrar la información.
+[01:00:54] Profeo es espectacular.
+[01:00:57] Díganme ahí si nosotros podemos
+[01:01:00] conseguir con esto almacenar la
+[01:01:02] información y ya no es fabuloso porque
+[01:01:04] tenemos data que no está almacenada en
+[01:01:07] un servidor tercero, que no está
+[01:01:09] almacenada en una empresa tercera de
+[01:01:11] reclutamiento. No, yo me voy a quedar
+[01:01:12] con esas hojas de de o esas hojas de los
+[01:01:16] reclutadores. O sea, profe, eso es
+[01:01:17] increíble. Si abro otra vacante,
+[01:01:19] entonces yo puedo venir a consultarla
+[01:01:21] acá. Profe, eso está sensacional. ¿Qué
+[01:01:24] dice el chat? Profe, estamos animados.
+[01:01:26] Esto es increíble.
+[01:01:27] Estamos superanimados.
+[01:01:30] O sea, aquí me encanta. Por ejemplo, acá
+[01:01:33] lo que dice Jack es parece mentira que
+[01:01:35] sea tan fácil. Es que, perdón, me
+[01:01:38] emocioné, grité, me salí de mis
+[01:01:40] casillas. Pero es que es que esto, o
+[01:01:42] sea, yo quiero que entiendan que estos
+[01:01:44] son solo ejemplos que nosotros traemos,
+[01:01:47] pero puede que ustedes el día de mañana
+[01:01:49] puedan traer sus propias
+[01:01:51] automatizaciones. O sea, yo quiero que
+[01:01:53] piensen en todo lo que ustedes pueden
+[01:01:55] llegar a construir con el conocimiento
+[01:01:57] que están adquiriendo acá y con todo el,
+[01:01:59] o sea, todo el conocimiento que pueden
+[01:02:01] adquirir.
+[01:02:02] Es que es que es que no hay límite. El
+[01:02:04] límite es lo que tú te propongas que
+[01:02:06] sea, pero de resto todo se puede lograr.
+[01:02:10] Así es. límite es nuestra imaginación,
+[01:02:13] profe. Así es. Voy a colocar acá de
+[01:02:16] nuevo que el modelo defina los
+[01:02:18] parámetros para guardar esta
+[01:02:20] información, para almacenar esta
+[01:02:21] información. Entonces, voy a dar clic
+[01:02:22] acá, voy a dar clic en el nombre, voy a
+[01:02:25] dar clic en el contacto, en el resumen
+[01:02:27] de la hoja de vida, en la calificación,
+[01:02:28] en el mensaje del contacto. Voy a hacer
+[01:02:30] clic en todos estos. Voy a colocar acá
+[01:02:32] también, por ejemplo, eh hojas de vida.
+[01:02:35] Puedo darle este nombre o registro.
+[01:02:38] Registro hojas de vida.
+[01:02:40] Voy a salirme de acá, ya le he dado un
+[01:02:43] nombre. Voy a cerrar esto y puedo volver
+[01:02:45] a ejecutar mi nodo. Vamos a darle de
+[01:02:47] nuevo ejecutar y voy a ver cómo este
+[01:02:51] nodo va a almacenar la información
+[01:02:54] dentro de mi registro. Mira, está
+[01:02:56] consultando con el modelo de
+[01:02:57] inteligencia artificial, luego va a ir
+[01:02:59] al registro de hoja de vida y va a
+[01:03:02] guardar mi información allí. Mira, esto
+[01:03:04] acabó de pasar. Andrés, eh en con la
+[01:03:07] fecha, con el correo que le di de
+[01:03:09] ejemplo, con el resumen de la hoja de
+[01:03:11] vida. Entonces, puedo ver aquí el
+[01:03:13] resumen. Administrador de empresas de 3
+[01:03:15] años, le di una calificación de seis.
+[01:03:17] Okay, podría entrar a ver el perfil y la
+[01:03:19] hoja de vida a ver qué qué es lo que
+[01:03:21] está pasando allí. Y es que aquí quiero
+[01:03:23] hablarte de que muchas veces nosotros
+[01:03:26] mandamos
+[01:03:29] tantas hojas de vida diferentes puestos
+[01:03:31] de vacantes que ni siquiera nos damos
+[01:03:32] cuenta de qué estamos aplicando. Y luego
+[01:03:35] te llaman por ahí en un mes y dices, "Es
+[01:03:37] que aplicaste la vacante de X." Ay, no,
+[01:03:39] no me acuerdo. Es importante leer las
+[01:03:41] vacantes. Voy a mostrarte aquí algunos
+[01:03:44] ejemplos de unas hojas de vida. Por
+[01:03:47] ejemplo, tengo aquí una hoja de vida de
+[01:03:49] Valentina. Tengo una hoja de vida de
+[01:03:52] Andrés, ese es el ejemplo que estamos
+[01:03:54] viendo, y tengo otra hoja de vida de
+[01:03:56] Camila. Si este es un perfil de analista
+[01:04:00] junior de datos, ¿será que quizás Camila
+[01:04:03] con el perfil que tiene será que está
+[01:04:05] preparada para asumir este rol o tiene
+[01:04:07] experiencia en este rol?
+[01:04:09] Tenemos que tener mucho cuidado con eso.
+[01:04:11] Voy a hacerte el ejemplo de nuevo. Mira,
+[01:04:13] voy a despinear esta información, a
+[01:04:15] quitar el pinestre el formulario. Y ya
+[01:04:19] lo tengo. Y voy a colocar, por ejemplo,
+[01:04:21] la información de Camila. Voy a poner
+[01:04:22] solo el nombre de pila,
+[01:04:24] camila@ejemplo.com.
+[01:04:28] Y aquí voy a seleccionar la hoja de vida
+[01:04:30] de Camila. Yo lo tengo por aquí. Voy a
+[01:04:32] enviar mi información. Mira, se envió y
+[01:04:35] por detrás el flujo está corriendo.
+[01:04:38] Entro a mi modelo, entro a mi hoja de de
+[01:04:42] registro, todo lo está haciendo acá.
+[01:04:44] Todo lo tengo aquí. Es importante
+[01:04:46] también como profesional tú leer la
+[01:04:49] vacante, mirar si necesitas algún ajuste
+[01:04:52] dentro de tu currículum, quizás no
+[01:04:54] colocar experiencia falsa, no, obvio no,
+[01:04:56] obvio no, sino quizás poner información
+[01:05:00] que de verdad se adecu esta hoja de
+[01:05:02] vida. Mira, con los parámetros que yo le
+[01:05:04] di, le coloco dos. Profe, esto no nos
+[01:05:07] ahorra muchísimo tiempo, profe, esto no
+[01:05:09] nos eh quita ese tiempo de revisar la
+[01:05:11] hoja de vida. Entonces, yo vento, tengo
+[01:05:13] que leer todo, tengo que mirar,
+[01:05:16] profe, no es increíble,
+[01:05:17] profe, es oro, oro, oro, oro, oro, oro
+[01:05:22] puro. De hecho, acá hay un comentario
+[01:05:24] que me encanta que dice Luvía y es, ¿por
+[01:05:26] qué si es tan fácil los reclutadores
+[01:05:29] tardan tanto en llamar para la
+[01:05:31] entrevista? Te tengo la respuesta porque
+[01:05:33] no están en esta inician
+[01:05:38] es superfácil. Acá vemos cómo se puede
+[01:05:40] hacer muy útil el paso a paso y por eso
+[01:05:44] es que miren cuántas oportunidades nos
+[01:05:46] están perdiendo por no aprender un
+[01:05:49] montón de inteligencia artificial e
+[01:05:51] implementarlo.
+[01:05:52] La ineficiencia operativa va a ser
+[01:05:54] reemplazada con inteligencia artificial
+[01:05:56] y ustedes que están aquí aprendiendo ya
+[01:05:59] están dando ese primer paso.
+[01:06:00] Así es. Felicitaciones a ustedes que
+[01:06:02] están aquí dando lo mejor, abriendo su
+[01:06:04] mente a todas estas nuevas
+[01:06:06] posibilidades.
+[01:06:07] Acá, profe, que ya tenemos, tenemos el
+[01:06:09] registro, tenemos un una automatización
+[01:06:13] funcionando, ¿verdad? Pero quiero que
+[01:06:16] pienses lo siguiente. Si nosotros ya
+[01:06:18] tenemos almacenada toda la información,
+[01:06:22] ¿qué será lo que podemos hacer ahora?
+[01:06:24] ¿Será que podemos agregarle un panel de
+[01:06:27] gestión a este flujo que nosotros hemos
+[01:06:30] creado? Quiero que pienses conmigo acá.
+[01:06:34] Mira, hemos visto tres ejemplos, dos
+[01:06:36] ejemplos vimos, pero te imaginas tener
+[01:06:39] una cantidad de información como esta de
+[01:06:43] muchas vacantes, de información de miles
+[01:06:46] de perfiles que quizás se pueden
+[01:06:47] presentar a mi empresa. ¿Será que es
+[01:06:50] viable tomar decisiones a partir de solo
+[01:06:53] este panel? ¿Será que sí? ¿Será que
+[01:06:56] podemos crear entonces un panel de
+[01:06:57] gestión más bonito, robusto? que podamos
+[01:07:01] implementar. Voy a enseñarles con cosas
+[01:07:04] más avanzadas cómo nosotros podemos
+[01:07:07] comenzar a construir flujos sencillos
+[01:07:09] con conectores. Quiero que prestes mucha
+[01:07:12] atención a todo lo que te voy a enseñar
+[01:07:14] a continuación. Ingrid, ¿qué son los
+[01:07:16] conectores? Clot se conecta a tus
+[01:07:19] herramientas y lee tus datos donde ya
+[01:07:23] está conectado, sin copiar ni pegar.
+[01:07:26] Entonces, a mi cloud me parece una
+[01:07:27] herramienta increíble porque nos permite
+[01:07:30] hacer conexiones con herramientas
+[01:07:32] terceras que nosotros utilizamos,
+[01:07:34] herramientas que utilizamos en el día a
+[01:07:36] día y que podemos consultar, que podemos
+[01:07:38] crear y que podemos hacer cosas juntos.
+[01:07:40] Así que mira lo que te voy a mostrar a
+[01:07:42] continuación. Yo tengo y voy a mostrarte
+[01:07:45] acá, voy a trabajar desde el clot de mi
+[01:07:49] escritorio. Esto lo instalamos ayer,
+[01:07:51] esto ya hicimos esta tarea. ¿Qué pasa?
+[01:07:55] ¿Cómo bajo o cómo conecto a estos
+[01:07:58] conectores? Valga la redundancia. Lo
+[01:08:00] primero que vamos a hacer es ir aquí a
+[01:08:02] la sección de personalización.
+[01:08:04] En personalización vas a dar clic y si
+[01:08:06] te fijas acá van a aparecer diferentes
+[01:08:09] opciones. Vas a dar clic en conectores.
+[01:08:11] Doy clic en conectores. No quiero
+[01:08:14] escuchar comentarios de me perdí. Tú
+[01:08:17] estás prestando atención en este
+[01:08:18] momento. Conectores y acá vas a poder
+[01:08:21] buscar el conector que quieres conectar,
+[01:08:24] valga la redundancia. Entonces, si yo
+[01:08:26] coloco acá, que me aparece de primeras,
+[01:08:28] pero quiero mostrarte, coloco Google
+[01:08:30] Drive,
+[01:08:32] significa que yo puedo ver aquí el
+[01:08:34] conector y como me aparece tenerlo
+[01:08:36] conectado. Puede que si tú no hayas
+[01:08:39] conectado esta herramienta no te
+[01:08:40] aparezca y te va a aparecer como este
+[01:08:42] botoncito de más que aparece por aquí.
+[01:08:44] Entonces, puedes darle clic y lo
+[01:08:45] conectas. Te va a pedir hacer un login y
+[01:08:47] hay muchísimas otras herramientas aquí
+[01:08:50] que puedes conectar. Mira, aquí dice que
+[01:08:52] hay
+[01:08:54] 5,862
+[01:08:56] herramientas. Hay un montón, hay un
+[01:08:58] montón. Hay demasiadas herramientas que
+[01:09:00] podemos usar. ¿Qué es lo que voy a hacer
+[01:09:02] a continuación? Entonces, ya tengo
+[01:09:03] conectado mi espacio de trabajo y lo que
+[01:09:06] voy a hacer a continuación entonces es
+[01:09:09] ir a mi chat normal. Mira, aquí estoy en
+[01:09:13] el chat normal que utilizamos nosotros
+[01:09:16] recurrentemente en las herramientas. Hay
+[01:09:19] una cosa o una herramienta que tiene
+[01:09:22] adicional clot que se llama artefactos.
+[01:09:24] Míralo por aquí. Artefactos. Profe, ¿qué
+[01:09:27] es eso de artefactos? Los artefactos,
+[01:09:30] chicos, son visualizaciones. Voy a ir
+[01:09:31] colocando aquí mi promento.
+[01:09:34] Los artefactos son visualizaciones que
+[01:09:36] yo puedo crear, que yo puedo construir
+[01:09:39] para tener una visual interactiva de la
+[01:09:43] respuesta que me está dando la
+[01:09:44] herramienta de inteligencia artificial.
+[01:09:46] H, profe, no es tan claro. Con los
+[01:09:48] artefactos nosotros podemos construir
+[01:09:51] interfaces interactivas donde podemos
+[01:09:54] interactuar, donde podemos ver gráficas,
+[01:09:57] donde podemos hacer muchas cosas
+[01:09:59] interesantes. Y como yo ya conecté
+[01:10:03] cloud con mi fuente de datos que está en
+[01:10:07] Drive, en mi Google Sheet, puedo hacer
+[01:10:09] una visualización de esa información.
+[01:10:12] Mira, aquí en mi prom tengo la misma
+[01:10:14] estructura. Intención, detalle, ejemplo,
+[01:10:18] la acción y el límite. Todo lo he
+[01:10:21] construido acá. Todo lo tengo acá bien
+[01:10:23] detallado, bien hablado. Yo le conté que
+[01:10:25] era lo que quería. Él me definió unos
+[01:10:27] colores, tiene una identidad detrás.
+[01:10:30] Todo lo puedo hacer acá, mira. Y él va a
+[01:10:32] comenzar a leer la hoja de datos que
+[01:10:34] está atrás. Míralo acá. Es que yo puedo
+[01:10:36] ver el paso a paso. Cargó eh Google
+[01:10:39] Drive, cargó los artefactos, va a
+[01:10:41] empezar a construir, leyó el MCP, mejor
+[01:10:43] dicho, muchas cosas técnicas que a la
+[01:10:45] final lo que yo quiero es el resultado,
+[01:10:47] ¿verdad? Yo quiero ver cómo puedo
+[01:10:49] interactuar con esa información. ¿Te
+[01:10:51] imaginas que yo no solamente le presente
+[01:10:54] al área de recursos humanos una solución
+[01:10:56] donde puede calificar a sus candidatos o
+[01:10:59] a los postulantes, sino que además les
+[01:11:01] muestre un panel donde pueden gestionar
+[01:11:04] esa información, ver cuántas personas se
+[01:11:06] postularon, ver cuáles son las hojas de
+[01:11:08] vida que sí aprueban o que sí pasan
+[01:11:10] según los criterios que establecen. Esto
+[01:11:12] no es sensacional. O sea, estoy loca.
+[01:11:15] Esto no es sensacional. Eso no es
+[01:11:17] realmente increíble cuando nosotros
+[01:11:20] presentamos soluciones más allá de lo
+[01:11:22] que quizás podemos ofrecer o hacer lo
+[01:11:24] mínimo se trata de hacer lo mínimo, se
+[01:11:27] trata de apalancarnos herramientas que
+[01:11:29] nos permiten incluso mostrar mucho más
+[01:11:31] de las habilidades que nosotros tenemos.
+[01:11:33] Van a decir, "Wow, mira cómo esa persona
+[01:11:35] se destaca. Wow, mira la solución que
+[01:11:38] Ingrid pudo traer a la organización.
+[01:11:40] Wow, Ingrid, eso nos dolía tanto y era
+[01:11:43] un proceso que nos retardaba tanto que
+[01:11:46] ahora la persona de recursos humanos se
+[01:11:48] va a poder sentar a dedicarle tiempo,
+[01:11:50] conocer bien el perfil, hacer un
+[01:11:53] reclutamiento increíble, porque algo que
+[01:11:55] dicen es,
+[01:11:57] contrata despacio y despide rápido. Y a
+[01:12:01] veces hacemos lo contrario, contrantamos
+[01:12:03] rapidísimo y nos demoramos muchísimo
+[01:12:06] tiempo en despedir. ¿Y qué pasa? que
+[01:12:08] estamos entonces de perfil en perfil y
+[01:12:10] de vacante en vacante en reprocesos. Por
+[01:12:13] eso es que es tan importante tener esto
+[01:12:14] y el conocimiento que nosotros podemos
+[01:12:17] mostrarle a las personas una guía fácil,
+[01:12:19] un panel de gestión y pensar en el 360
+[01:12:22] del negocio. Profesay, dime si esto no
+[01:12:25] es increíble. Dime si esto no nos
+[01:12:27] permite ahorrar tiempo, invertir ese
+[01:12:30] tiempo en cosas que nos generan más o
+[01:12:33] que nos permiten o que nos demandan más
+[01:12:35] creatividad, más criterio, más más de
+[01:12:38] pensar, de sentarnos y analizar, de
+[01:12:40] construir incluso mejores soluciones.
+[01:12:42] Profe, no, a mí, para mí eso es una
+[01:12:44] locura,
+[01:12:46] profe. Está ahí, para mí esto es
+[01:12:47] increíble. O sea, increíble, profe,
+[01:12:50] ¿qué dice el chat, profe? Es que mira,
+[01:12:52] aquí hay un montón de cosas. Podemos
+[01:12:55] incluir a supervisor, podemos agregar
+[01:12:58] otras opciones personalizadas. Incluso
+[01:13:00] miren que acá ya están pensando eh,
+[01:13:03] como, ay, yo ya quiero hacer, mira, me
+[01:13:06] encanta lo que dice Henry, ahora yo
+[01:13:08] puedo tomarme un cafecito mientras Claud
+[01:13:10] hace el trabajo, lo procesa. Pero mira,
+[01:13:12] Henry, no solo es tomarse el cafecito,
+[01:13:15] porque aquí es donde viene la
+[01:13:17] diferencia. Hay mucha gente que entonces
+[01:13:19] le va a dar clic y se va a ir, pero tú,
+[01:13:21] Henry, que eres un profesional
+[01:13:23] superdestacado, lo que va a hacer que es
+[01:13:25] mientras Cloud procesa esa información,
+[01:13:28] tú vas a comenzar a buscar estrategias,
+[01:13:30] ideas, soluciones para después tener a
+[01:13:33] este amigo Ferrari al lado tuyo.
+[01:13:37] Así es, profe, me encanta, me encanta. Y
+[01:13:39] es exactamente eso, cómo nosotros
+[01:13:41] podemos mejorar. Él va a tardar ahí un
+[01:13:43] poquito construyendo porque lo está
+[01:13:44] haciendo de cero, pero yo ya lo traje
+[01:13:45] construido para ti. Mira, hice
+[01:13:47] exactamente el mismo problema, es
+[01:13:49] exactamente el mismo, pero quiero
+[01:13:51] mostrarte cómo podemos ver esta
+[01:13:52] solución. Entonces, mira, yo abro el
+[01:13:54] artefacto, que me va a aparecer de esta
+[01:13:55] manera y está conectada a mi base de
+[01:13:58] datos que tiene toda la información que
+[01:13:59] yo quiero analizar. Si yo expando esto y
+[01:14:01] lo pongo más grandecito, wow, mira esto,
+[01:14:03] profe. Tengo un panel interactivo, puedo
+[01:14:06] moverme entre los diferentes puestos y
+[01:14:08] postulantes, puedo actualizar mi banco
+[01:14:10] de datos, puedo ver el total de los
+[01:14:12] acumulados. Puedo ver el rango de
+[01:14:14] distribución, quién cumple, quién no
+[01:14:15] cumple parcialmente o definitivamente
+[01:14:17] dicen, "No, este candidato no, no vamos
+[01:14:20] a llevar el esfuerzo ahí porque no es un
+[01:14:22] perfil que nos va a traer eh lo que
+[01:14:25] nosotros o resuelve lo que nosotros
+[01:14:26] necesitamos.
+[01:14:28] Esto es lo que nosotros podemos
+[01:14:30] construir con un conocimiento muchísimo
+[01:14:32] más avanzado, con un poco de
+[01:14:34] conocimiento avanzado, con la buena
+[01:14:36] práctica y con el buen direccionamiento.
+[01:14:38] Nosotros el primer día vimos a el chat
+[01:14:41] de cloud, ¿cierto? Nosotros el primer
+[01:14:43] día eh vimos cómo podemos interactuar.
+[01:14:46] Hoy vimos conectores, hoy vimos algo de
+[01:14:48] los artefactos y Clot tiene muchas cosas
+[01:14:52] increíbles y recursos fabulosos. Clot es
+[01:14:54] muy poderosa y yo, si yo te soy muy
+[01:14:56] sincera, Clot es mi herramienta
+[01:14:58] favorita. Clot es donde yo tengo
+[01:15:00] literalmente
+[01:15:02] todo mi cerebro. Mi segundo cerebro está
+[01:15:04] allí. Vive en clot. ¿Qué pasa, profe?
+[01:15:08] ¿Por qué me estás mostrando ahora clot
+[01:15:09] si ayer nosotros vimos Lovable? Bueno,
+[01:15:12] Lowable es una alternativa muy buena.
+[01:15:14] Sí, claro, pero Clot es superperoso y
+[01:15:18] hay algo, una función, una herramienta
+[01:15:19] que tiene espectacular. Si yo sube por
+[01:15:21] aquí se ve un poquito chiquito, pero
+[01:15:23] mira que es esto que parece como unos
+[01:15:25] corcheticos y una línea como de código,
+[01:15:27] algo así extraño. Si yo doy clic acá, él
+[01:15:30] me va a mostrar un panel donde yo puedo
+[01:15:32] escribir,
+[01:15:34] un panel donde yo puedo comunicarme con
+[01:15:36] él como lo hago en el chat normal. Coach
+[01:15:39] es la herramienta que está quizás muy
+[01:15:42] sonada y enfocado a los programadores y
+[01:15:44] donde muchas personas dicen, "Ah, no,
+[01:15:46] no, no, no. Yo ya, profe, yo no me meto
+[01:15:48] porque en cloud eso es muy difícil, eso
+[01:15:49] solamente para las personas que saben
+[01:15:51] código, eso yo no me meto por allá
+[01:15:53] porque es superclejo. Quiero decirte que
+[01:15:56] cualquier persona con un poco de
+[01:15:58] conocimiento, con una muy buena
+[01:16:00] comunicación, puede utilizar esa
+[01:16:01] herramienta tan poderosa. Yo tengo mi
+[01:16:03] segundo cerebro ahí, mira, aquí lo dice.
+[01:16:05] Es que yo no te miento, tengo toda la
+[01:16:06] información y yo me la paso es
+[01:16:07] comunicándome con él por acá. Con COD
+[01:16:10] nosotros podemos crear soluciones
+[01:16:12] increíbles. Quiero que pienses en esto.
+[01:16:15] Si yo no solamente le entrego al panel
+[01:16:17] al departamento de recursos humanos un
+[01:16:20] panel de interacción, sino pensemos que
+[01:16:23] Luna, que Luma no tenía, por ejemplo, su
+[01:16:26] portal o su página web, que yo lo he
+[01:16:29] creado con Code,
+[01:16:31] chicos, con un poco de conocimiento, con
+[01:16:34] un conocimiento más avanzado y en una
+[01:16:37] mañana pude construir esta página
+[01:16:39] completa para Luma. Nosotros servicios,
+[01:16:43] cómo trabajamos, cuál es la cultura del
+[01:16:45] huma, lo puedo pasar incluso a oscuro.
+[01:16:47] No, profe Ingrid, a mí no me gusta la
+[01:16:49] interfaz oscura, me gusta clarita, lo
+[01:16:50] paso a clarito. Tengo una herramienta y
+[01:16:53] he construido una página web para Luma.
+[01:16:56] Y lo mejor de todo es que tengo incluido
+[01:16:58] acá un panel de trabaja con nosotros.
+[01:17:01] Tengo una mascota, tengo acá que la
+[01:17:04] vacante está abierta, cuál es mi vacante
+[01:17:06] para marketing digital el área, cuál es
+[01:17:09] el tiempo que lo necesito, si es remoto
+[01:17:11] y tengo un botón donde puedo aplicar. Si
+[01:17:13] yo le doy clic acá, mira que tengo toda
+[01:17:15] una descripción del rol, qué es lo que
+[01:17:17] hará, qué buscamos, lo que ofrecemos y
+[01:17:20] un formulario mucho más completo. ¿Te
+[01:17:21] acuerdas que al principio te dije que tú
+[01:17:23] podías personalizar el formulario como
+[01:17:24] quisieras? Tú puedes personalizar el
+[01:17:27] formulario con la información que tú
+[01:17:28] necesites para mirar si esa persona o si
+[01:17:31] ese postulante aplica para tu vacante.
+[01:17:33] Tengo nombre completo, correo, país,
+[01:17:36] experiencia en redes que ha gestionado,
+[01:17:39] porque cuando aplican para este cargo
+[01:17:41] usualmente preguntan la experiencia en
+[01:17:42] las redes, herramientas, puedo poner el
+[01:17:44] perfil de LinkedIn si es opcional, puedo
+[01:17:46] poner más información, puedo subir mi
+[01:17:48] hoja de vida. Y todo esto va a quedar
+[01:17:51] almacenado en un dashboard que también
+[01:17:53] podemos construir para recursos humanos.
+[01:17:56] Este dashboard solamente van a poder
+[01:17:58] ingresar los de recursos humanos porque
+[01:17:59] tiene contraseña, porque está segmentado
+[01:18:01] solamente para ellos. Y acá puedo ver
+[01:18:03] entonces de manera interactiva todo.
+[01:18:06] Tengo gráficas, el enfoque, los estados,
+[01:18:09] puedo mirar todas las vacantes, puedo
+[01:18:11] hacer filtros, puedo ocultar quizás
+[01:18:14] datos sensibles, puedo hacer todo esto.
+[01:18:16] Mira, mira. Ay, aquí me salí. Vamos a
+[01:18:19] ver aquí. Quizás
+[01:18:22] algunos pillos están por ahí. Vamos a
+[01:18:26] ver. Ay, Jesús.
+[01:18:29] Pero mira, yo quiero que tú veas el
+[01:18:33] verdadero potencial de todo lo que
+[01:18:35] nosotros podemos hacer, paneles
+[01:18:37] interactivos,
+[01:18:39] plataformas completamente
+[01:18:40] personalizadas, porque mira esto con la
+[01:18:43] profe dijo, mira, necesitamos un panel
+[01:18:45] de gestión construido y totalmente
+[01:18:48] personalizado para la empresa. Un panel
+[01:18:50] de gestión de recursos humanos solo para
+[01:18:53] Daxos.
+[01:18:55] Aquí le decimos de cariño el pero
+[01:18:57] mira, esto lo tengo acá. Entonces tengo
+[01:19:00] mi contrato, lo que he aprendido, cuál
+[01:19:02] es mi valoración, cuáles son los
+[01:19:04] valores, los cursos, tengo todo un panel
+[01:19:07] interactivo, cuál es mi aprendizaje,
+[01:19:08] proyectos, pausas activas, calendario,
+[01:19:10] tengo absolutamente todo, todo
+[01:19:12] completamente personalizado con un
+[01:19:15] conocimiento más avanzado que yo puedo
+[01:19:18] hacer aquí dentro de estas
+[01:19:20] superherramientas.
+[01:19:22] Esto, chicos, es realmente increíble.
+[01:19:25] Quiero saber si ustedes están de acuerdo
+[01:19:26] conmigo que con un conocimiento más
+[01:19:28] avanzado podemos crear cosas
+[01:19:30] espectaculares.
+[01:19:32] Y quiero hacerte una pregunta, ¿quién
+[01:19:34] entendió que dominar la creación de
+[01:19:39] agentes de inteligencia artificial es
+[01:19:41] esencial para sus carreras? Yo quiero
+[01:19:43] saber si ustedes están captando toda la
+[01:19:46] información que yo les estoy mostrando,
+[01:19:47] chicos, todo lo que les estoy enseñando.
+[01:19:50] Esto es tan importante para nosotros. La
+[01:19:53] inteligencia artificial ya está.
+[01:19:55] Entendemos nosotros el nivel de
+[01:19:57] experiencia que podemos crear para las
+[01:19:59] organizaciones. Todo, profe, lo podemos
+[01:20:02] hacer y personalizar. Esto realmente es
+[01:20:04] increíble. ¿Qué dice el chat, profe?
+[01:20:06] ¿Cómo estamos?
+[01:20:08] Estamos como locos. Aquí lo entendimos,
+[01:20:10] claramente sabemos. De hecho,
+[01:20:13] felicitaciones porque veo que hiciste
+[01:20:14] todos los cursos. Ah, muy bien. En
+[01:20:16] nuestroito lo hiciste todo completo. Que
+[01:20:19] sepan que aquí esos son claramente les
+[01:20:22] estábamos mostrando varias cosas hiper
+[01:20:24] personalizadas que nosotros hicimos,
+[01:20:26] pero imagínense las cosas hiper
+[01:20:27] personalizadas que ustedes pueden llegar
+[01:20:29] a ser. Fabulosa, espectacular. Profe, yo
+[01:20:32] creo que ya lo entendieron. ¿Entendieron
+[01:20:34] la oportunidad?
+[01:20:35] Me encanta. Me encanta, profe, porque
+[01:20:37] crear estas nuevas oportunidades nos
+[01:20:39] permite ser mucho más competitivos en el
+[01:20:42] mercado laboral. Y en Taxus te daremos
+[01:20:45] todo lo que necesitas para destacarte,
+[01:20:48] porque chicos, aquí adicional de lo que
+[01:20:50] te hemos mostrado de nuestro Máster en
+[01:20:52] inteligencia artificial, también
+[01:20:53] contamos con cursos completos, un curso
+[01:20:56] completo de dominando clot enseñar a
+[01:20:59] manejar y construir herramientas como
+[01:21:00] las que te acabo de mostrar hoy, a crear
+[01:21:03] y construir automatizaciones,
+[01:21:05] conectores, skill, proyectos, todo,
+[01:21:09] páginas web desde cero. Yo te lo voy a
+[01:21:12] enseñar con Byoding. Todo lo aprendimos
+[01:21:13] acá. Un módulo de más de 17 horas de
+[01:21:17] formación donde te enseño a crear
+[01:21:19] proyectos avanzados como lo que te estoy
+[01:21:21] mostrando hoy para que tú hagas el tuyo
+[01:21:22] personalizado, para que tú puedas
+[01:21:24] construir eso también. Por eso les digo
+[01:21:27] que esta es la mejor oportunidad para
+[01:21:30] especializarse en inteligencia
+[01:21:32] artificial, porque las inscripciones del
+[01:21:34] curso completo del Máster en
+[01:21:36] inteligencia artificial están abiertas
+[01:21:38] con nuestra oferta de Black Friday. Y tú
+[01:21:42] te preguntarás, "Profe, pero ¿cuál es el
+[01:21:45] costo de la inversión?" Si tú buscas en
+[01:21:47] nuestro sitio oficial, nuestro máster en
+[01:21:49] inteligencia artificial tiene un costo
+[01:21:51] de $500 el año más o mejor dicho con
+[01:21:55] bonos especiales que no están al mercado
+[01:21:57] incluidos. tiene este costo y lo vale
+[01:21:59] absolutamente todo. Pero por este
+[01:22:02] evento, por esta inmersión en la que tú
+[01:22:03] estás en esta noche, tenemos una oferta
+[01:22:06] especial de inmersión de $247
+[01:22:10] el año, donde puedes ingresar a toda
+[01:22:12] esta formación y aprender cosas
+[01:22:14] increíbles. Sin embargo, yo les he
+[01:22:17] avisado, les avisé que esta sería mi
+[01:22:19] última inmersión del año y por eso es
+[01:22:23] que he preparado tres sorpresas muy
+[01:22:25] especiales para ustedes en este Black
+[01:22:27] Friday y con muchísimo con muchísimo
+[01:22:29] amor. Recordemos, la primera sorpresa es
+[01:22:33] acceso a Dark Souls Ingl, una ruta
+[01:22:36] completa en inglés de cero hasta
+[01:22:38] avanzado, que en este momento en el
+[01:22:39] mercado tiene un costo de $500 el año.
+[01:22:43] paso a paso vas a aprender aquí con
+[01:22:45] clases prácticas muy dinámico, lo vas a
+[01:22:47] poder llevar en esta superoferta. La
+[01:22:50] segunda sorpresa que tengo para ti en
+[01:22:52] esta noche es que vas a tener un pase
+[01:22:56] para participar en el desafío ingresos
+[01:22:59] extra cona que se va a realizar en
+[01:23:01] enero. Ojo, se va a realizar en enero y
+[01:23:04] es un desafío exclusivo para nuestros
+[01:23:07] estudiantes. Solamente los estudiantes
+[01:23:09] de Daxus Latam van a poder ingresar.
+[01:23:12] retos, clases en vivo, premios. Vamos a
+[01:23:15] tener cosas maravillosas
+[01:23:18] ahí en nuestro desafío de ingresos
+[01:23:21] extra. Desafío de ingresos extra. Y
+[01:23:24] nuestra tercera sorpresa es que tenemos
+[01:23:26] un descuento adicional para los primeros
+[01:23:28] alumnos de esta generación, quien decida
+[01:23:31] transformar su carrera esta noche. Y
+[01:23:34] préstenme muchísima atención porque el
+[01:23:36] descuento adicional ya está liberado por
+[01:23:38] etapas con cupos limitados para cada una
+[01:23:41] de ellas.
+[01:23:42] La tapa VIP tiene cupos limitados,
+[01:23:45] escuchan eso, limitados, siendo la tapa
+[01:23:48] VIP el precio más bajo para tener acceso
+[01:23:52] absolutamente a todo esto, la etapa en
+[01:23:55] donde tú vas a poder ingresar con el
+[01:23:57] menor precio posible. Pero debo decirte
+[01:24:02] algo y préstame muchísima atención
+[01:24:04] porque los cupos de la etapa VIP se
+[01:24:06] están agotando, ya estamos llegando a
+[01:24:08] nuestro límite en esta etapa. Quiero
+[01:24:11] decirte que asegures tu cupo en la etapa
+[01:24:14] VIP mientras estamos en vivo. Mientras
+[01:24:17] yo estoy aquí contigo, quiero que se
+[01:24:19] inscriban porque van a asegurar esta
+[01:24:21] oferta, esta superoferta para que entren
+[01:24:24] en nuestra promoción anticipada de Black
+[01:24:27] Friday. Y quiero recordarte, quizás
+[01:24:29] todavía tengas algunas dudas, ¿qué viene
+[01:24:32] incluido en esta oferta? Primero,
+[01:24:35] nuestro máster en inteligencia
+[01:24:36] artificial, que es una ruta desde cero
+[01:24:39] hasta avanzado con todas las clases
+[01:24:43] preparadísimas, muy bien pensadas para
+[01:24:45] que tú puedas formarte y transformar tu
+[01:24:48] carrera por completo desde cero
+[01:24:50] avanzado, módulos en específico que vas
+[01:24:52] a subir de nivel en nivel en cada uno de
+[01:24:54] estos conocimientos. Esto está incluido
+[01:24:57] dentro de la oferta. curso de
+[01:24:59] especialización, nuestro curso de
+[01:25:01] proyectos de lobable,
+[01:25:03] nuestro curso de proyectos de codex,
+[01:25:05] nuestro curso de dominando clot, nuestro
+[01:25:07] curso de dominando automatizaciones con
+[01:25:09] N8N. En cada uno de estos cursos nos
+[01:25:12] especializamos en una herramienta en
+[01:25:13] específico para que tú puedas sacarle el
+[01:25:15] mayor provecho. Todo esto está incluido.
+[01:25:19] Cursos completos desde cero hasta un
+[01:25:21] nivel avanzado. Segundo, material de
+[01:25:24] apoyo, material premium que ustedes van
+[01:25:27] a poder encontrar, guías completas,
+[01:25:29] estudios de casos prácticos, material
+[01:25:31] para construir proyectos, todo eso está
+[01:25:35] aquí incluido. Lo tercero es los
+[01:25:37] certificados de finalización. Profe,
+[01:25:40] como así voy a tener un certificado de
+[01:25:43] conclusión, ¿cierto? Un certificado de
+[01:25:46] terminar mi formación. Y adicional, el
+[01:25:49] máster en inteligencia artificial tiene
+[01:25:51] un certificado especial. Este
+[01:25:53] certificado es de finalización del curso
+[01:25:56] de máster en inteligencia artificial. Es
+[01:25:58] un certificado de tipo diplomado que es
+[01:26:00] emitido en alianza con la Universidad
+[01:26:02] Brasileña UNIFATEC. ¿Qué quiere decir
+[01:26:05] eso? que es válido internacionalmente,
+[01:26:09] válido en todas las partes del mundo.
+[01:26:12] Cuarto, soporte para resolver dudas con
+[01:26:14] especialistas. Vamos a estar ahí
+[01:26:15] acompañándote de la mano. Tú no vas a
+[01:26:17] estar solo en este aprendizaje. Tú no
+[01:26:19] vas a comprar un curso más y te van a
+[01:26:21] abandonar, no. Vamos a estar siempre
+[01:26:23] respondiendo tus dudas, atendiendo a lo
+[01:26:25] que necesites con nuestro grupo de
+[01:26:28] especialistas.
+[01:26:29] Quinto, nuestra comunidad de alumnos que
+[01:26:32] la amamos, donde tú puedes resolver
+[01:26:34] dudas, establecer conexiones, hacer
+[01:26:36] networking y vas a encontrarte con otras
+[01:26:39] personas comprometidas con su desarrollo
+[01:26:41] profesional. Y adicional, vas a tener 12
+[01:26:45] meses de acceso a todos los cursos y
+[01:26:47] renovaciones con este precio de etapa
+[01:26:49] VIP. Y esto realmente es una locura
+[01:26:53] porque en una condición normal nuestro
+[01:26:56] en nuestro sitio oficial tú puedes ir a
+[01:26:57] consultar. Nuestro Máster en
+[01:26:59] inteligencia artificial tiene un costo
+[01:27:00] de $500, Daxos Inglés tiene un costo de
+[01:27:02] $500 y el pase de desafío especial no se
+[01:27:06] oferta porque es solamente para los
+[01:27:08] alumnos y en una inmersión como esta en
+[01:27:12] promoción tú vas a poderlo adquirir en
+[01:27:13] $247.
+[01:27:15] Tanto el máster en inteligencia
+[01:27:16] artificial como nuestro curso de Daxus
+[01:27:18] inglés.
+[01:27:20] Pero como tú estás acá, echemos números.
+[01:27:24] Condición normal. Para adquirir todo lo
+[01:27:25] que te he contado, para adquirir todo lo
+[01:27:27] que te he mencionado, inviertes $1,000.
+[01:27:31] En promociones, eso te suma $494.
+[01:27:37] Pero tú que estás aquí, que estás
+[01:27:40] comprometido con tu formación, que has
+[01:27:42] asistido a esta tercera clase, tenemos
+[01:27:45] una oferta especial de la tapa VIP para
+[01:27:48] que puedas unirte y formarte
+[01:27:50] profesionalmente por un costo de $137
+[01:27:54] el año. Un costo de 137 el año, máster
+[01:27:59] de inteligencia artificial completo,
+[01:28:01] Daxus inglés completo por 12 meses y el
+[01:28:04] pase al desafío de ingresos extra con
+[01:28:08] inteligencia artificial.
+[01:28:11] Esto, chicos, ya es una verdadera
+[01:28:13] locura. Esto es el precio más bajo que
+[01:28:16] ustedes van a poder encontrar en una
+[01:28:17] condición exclusiva de Black Friday de
+[01:28:19] reapertura. Pero miren, tengo una gran
+[01:28:22] novedad. Tengo una novedad para todos
+[01:28:25] ustedes y quiero que me presten
+[01:28:26] muchísima atención porque nosotros los
+[01:28:28] escuchamos, nosotros estamos atentas a
+[01:28:30] ustedes, a sus comentarios y esta gran
+[01:28:33] novedad es que vamos a facilitar,
+[01:28:37] ¿cierto?, unas cuotas para pago. Tenemos
+[01:28:41] facilidad de pago habilitado para esta
+[01:28:44] noche de tres cuotas de $5.
+[01:28:48] Tres cuotas. Y esto, ojo con esto, es
+[01:28:51] una oferta exclusiva para hoy, solo hoy,
+[01:28:53] porque ayer me decían, "Profe, no es que
+[01:28:55] mira, no hay esta facilidad, yo te la
+[01:28:57] estoy dando porque no quiero que pierdas
+[01:28:59] esta oportunidad. te la estoy dando a ti
+[01:29:00] para que puedas ingresar a formarte, a
+[01:29:03] fortalecer tus habilidades y es un
+[01:29:05] regalo especial por hoy, por hoy. Así
+[01:29:08] que oficialmente puedes inscribirte a
+[01:29:11] nuestro Máster en inteligencia
+[01:29:12] artificial con toda la ruta de by
+[01:29:13] coding, con nuestro curso de inglés y
+[01:29:16] con el desafío para nuestros estudiantes
+[01:29:18] de ingresos extra con inteligencia
+[01:29:19] artificial que inicia en enero. Un solo
+[01:29:22] costo, 137 el año, o sea, 12 meses de
+[01:29:26] acceso. Y el equipo ya va a estar
+[01:29:28] enviando el enlace por el chat y lo vas
+[01:29:31] a poder encontrar también en la
+[01:29:32] descripción. Profe, esto es una
+[01:29:34] verdadera locura, esto es increíble. Ya
+[01:29:38] quiero que aprovechen esta oportunidad y
+[01:29:41] porque los escuchamos, los escuchamos.
+[01:29:43] Tres cuotas para que puedan acceder de
+[01:29:46] $55
+[01:29:48] eh para que puedan ingresar. Así que voy
+[01:29:51] a darles la frase del día aquí a ustedes
+[01:29:54] que están super atentos. Frase del día.
+[01:29:56] Quiero ser un profesional del futuro con
+[01:29:58] inteligencia artificial para que después
+[01:29:59] digan que no la dimos. Frase del día.
+[01:30:02] Quiero decirles, ustedes tienen una
+[01:30:04] garantía cuando adquieren el curso de
+[01:30:05] máster en inteligencia artificial y es
+[01:30:07] que es una inversión sin riesgo alguno.
+[01:30:10] Si quizás no te cae bien, si quizás la
+[01:30:12] profesó bien, si quizás el profe Juan no
+[01:30:14] te cayó bien, puedes eh pedir tu
+[01:30:16] reembolso y se te retorna el dinero sin
+[01:30:19] ningún problema. Garantía de 15 días.
+[01:30:21] Esto no lo da nadie. Y es que nosotros
+[01:30:23] confiamos tanto en nuestro producto que
+[01:30:25] dijimos, "Listo, 15 días." Los chicos no
+[01:30:27] se van a arrepentir de esta inversión
+[01:30:29] que están haciendo. Así que, ¿hasta
+[01:30:31] cuándo? Puedo inscribirme en este precio
+[01:30:34] de Black Friday, chicos. Hasta el
+[01:30:37] domingo. Hasta el domingo van a tener la
+[01:30:39] oportunidad de inscribirse con esta
+[01:30:41] super promoción, pero con el Tapa VIP
+[01:30:45] hasta hoy. Con la etapa VIP hasta hoy,
+[01:30:48] porque recuerden que los cupos son
+[01:30:50] limitados. Aquí te lo digo. Los cupos
+[01:30:53] son limitados. y voy a explicar el
+[01:30:55] proceso de inscripción, pero antes tengo
+[01:30:58] un mensaje importante para los alumnos
+[01:31:00] argentinos, porque sé que hay muchos
+[01:31:02] alumnos argentinos aquí queriendo
+[01:31:04] invertir en su futuro. Miren, alumnos,
+[01:31:07] avisos, sabemos que ustedes necesitan
+[01:31:09] pagar impuestos adicionales si compran o
+[01:31:11] si realizan compras de manera
+[01:31:12] internacional y por eso es que hemos
+[01:31:14] habilitado una forma de pago donde no se
+[01:31:16] la se realiza el cobro de manera local
+[01:31:19] en Argentina y ustedes no pagan
+[01:31:21] impuestos por compras internacionales.
+[01:31:23] Solamente tienen que ir a la página que
+[01:31:25] se al enlace que se está compartiendo
+[01:31:27] ahorita por el chat. Ingresan allí y
+[01:31:29] seleccionan en país de Argentina. Listo,
+[01:31:33] seleccionan ahí. Te lo voy a mostrar. Te
+[01:31:35] lo voy a mostrar aquí para que tú veas
+[01:31:36] cómo puedes hacer ese paso a paso. Y
+[01:31:39] para quien se encuentre en otro lugar de
+[01:31:41] este globo terráqueo también van a poder
+[01:31:43] hacer exactamente lo mismo. Voy a
+[01:31:45] mostrarles aquí con el enlace. Entonces,
+[01:31:47] esta es la página a las cuales se les
+[01:31:50] está redireccionando, donde ustedes van
+[01:31:52] a poder adquirir todo lo que les acabo
+[01:31:53] de mostrar. Y miren, aquí está. Quiero
+[01:31:57] escribirme etapa VIP, método de
+[01:31:59] financiamiento para quienes tengan esa
+[01:32:01] pregunta. ¿Cómo lo encuentro, profe?
+[01:32:02] ¿Dónde lo veo? Aquí dice método
+[01:32:04] financiado de pago. Van a ingresar y van
+[01:32:07] a seleccionar los chicos de Argentina.
+[01:32:09] Argentina, mira, aquí aparece Argentina.
+[01:32:12] Entonces, seleccionan acá y les va a
+[01:32:14] aparecer las opciones para con tarjeta
+[01:32:17] de crédito, transferencia bancaria o
+[01:32:18] criptomoneda.
+[01:32:20] ¿Listo? Ahí lo van a poder hacer sin
+[01:32:23] ningún problema, profes. Esto es una
+[01:32:27] locura. Dios mío, el precio más bajo, de
+[01:32:30] verdad. No queremos que absolutamente
+[01:32:32] nadie se pierda esta gran promoción,
+[01:32:34] esta gran oferta. ¿Cómo está el chat?
+[01:32:37] Tenemos preguntas.
+[01:32:39] ¿Cuáles son esas preguntas?
+[01:32:41] Increíble. Qué locura, qué espectacular,
+[01:32:44] qué maravilloso. No hay de todo. Primero
+[01:32:48] para recordarles que ahorita solamente
+[01:32:49] nos vamos a quedar con las personas que
+[01:32:51] tengan preguntas y mañana nos vemos en
+[01:32:53] la clase número cuatro para los demás.
+[01:32:55] Hay varias preguntas, profe.
+[01:32:58] Vamos a responder person.
+[01:32:59] Sí, sí, sí. Profe, es que yo ya sé
+[01:33:01] inglés, no hay excepciones, José Luis,
+[01:33:03] no, no hay excepciones. Eso es muy
+[01:33:05] importante que tengas en cuenta que es
+[01:33:06] el precio más bajo que hemos tenido.
+[01:33:08] Incluso si tú solamente quisieras
+[01:33:10] comprar nuestra línea de inglés, te sale
+[01:33:13] más barato comprar esta promoción sola
+[01:33:15] que después ir a comprar nuestro curso
+[01:33:17] de inglés por aparte. Entonces, tenlo
+[01:33:19] muy presente, que es lo más económico
+[01:33:22] que vas a poder encontrar con nosotros.
+[01:33:24] Listo. Por acá nos preguntan, eh, bueno,
+[01:33:28] gracias por todas las enseñanzas.
+[01:33:30] ¿Cuándo pagar? Y las cuotas, profe, son
+[01:33:33] mensuales. Esos $55 son mensuales. Y si
+[01:33:37] yo ingreso con la cuota financiada, eh,
+[01:33:40] pues tengo la pregunta de, ¿tengo todos
+[01:33:43] los beneficios? Igualmente,
+[01:33:45] claro que sí. Es una gran sorpresa que
+[01:33:48] teníamos para ustedes y es, bueno,
+[01:33:50] primero si pagas a tres cuotas, pues
+[01:33:53] pagas mes a mes. Por ejemplo, hoy es, si
+[01:33:55] no estoy mal, 14. Sí, hoy es 14.
+[01:33:57] Entonces, el siguiente mes, noviembre,
+[01:33:59] pagas la siguiente cuota, la segunda, y
+[01:34:02] luego en diciembre pagas la tercera
+[01:34:03] cuota. Tres cuotas no más de 55. Y desde
+[01:34:06] tu primera cuota, o sea, desde hoy, si
+[01:34:08] ingresas hoy, tienes acceso al curso sin
+[01:34:10] ningún problema. ¿Hasta cuándo va la
+[01:34:12] oferta? El precio de tapa VIP de oferta
+[01:34:17] de este Black Friday que te estoy dando
+[01:34:19] de $137,
+[01:34:21] va hasta esta noche, hasta que yo esté
+[01:34:23] en vivo contigo, porque los cupos son
+[01:34:25] limitados. ¿Listo? hasta esta noche vas
+[01:34:27] a poder inscribir con ese precio. Y
+[01:34:30] también, profe, la otra pregunta se me
+[01:34:32] fue, se me voló, pero todo esto está
+[01:34:34] incluido, chicos. A quien preguntó
+[01:34:36] también lo de si podía entrar o
+[01:34:39] solamente a Daxus Inglés. Entra
+[01:34:41] absolutamente todo. Mira todo lo que has
+[01:34:42] aprendido el día de hoy, todo lo que
+[01:34:44] puedes aprender incluso dentro de
+[01:34:45] nuestro máster de inteligencia
+[01:34:47] artificial es un solo costo de $137
+[01:34:52] el año, un solo valor, una sola
+[01:34:53] inversión por 12 meses. $137
+[01:34:57] por 12 meses. Es decir, vas a tener
+[01:34:59] acceso a todo esto por 12 meses. ¿Listo?
+[01:35:03] ¿Hasta cuándo se puede pagar? Con esta
+[01:35:05] etapa, con este precio, 137 hasta esta
+[01:35:09] noche. ¿Listo? Desde Venezuela, Carlos,
+[01:35:12] por favor, ingresa al enlace o al Sí, al
+[01:35:14] enlace que te están pasando por el chat
+[01:35:16] y tú ingresas allí y vas a poder
+[01:35:18] seleccionar cualquiera de las dos
+[01:35:20] opciones si quieres ingresar de contado
+[01:35:22] o método financiado y vas a poder
+[01:35:24] seleccionar, por ejemplo, aquí cripto o
+[01:35:27] vas directamente y buscas Venezuela.
+[01:35:29] Listo, tienes opción para pagar eh con
+[01:35:33] criptomoneda y ahí te van a aparecer
+[01:35:36] como las otras opciones que tienes
+[01:35:37] disponibles. ¿Listo? ¿Qué otras
+[01:35:39] preguntas voy a estar aquí leyendo? Voy
+[01:35:41] a estar aquí, si me ven así como
+[01:35:43] reenfocado es porque estoy leyendo.
+[01:35:45] Profe, ¿se puede pagar en en partes?
+[01:35:47] Tenemos tres cuotas. Esas son las dos,
+[01:35:49] eh, Dolores. Tenemos tres cuotas que
+[01:35:51] habilitamos el día de hoy. Si algo,
+[01:35:52] comunícate con el canal de soporte.
+[01:35:54] ¿Listo? Sin ningún problema.
+[01:35:56] Em, una pregunta referente al máster y
+[01:35:59] en cuánto tiempo se puede obtener el
+[01:36:00] certificado el certificado dentro del
+[01:36:03] máster en inteligencia artificial, tú
+[01:36:05] puedes aplicar el examen del certificado
+[01:36:07] una vez terminas la formación. Recuerda
+[01:36:09] que son cuatro módulos o cuatro niveles.
+[01:36:11] Tienes que completar la formación y ese
+[01:36:14] es el requisito para aplicar el
+[01:36:15] certificado internacional que es de tipo
+[01:36:17] diplomado. Recordémoslo. ¿Listo? Por
+[01:36:20] aquí voy a leer otras preguntas. Dejen
+[01:36:22] su eh sus preguntas en el chat. Ya te
+[01:36:26] respondí, Víctor. Víctor es el mismo, es
+[01:36:28] el misma la misma pregunta que respondí
+[01:36:31] ahorita. Y aquí todos dicen tremendo.
+[01:36:34] Wow. Vamos. El link para ingresar a la
+[01:36:37] etapa VIP es el link que estamos
+[01:36:39] enviando por acá, Marisol, por el chat.
+[01:36:42] Simplemente dale clic donde dice
+[01:36:43] inscripciones. HTTP WW ahí puedes
+[01:36:47] entrar. Listo. ¿Qué contenido tiene el
+[01:36:49] Máster en inteligencia artificial?
+[01:36:51] Wilmar. Entonces te voy a decir, tú
+[01:36:53] puedes entrar aquí a daxus.com
+[01:36:58] y vas a ir a cursos. A cursos vas a
+[01:37:02] encontrar máster en inteligencia
+[01:37:03] artificial, más sobre el curso, le vas a
+[01:37:05] dar clic aquí y aquí tú vas a poder ver
+[01:37:08] bajas, bajas, bajas y ves todo el
+[01:37:09] contenido que tenemos dentro de cada uno
+[01:37:11] de los niveles. ¿Listo? Vale, aquí para
+[01:37:14] las personas que nos preguntan cómo
+[01:37:16] puedo resolver dudas de mi método de
+[01:37:18] pago y soporte, miren, en la misma
+[01:37:20] página donde estamos redirigiéndolos,
+[01:37:22] pueden entrar con el botoncito de
+[01:37:24] WhatsApp, ahí les va a aparecer, o
+[01:37:26] escaneen este código QR. ¿Listo? Así van
+[01:37:29] a poder tener una asesoría personalizada
+[01:37:31] y allí los va a estar atendiendo nuestro
+[01:37:34] equipo de soporte.
+[01:37:36] ¿Listo? A ver, ¿qué más preguntas? a
+[01:37:40] forma de pago. Ah, bueno, mira,
+[01:37:42] espérame. Víctor, Víctor, por aquí ya
+[01:37:44] había Víctor. Sí, es que esta noche
+[01:37:45] estoy leyendo más rápido. Voy a ponerme
+[01:37:46] las gafas para leer igual más rápido.
+[01:37:49] Ahora sí ya comenzamos. Nos pusimos más
+[01:37:51] serios,
+[01:37:53] profe, eh, ¿cómo accedo a la al pago de
+[01:37:56] cuotas? Entonces, Víctor, la el mismo
+[01:37:59] enlace, mira, el mismo enlace. Y aquí te
+[01:38:02] va a aparecer un botón que no aparecía
+[01:38:03] el día de ayer. Dice método financiado,
+[01:38:06] método financiado de PAC. Entras aquí y
+[01:38:09] ahí te va a aparecer. Yo voy a
+[01:38:10] seleccionar, por ejemplo, aquí Colombia
+[01:38:12] y mira que la descripción, nosotros
+[01:38:13] somos demasiado transparentes con
+[01:38:15] ustedes, demasiado. Y ustedes tienen que
+[01:38:18] tener una asertividad en el turo.
+[01:38:19] Entonces, mira, dice tres cuotas.
+[01:38:21] Entonces, aquí me aparecen las tres
+[01:38:23] cuotas. Esto es en pesos colombianos.
+[01:38:25] Entonces, tú omítelo, te va a aparecer
+[01:38:26] en moneda de Venezuela, pero así vas a
+[01:38:29] poder acceder sin ningún problema. En
+[01:38:32] México tiene validez el certificado.
+[01:38:34] Claro que sí. Cinco personas para
+[01:38:36] unirnos y comprar una membresía. Mm.
+[01:38:39] No, Max, no, no, no. Por persona
+[01:38:42] adquieres una membresía. La membresía es
+[01:38:44] única e intransferible. Listo. Porque
+[01:38:47] los certificados van a ser solamente una
+[01:38:49] persona.
+[01:38:50] Me encanta la, o sea, yo entiendo la
+[01:38:52] recursividad, me encanta, me encanta.
+[01:38:54] Pero hay algo también muy importante, a
+[01:38:56] las clases en vivo se lo va a poder
+[01:38:58] entrar una persona, el certificado es
+[01:38:59] único, el diplomado es único, el soporte
+[01:39:01] es único, o sea, nosotros vamos a
+[01:39:03] guardar y por ejemplo, no es que mi voy
+[01:39:06] a voy a hacer una pregunta en circle,
+[01:39:08] solo puede ser una única persona por el,
+[01:39:11] o sea, piensen en el precio que estamos
+[01:39:13] dando de por Dios para todo el
+[01:39:16] contenido, para el diplomado certificado
+[01:39:20] eh avalado por el Ministerio de la
+[01:39:21] Educación de Brasil por un año también
+[01:39:24] con soporte para dudas, con la
+[01:39:26] participación en un reto, con
+[01:39:27] actualizaciones, ¿no? Muchachos, o sea,
+[01:39:31] yo quiero que ustedes vayan y hagan el
+[01:39:33] cálculo en su casa y inviertan en su
+[01:39:36] educación. Eso es lo que ustedes están
+[01:39:38] haciendo en este momento, invertir en su
+[01:39:41] propia cabeza, en su propia educación.
+[01:39:43] No sean tacaños con ustedes mismos.
+[01:39:46] ¿Listo? Eso es lo más importante, porque
+[01:39:48] si nadie hace nada por ti, o sea, si tú
+[01:39:51] no haces nada por ti, nadie lo va a
+[01:39:52] hacer. Nadie, nadie va a hacer nada por
+[01:39:55] uno. Bueno, voy a responder aquí algunas
+[01:39:57] preguntas. ¿Cuándo empezarían las
+[01:39:59] clases? Eh, 4:30 audiovisuales 49. Las
+[01:40:03] clases inician en el momento en que tú
+[01:40:04] adquieres la suscripción. ¿Listo? Inicia
+[01:40:08] en ese momento. Tú puedes ingresar, ver
+[01:40:11] las clases a tu ritmo, como tú quieras.
+[01:40:14] ¿Cuántas horas para completar los
+[01:40:15] módulos? Nos pregunta
+[01:40:17] Werner. Werner, okay, perdóname si de
+[01:40:20] pronto no lo pronuncio bien. Las horas
+[01:40:22] van a depender de tu tiempo y tu
+[01:40:23] disponibilidad. El máster tiene ahorita
+[01:40:25] más de 40 horas de formación, pero si tú
+[01:40:27] tienes, por ejemplo, 2 3 horas para
+[01:40:29] dedicarle, pues eso va a depender de lo
+[01:40:31] del día que tú vayas a dedicar. Eduardo
+[01:40:35] nos dice, Ingrid, quiero saber dos
+[01:40:37] cosas. Y solo colocó una, quedó
+[01:40:40] pendiente a la otra. Es mediante
+[01:40:42] Hotmart. Sí, es mediante Hotman, es
+[01:40:44] nuestra pasarela de pago. ¿Puedo
+[01:40:46] matricular a mi hijo? Sí, también. Ya
+[01:40:48] tenemos alumnos dentro de nuestra
+[01:40:50] academia. Incluso hace poquito eh una
+[01:40:53] amiga contadora que conozco nos contó
+[01:40:56] que había inscrito a su hijo que está en
+[01:40:58] el colegio y me parece increíble porque
+[01:41:00] el chico le dijo, "Mira mamá, yo quiero
+[01:41:02] aprender y eso está fabuloso." "Profe,
+[01:41:05] ¿venden el curso de cloud por separado?"
+[01:41:08] Mm. Está dentro de nuestra formación de
+[01:41:09] Bcoding que viene incluido en esta
+[01:41:11] formación. ¿Listo? El certificado, ¿qué
+[01:41:13] precio tendría Dani? El certificado eh
+[01:41:17] de tipo diplomado MEC no tiene ningún
+[01:41:19] costo, lo estás adquiriendo dentro de
+[01:41:21] esta promoción. O sea, imagínate eso, no
+[01:41:24] tiene ningún costo adicional, lo
+[01:41:25] adquieres y está incluido dentro de esta
+[01:41:29] formación. Víctor, ya te respondí cómo
+[01:41:31] pagar por tres cuotas. Está el botoncito
+[01:41:33] ahí en el enlace.
+[01:41:36] Em, ¿tienes certificado válido por
+[01:41:38] alguna entidad educativa oficial o
+[01:41:39] equivalente? Claro que sí, Luis. Es un
+[01:41:41] certificado válido por el Ministerio de
+[01:41:43] Educación de Brasil. de Brasil, del MEC.
+[01:41:47] ¿Por qué se llama MEC? No sé, pero eso
+[01:41:50] significa. Listo.
+[01:41:52] Eh, soy alumno. ¿Desde cuándo empieza a
+[01:41:55] contar el tiempo, Camilo? Desde que te
+[01:41:57] inscribes empieza a contar tus 12 meses.
+[01:41:59] ¿Listo? Em, ¿qué más preguntas? Bueno,
+[01:42:04] para las personas, a ver, a ver, ¿ya se
+[01:42:06] terminó la clase? Sí, chicos, mañana
+[01:42:09] tenemos nuestra última clase. Me voy a
+[01:42:11] quedar solamente con las personas que
+[01:42:13] tengan dudas de cómo adquirir nuestro
+[01:42:15] máster en inteligencia artificial.
+[01:42:17] Mañana nos vemos. Mañana nos vemos
+[01:42:19] porque tenemos nuestra última clase de
+[01:42:22] esta super inmersión en inteligencia
+[01:42:24] artificial, ¿vale? Entonces ahí ya les
+[01:42:28] dejo y me quedo con las personas, me
+[01:42:30] quedo con las personas que tengan dudas.
+[01:42:34] ¿Cuántas veces puedo realizar
+[01:42:37] la certificación? Puedes aplicar o
+[01:42:39] realizar el examen las veces que eh
+[01:42:42] quieras, mejor dicho, pero dentro de tu
+[01:42:44] suscripción. ¿Listo? Entonces, tienes
+[01:42:47] que tener la membresía activa para
+[01:42:49] presentar el examen. Si lo pierdes una
+[01:42:51] vez, lo vuelves y lo solicitas. Si lo
+[01:42:53] prendes la segunda, así
+[01:42:54] consecutivamente, pero siempre dentro de
+[01:42:56] tu membresía. Eh, vivo en México,
+[01:42:59] estudié justo en México. ¿Puedo pagar un
+[01:43:01] familiar desde Estados Unidos? Sí, sí se
+[01:43:03] puede, sí puede pagar tu familiar y
+[01:43:05] luego hacen el cambio de los daticos
+[01:43:07] para que quede a tu nombre sin ningún
+[01:43:09] problema. ¿Listo? ¿Puedo validar algún
+[01:43:11] crédito? Mm, William, recuerda que es
+[01:43:13] tipo diplomado. Listo. Soy muy
+[01:43:15] transparente contigo. Soy muy
+[01:43:17] transparente. Em, uy, ya dimos la frase,
+[01:43:20] chicos. Ya dimos la frase. Material
+[01:43:22] después de que termine la clase,
+[01:43:24] recuerden, lo van a poder recibir en los
+[01:43:26] grupos de WhatsApp.
+[01:43:28] Em,
+[01:43:28] por acá dice Dollar Music, $5. cada uno,
+[01:43:33] o sea, $165 en total. ¿Correcto?
+[01:43:37] Acá hay algo muy importante y es que ten
+[01:43:40] en cuenta que si la financiación es con
+[01:43:42] nosotros, el riesgo lo estamos asumiendo
+[01:43:43] nosotros. Tú puedes entrar, ver las
+[01:43:46] clases, tienes garantía, descargas tu
+[01:43:48] material, haces absolutamente todo.
+[01:43:52] Pero, ¿y si no pagas la segunda cuota?
+[01:43:54] Yo ya pagué todas las cosas
+[01:43:55] administrativas por parte tuya. Yo ya le
+[01:43:57] envié toda la información tuya a la
+[01:43:59] universidad. Yo ya le pedía soporte,
+[01:44:02] creé accesos, hablé con, mejor dicho, ya
+[01:44:05] todo nuestro equipo está aquí para ti,
+[01:44:07] así que la el riesgo realmente lo
+[01:44:09] estamos asumiendo nosotros porque no
+[01:44:10] ingreses. Entonces sí, pero también
+[01:44:13] puedes financiarlo con tu tarjeta de
+[01:44:14] crédito personal para hacer el pago a
+[01:44:18] cuotas con tu banco si quieres pagarlo
+[01:44:19] de contado.
+[01:44:21] Así es, profe. Por aquí preguntan, ¿el
+[01:44:23] curso de inglés tiene certificado? Claro
+[01:44:26] que sí, también tiene certificado de
+[01:44:27] finalización. So de pregunta, si no
+[01:44:30] logro terminar los módulos en un año,
+[01:44:31] ¿cuánto me cuesta eh renovar? Te cuesta
+[01:44:34] exactamente lo mismo si entras en la
+[01:44:35] etapa VIP, ¿listo? Ingresas hoy y te
+[01:44:38] aseguramos que puedes renovar con el
+[01:44:40] mismo precio. ¿Qué otra pregunta? La
+[01:44:43] otra sería, ¿algún momento saldrá una en
+[01:44:46] pantalla? La otra será No, no entiendo
+[01:44:48] esa pregunta. ¿Cómo que saldrá aquí?
+[01:44:50] ¿Cuál es la Universidad de Brasil?
+[01:44:51] Unifatec. Javier, la puedes encontrar
+[01:44:53] así. Unifatec. Listo. ¿Qué otra pregunta
+[01:44:57] veo por acá? por ahí llaman Ingrid, pero
+[01:44:59] pongan sus preguntas, chicos. Recuerden
+[01:45:00] que estamos aquí con preguntas.
+[01:45:04] Carlos, tú estuviste en otra o en otro
+[01:45:09] evento, ¿listo? ¿Estuviste en otro
+[01:45:12] evento y las oportunidades pasan
+[01:45:13] solamente una vez? ¿Vale? ¿Qué otra
+[01:45:16] pregunta veo por acá? Quiero hacer todos
+[01:45:19] los cursos. Me encanta, me encanta lo de
+[01:45:21] los otros eventos, profe, porque es que
+[01:45:23] a veces a nosotros no nos creen. Ay, es
+[01:45:26] que es que yo ya me conozco estas
+[01:45:28] técnicas, es que yo ya sé que yo ya yo
+[01:45:32] ya me los conozco. Y es que a mí en
+[01:45:34] otros eh en otros que en otras empresas
+[01:45:37] también han dicho que esa es la última
+[01:45:38] vez y no es la última vez. Y vean, vean
+[01:45:41] que nosotros cuando decimos, o sea,
+[01:45:43] vean, ahí llegan gente que nos conoce
+[01:45:45] hace meses y dice, "No puede ser, pero
+[01:45:47] x, pero y así es,
+[01:45:49] ¿no? Aquí está." O sea, que sepan que
+[01:45:52] por nuestro máster en inteligencia
+[01:45:53] artificial es el menor precio. Y vean,
+[01:45:57] una de las razones también por las que
+[01:45:58] estamos habilitando hoy también este
+[01:46:01] precio es por una sencilla razón. Muchos
+[01:46:04] ayer nos pidieron demasiado el favor y
+[01:46:07] no queríamos dejarlos por fuera. Por eso
+[01:46:10] abrimos el financiamiento, pero no crean
+[01:46:12] que después de este cierre va a seguir
+[01:46:14] abierto aquí para que quede grabado.
+[01:46:18] Quedó aquí. Nos escucharon. ¿Tú me
+[01:46:20] escuchaste? Tengo testigos. Quedó
+[01:46:22] grabado, profe. Y les digo de corazón,
+[01:46:25] hemos preparado esto con tanto amor
+[01:46:27] porque eh a mí me emociona tanto
+[01:46:29] enseñarles y al ser mi última inversión
+[01:46:31] dijimos, "No, pues preparemos algo super
+[01:46:32] increíble, profe. Es es para que el otro
+[01:46:36] año lo empecemos de verdad con pie
+[01:46:37] derecho, con toda la energía, con nuevas
+[01:46:39] innovaciones, con nuevos proyectos, con
+[01:46:42] todo lo que podemos aplicar con
+[01:46:43] inteligencia artificial. ¿Qué otras
+[01:46:45] preguntas por ahí?" una pregunta de que
+[01:46:47] si pierdo el ah bueno, que si no paso el
+[01:46:49] examen y no me certifico, tienes que
+[01:46:51] presentar el examen y aprobarlo. Pero yo
+[01:46:53] te digo que son muy pocos los
+[01:46:56] estudiantes. El porcentaje de
+[01:46:57] estudiantes que no han aprobado el
+[01:46:58] examen es demasiado bajito. La mayoría
+[01:47:02] lo aprueba a la primera vez y si tú
+[01:47:03] estudias muy juicioso al máster, lo
+[01:47:05] aprueba sin ningún problema. ¿Listo?
+[01:47:07] Aquí, chicos, dale, profe. Tenemos acá
+[01:47:11] la pregunta de Dalila. La garantía de 15
+[01:47:13] días aplica esta oferta de 137 y puedo
+[01:47:17] solicitar el reembolso durante esos 15
+[01:47:20] días si no decido continuar. Sí,
+[01:47:23] recuerda que son 15 días calendario
+[01:47:26] porque algunas personas a pesar de que
+[01:47:28] en sus términos y condiciones, en
+[01:47:30] empieza por aquí, en preguntas
+[01:47:31] frecuentes, acá en vivo, mejor dicho, en
+[01:47:33] todos lados, les decimos siempre son 15
+[01:47:35] días calendario, nos escriben a los 15
+[01:47:37] días hábiles y ahí sí ya no aplicaría.
+[01:47:40] Entonces, tenlo super en cuenta.
+[01:47:42] Obviamente te vamos a preguntar por qué
+[01:47:43] te estás yendo, pero no te nosotros no
+[01:47:45] queremos retener a nadie que no quiera
+[01:47:47] estudiar y seguir avanzando con
+[01:47:49] nosotros. Solo consentimos a los que se
+[01:47:50] quedan.
+[01:47:52] Así es, profe, es increíble. Eh, Jaie
+[01:47:54] Díaz nos dice, "¿Las clases en vivos
+[01:47:56] tienen un horario que pasa si trabajo?"
+[01:47:58] Eh, Jaie, sí hay horarios establecidos,
+[01:48:00] pero si tú no puedes asistir en la clase
+[01:48:02] en vivo, no pasa nada. Esas clases
+[01:48:04] quedan grabadas y tú puedes repetirlas
+[01:48:06] luego. Las cuotas son mensuales. Si te
+[01:48:08] refieres a las tres cuotas que hemos
+[01:48:10] habilitado de financiamiento de $55, son
+[01:48:13] mensuales. O sea, hoy pagas la primera,
+[01:48:15] dentro de 30 días pagas la segunda,
+[01:48:18] dentro de otros 30 días pagas la
+[01:48:19] tercera. ¿Listo? Ahí para que lo tengas
+[01:48:21] s super en cuenta. Mm. Ya me inscribí al
+[01:48:25] curso. Eh, ¿y cuando terminan cualquier
+[01:48:28] curso de formación? ¿Te dan algún
+[01:48:29] certificado? Michael, sí. Cuando
+[01:48:31] terminas un curso dentro de la
+[01:48:33] plataforma tienes un certificado de
+[01:48:35] finalización y puedes aplicar al
+[01:48:36] certificado MEC, que es válido
+[01:48:38] internacionalmente, está incluido. Las
+[01:48:41] grabaciones de ayer las van a compartir,
+[01:48:43] chicos, están en la plataforma. Soporte,
+[01:48:45] soporte. Aquí está. si tienen algún
+[01:48:48] problema con su pago, si quieren
+[01:48:49] asesoría personalizada, tienen algunas
+[01:48:51] preguntas puntuales y quizás todavía tú
+[01:48:54] no sabes si de verdad este máster o este
+[01:48:58] caso en particular aplica cómo
+[01:49:01] resolverlo, ve y comunícate allí con
+[01:49:03] nuestro canal de soporte. Uno de
+[01:49:06] nuestros especialistas te va a ayudar,
+[01:49:09] te va a orientar y va a estar muy
+[01:49:11] pendiente de ti. También te va a decir
+[01:49:13] si este curso es para ti o no. Entonces,
+[01:49:16] tenemos estas líneas habilitadas para
+[01:49:18] que tú puedas ahí ir y resolver tus
+[01:49:21] dudas. Aquí seguimos. Entonces, profe,
+[01:49:24] ¿tú tienes alguna pregunta por ahí? ¿El
+[01:49:26] acceso a la plataforma tiene acceso a
+[01:49:27] más cursos? Ah, mira, Carolina, el
+[01:49:30] acceso a la plataforma tiene, voy a
+[01:49:33] regresarme acá, el acceso al curso
+[01:49:36] Máster en inteligencia artificial, a los
+[01:49:38] cursos de especializaciones que es toda
+[01:49:40] nuestra ruta de by coding, agentes
+[01:49:43] dominando cloud, code, copilot, business
+[01:49:46] case, toda nuestra ruta de formación en
+[01:49:48] inglés y el pase de desafío especial de
+[01:49:51] enero para el reto de ingresos extra con
+[01:49:54] inteligencia artificial. todo eso, o
+[01:49:57] sea, no solamente en mastería, todo lo
+[01:49:59] que te acabo de de decir. ¿Listo? Para
+[01:50:03] que lo tengas s super presente.
+[01:50:06] E,
+[01:50:08] ¿cuál es el nivel de conocimiento
+[01:50:09] profundidad para trabajar con agentes?
+[01:50:11] IA. ¿Seré capaz de completar el
+[01:50:13] diplomado? Eh, Gerner, claro que sí. O
+[01:50:16] sea, si tú eres juicioso, ves las
+[01:50:18] clases, ves cada uno de los niveles,
+[01:50:21] puedes pasar y aprobar el certificado
+[01:50:23] tipo diplomado sin ningún problema.
+[01:50:25] Javier, la Universidad de Brasil es
+[01:50:27] unifatec. Listo, ahí te lo digo.
+[01:50:32] Dos profes. Ay, mira, por aquí hay una
+[01:50:35] alum. No, yo tengo que irme. Como
+[01:50:38] siempre, saludo a todos dos a ustedes
+[01:50:40] dos profes y a todos aquí en el chat. Ya
+[01:50:42] soy alumno y me encanta la inmersión,
+[01:50:44] además de las clases dentro del máster.
+[01:50:47] Cuídense y bendiciones. Me encanta.
+[01:50:49] Gracias, gracias. Preguntas, chicos,
+[01:50:51] preguntas, preguntas. El material
+[01:50:55] preguntas, profe. Llamado a las
+[01:50:57] preguntas. Edgar, exacto, Edgar, estamos
+[01:50:59] respondiendo dudas de el má, Edgar. Eso
+[01:51:03] no tiene nada que ver con el má. ¿Listo?
+[01:51:07] ¿Qué preguntas? ¿Cuántas aplicaciones
+[01:51:09] adicionales hay que pagar para el
+[01:51:11] Mastercl? N 8N. ¿Tiene algún descuento
+[01:51:13] con ellas? Eh, Cit, no hay ningún
+[01:51:16] descuento. Si yo te incluyera las
+[01:51:18] membresías de las herramientas de
+[01:51:20] inteligencia artificial, yo te tendría
+[01:51:23] que decir que el curso vale muchísimo
+[01:51:25] más, o sea, tendría que eh darte una
+[01:51:27] oferta mucho más elevada. ¿Listo? Porque
+[01:51:30] quiero que tú sumes membresía de cada
+[01:51:32] una de las herramientas. Entonces, no es
+[01:51:35] que tengas que entrar directamente con
+[01:51:37] estas membresías, ¿no? Tú a lo largo de
+[01:51:39] la formación vas a poder identificar con
+[01:51:42] cuál herramienta de inteligencia
+[01:51:43] artificial quieres trabajar, ¿vale? Y
+[01:51:44] eso va a depender completamente de ti. Y
+[01:51:46] la mayoría, si bien casi todas las
+[01:51:48] clases, tenemos créditos o las
+[01:51:51] herramientas con las que trabajamos
+[01:51:52] tienen créditos gratuitos con las que tú
+[01:51:54] puedes hacer los ejercicios sin ningún
+[01:51:58] problema.
+[01:52:00] Mari, no me aparece el pase. El pase del
+[01:52:02] desafío recuerda que es enero.
+[01:52:05] Es enero, pero tú que Mari, ya entraste,
+[01:52:09] tienes un cupo asegurado. Eso tenlo por
+[01:52:11] seguro, no te preocupes por eso. ¿Listo?
+[01:52:14] E, ¿cómo puedo pagar en en Guatemala y
+[01:52:18] tiene validez el diplomado? Claro que
+[01:52:19] sí, Gonzalo, tiene validez el diplomado.
+[01:52:21] Y lo que vas a hacer entonces es ir aquí
+[01:52:24] al enlace de que te estamos compartiendo
+[01:52:26] por el chat. vas a seleccionar eh un uno
+[01:52:30] de los países y vas a buscar dentro de
+[01:52:32] la pasarela de Hotmart Guatemala.
+[01:52:35] Míralo acá dice Guatemala.
+[01:52:39] Seleccionas Guatemala. Ay, no lo
+[01:52:41] seleccioné, perdóname. Guatemala y ahí
+[01:52:43] te va a aparecer el costo. Eh, incluso
+[01:52:46] aquí estoy seleccionando de las tres
+[01:52:48] cuotas, pero si quieres pagar de
+[01:52:49] contado, también lo vas a poder hacer y
+[01:52:51] buscas el país, ¿vale? Donde tú estés.
+[01:52:54] A ver, aquí
+[01:52:57] Edgar, por favor, revísate tu correo de
+[01:52:59] spam o mensajes no deseados. Listo. No
+[01:53:03] entiendo, Aurora. No entiendo. Nos
+[01:53:06] cobran estas clases. No, Aurora. ¿Cómo
+[01:53:08] así, Aurora? La clase ya terminó y hoy
+[01:53:11] aprendimos muchas cosas y yo no te cobré
+[01:53:14] por eso. No, no, no, no. Estamos
+[01:53:16] habilitando la oportunidad de que puedas
+[01:53:19] eh crecer aún más en conocimiento con
+[01:53:22] nuestro máster en inteligencia
+[01:53:23] artificial. Pero esto es decisión tuya,
+[01:53:24] Aurora. Aquí no estamos borfando a
+[01:53:27] nadie. No, no, no, no, no. Esto es
+[01:53:29] decisión tuya. Por ahí vi una pregunta
+[01:53:31] de que si los cursos se actualizan. Sí,
+[01:53:34] yo tengo el compromiso con ustedes de
+[01:53:36] que si alguna de estas herramientas de
+[01:53:38] inteligencia artificial se actualizan y
+[01:53:40] esa actualización e interrumpe algo de
+[01:53:43] lo que yo te estoy enseñando o cambia
+[01:53:46] completamente algo de lo que yo te
+[01:53:47] enseño, el compromiso está en que yo te
+[01:53:48] actualizo la clase y subimos
+[01:53:50] actualizaciones también de cosas nuevas.
+[01:53:52] Una cosa increíble. ¿Qué horario son las
+[01:53:55] clases en vivo? Pilar, usualmente las
+[01:53:58] clases en vivo son más o menos en este
+[01:53:59] horario, como por estas horas, un
+[01:54:02] poquito más temprano, pero ahí eh vas a
+[01:54:06] aparecer vas a aparecer eh te va a
+[01:54:09] aparecer como el horario y tú vas a
+[01:54:11] validar si te puedes agendar y demás.
+[01:54:14] Ahí. Listo. Profe, ¿tienes algunas
+[01:54:16] preguntas por ahí?
+[01:54:18] Sí. Y mira, por ejemplo, acá nos dicen
+[01:54:20] en qué horario van a ser las clases en
+[01:54:22] vivo. Pilar, Pilar, Pilar Abarca. Mira,
+[01:54:26] nosotros generalmente tenemos una, dos
+[01:54:29] clases al mes, a veces más, a veces
+[01:54:31] menos, por ejemplo, en diciembre,
+[01:54:32] supercaro para ustedes, pues no, no
+[01:54:34] vamos a tener clase. Eh, pero a veces
+[01:54:36] son a las 7, a veces son a las 7:15,
+[01:54:39] pero casi 7 son a las 7 pm hora
+[01:54:40] Colombia. Ah, hemos tenido algunas
+[01:54:42] clases. Un sábado, uno que otro sábado,
+[01:54:45] hemos tenido un invitado que fue
+[01:54:47] español, entonces nos tocó como a las 4
+[01:54:48] de la tarde. Yo no te puedo decir, es
+[01:54:50] que siempre las clases son a esta hora
+[01:54:52] porque depende del experto, depende del
+[01:54:55] clima, depende de muchas cosas. Eh, pero
+[01:54:57] sí es muy importante que tengas en
+[01:54:59] cuenta mm
+[01:55:01] avisamos siempre con anticipación y si
+[01:55:04] no puedes asistir no te preocupes porque
+[01:55:05] siempre va a quedar grabada la clase.
+[01:55:09] ¿Listo? Ahora, por ejemplo, yo ya pagué,
+[01:55:12] pero no me sale ningún comprobante.
+[01:55:14] Milton, revisa tu correo en spam, revisa
+[01:55:16] por todo lado para ver si fue y si no te
+[01:55:18] comunicas con soporte para que te
+[01:55:20] podamos ayudar. Eh, por acá también nos
+[01:55:22] preguntan, si yo hago este máster, ¿uno
+[01:55:26] cómo ingresa en el mundo laboral de esta
+[01:55:28] área? Mira, Aleja, nosotros acá hay algo
+[01:55:31] muy chistoso y es que eh no sé si vieron
+[01:55:34] la noticia de Yahoo, profe, ¿te acuerdas
+[01:55:36] de la noticia de Yahoo del
+[01:55:38] reclutamiento? Si quieres cuéntatela ahí
+[01:55:42] rápidamente o no sé si la cuento. Eh,
+[01:55:44] cuéntala, profe, cuéntala. Estoy leyendo
+[01:55:46] aquí el chat. Mientras tanto, pues
+[01:55:48] resulta que Yahoo hace unos meses hizo
+[01:55:52] un pues tiene una burla nacional ah o
+[01:55:54] internacional en el mundo de los datos,
+[01:55:56] que fue que sacó una postulación
+[01:55:59] claramente hecha con inteligencia
+[01:56:00] artificial que solicitaba a una persona
+[01:56:04] con como 5 años, creo, o bueno, como
+[01:56:06] cinco o 6 años de experiencia, no me
+[01:56:08] acuerdo exactamente cuánto, pero eran
+[01:56:10] más años laborales de experiencia
+[01:56:13] laboral con Cloud Cod, pero Cloud había
+[01:56:17] nacido, piensa tú, hace un año, dos años
+[01:56:20] desde que se hizo la oferta laboral.
+[01:56:22] ¿Qué quería decir? Que Yahoo necesitaba
+[01:56:24] al dueño fundador de Cloud para con esa
+[01:56:29] experiencia laboral. Entonces, vean que
+[01:56:32] ya salen varios trabajos que incluyen
+[01:56:35] inteligencia artificial o algunos son sí
+[01:56:39] como superdicados a la programación, que
+[01:56:41] es como la mayoría que hay, pero
+[01:56:44] realmente está en la optimización de
+[01:56:47] procesos. Entonces, por ejemplo, Aleja,
+[01:56:49] la pregunta realmente es, ¿tú a qué te
+[01:56:51] dedicas? ¿Dónde quieres llegar? ¿Y cómo
+[01:56:53] con la guía puedes optimizar más esos
+[01:56:55] procesos? Ahí es donde vas a ingresar al
+[01:56:57] mundo laboral, porque ahí es donde tú
+[01:56:59] estás buscando y gestionando soluciones.
+[01:57:03] Así es. Así es, profe. Eso es lo más
+[01:57:07] importante. Y también entender, chicos,
+[01:57:09] que cuando uno eh tiene relación con un
+[01:57:12] área en específica, implementar las
+[01:57:14] herramientas de inteligencia artificial
+[01:57:16] es un plus. O sea, eso te potencializa
+[01:57:18] una cosa increíble.
+[01:57:21] Eh,
+[01:57:23] que si hay un grupo denominado, no
+[01:57:26] entiendo tu pregunta, Pablo, ¿cómo así?
+[01:57:28] Son los grupos donde estamos enviando el
+[01:57:30] material. ¿Será que te refieres a eso?
+[01:57:32] Eh, Rodrigo, ¿cuál prom a qué te
+[01:57:35] refieres?
+[01:57:37] Tilvia es porque no está publicado.
+[01:57:41] Aquí Dalila nos pregunta el certificado
+[01:57:43] del máster yo, profe, me encanta. Ay,
+[01:57:46] perdón, ahí te interrumpo, profe, pero
+[01:57:47] guárdotel. Me encanta lo que estaban ahí
+[01:57:50] como, pero lo que me mandaron no tiene
+[01:57:51] nada. Pues claro, no está publicado.
+[01:57:53] Para eso toca tener un montón de
+[01:57:54] conocimiento en inteligencia artificial.
+[01:57:56] Mira, y acá es donde yo les pregunto,
+[01:58:00] por ejemplo, en otros eventos tal vez
+[01:58:03] gratuitos que que hayan tenido, ese tipo
+[01:58:06] de cosas tal vez no se las pueden llegar
+[01:58:07] a decir porque no están viendo cosas ni
+[01:58:09] tan avanzadas.
+[01:58:11] Mm.
+[01:58:12] ¿Qué es lo que pasa? que nosotros
+[01:58:13] intentamos condensar varias varias
+[01:58:15] varias de la información en unas pocas
+[01:58:18] horas de clase que podemos darles y
+[01:58:20] brindarles con nuestro corazón. Quiero
+[01:58:21] que sepan que nosotros no tenemos la
+[01:58:23] responsabilidad
+[01:58:25] de dar este tipo de clases gratuitas
+[01:58:27] para todo el mundo, pero aún así lo
+[01:58:29] queremos hacer y a todas las personas
+[01:58:32] que ni siquiera ingresan también los
+[01:58:33] motivamos a que sigan estudiando, pero
+[01:58:36] que es muy importante que el camino que
+[01:58:39] ustedes están recorriendo acá, nosotros
+[01:58:41] ya lo recorrimos porque nosotros fuimos
+[01:58:43] los conejillos de indias,
+[01:58:45] nosotros ya perdimos tokens, nosotros ya
+[01:58:48] probamos 800 inteligencias artificial.
+[01:58:51] Ya pagamos, ya perdimos plata, ya
+[01:58:53] hicimos de todo para que ustedes sepan
+[01:58:55] el camino correcto y no pierdan el
+[01:58:58] tiempo. Así es. Y puedan tomar la
+[01:59:00] dirección adecuada. Dalila nos estaba
+[01:59:03] preguntando, "Profe, el certificado del
+[01:59:04] máster y a qué tipo de certificados
+[01:59:06] exactamente y con qué nombre sale sale
+[01:59:08] con Máster en inteligencia artificial.
+[01:59:10] Es un certificado de extensión tipo
+[01:59:12] diplomado, formación complementaria
+[01:59:13] emitido por la UNIFATEC, tal cual como
+[01:59:16] lo estás diciendo, Ali, la quedó
+[01:59:17] supercaro. ¿Listo? ¿En cuánto tiempo
+[01:59:19] efectivo se puede acabar el máster en
+[01:59:21] inteligencia artificial aproximadamente?
+[01:59:23] Mira, dar al Álvarez, supondría yo. Yo
+[01:59:28] te digo, mira, dos horitas diarias
+[01:59:30] quizás escuchándome para que no te
+[01:59:31] aburras. Eh eh eso me llevaría por allá
+[01:59:36] a dos tr meses aproximadamente, ese
+[01:59:38] contando si tú le dedicas tiempo en el
+[01:59:42] sábado, el domingo, mejor dicho, va a
+[01:59:45] depender también mucho de tu
+[01:59:46] disponibilidad.
+[01:59:48] De nuevo, si me preguntan en el chat,
+[01:59:51] ¿cómo hago para acceder al pago en
+[01:59:53] cuotas, chicos? Entonces, van a entrar
+[01:59:56] al enlace que estamos compartiendo por
+[01:59:57] el chat y les va a aparecer esta página.
+[02:00:01] Cuando ustedes ingresan a esta página,
+[02:00:03] miren que encuentran acá el botón que
+[02:00:05] dice método financiado de pago. Van a
+[02:00:07] ingresar allí, seleccionan y buscan su
+[02:00:10] país y aquí les aparece exactamente,
+[02:00:12] mira, tres cuotas y el valor en este
+[02:00:14] caso está en pesos colombianos, pero son
+[02:00:17] tres cuotas y ahí pueden hacer su pago
+[02:00:20] financiado, ¿vale? Pueden hacerlo
+[02:00:22] financiado o de contado. ¿Qué otras
+[02:00:25] preguntas tenemos por ahí? Me sale la
+[02:00:28] opción de 12 meses o 12 eh cuotas, Cris.
+[02:00:31] Sí, puedes hacerlo pago eh full y
+[02:00:34] financiado con tu tarjeta de crédito,
+[02:00:36] ¿vale? Esa es la opción que te sale a 12
+[02:00:38] cuotas solo con tarjeta de crédito.
+[02:00:40] Nosotros te ofrecemos la de 13. Listo.
+[02:00:42] Financiado directamente con nosotros.
+[02:00:45] Eh, por favor, necesito una respuesta.
+[02:00:47] ¿Tienen un grupo de WhatsApp denominado
+[02:00:50] Daxus Latam? Por favor. No, no. En
+[02:00:54] nuestros grupos dicen inmersión. Si te
+[02:00:56] refieres a ERSE o a Daxus Latan, Grupo.
+[02:01:00] Ah, si son grupos antiguos, sí, claro,
+[02:01:03] pero por ahí enviamos quizás comunicados
+[02:01:05] y demás. Tienes que estar en el nuevo
+[02:01:06] que dice inmersión en agentes de
+[02:01:09] inteligencia artificial. Así sale para
+[02:01:11] que puedas sacar incluso o descargar los
+[02:01:14] los eh materiales de participación de
+[02:01:17] esta clase. ¿Listo?
+[02:01:19] Eh, una vez pagado el curso, ¿cómo
+[02:01:22] funcionan las clases, Francisco?
+[02:01:24] Entonces, vas a poder ingresar a la
+[02:01:26] plataforma, por favor revisa tu e
+[02:01:32] tu bandeja de span o mensajes no
+[02:01:34] deseados y ahí te van a llegar los
+[02:01:37] accesos. Entonces, vas a recibir el
+[02:01:38] correo con el cual tú te inscribiste y
+[02:01:41] una contraseña para que puedas ingresar
+[02:01:42] a la plataforma sin ningún problema.
+[02:01:45] ¿Vale? Y si tienes algún problema, pues
+[02:01:46] mira, por favor, escribe este número.
+[02:01:49] Asesoría personalizada. Va a estar
+[02:01:51] nuestro equipo ahí muy pendiente a
+[02:01:53] responder sus dudas, inquietudes,
+[02:01:56] solicitudes, métodos de pago,
+[02:01:58] absolutamente todo. Vale, escriban allí
+[02:02:00] y ellos están
+[02:02:03] muy pendiente de ustedes. Em,
+[02:02:08] eh, ¿qué otra pregunta aquí? Yo lo veo
+[02:02:10] tremendo,
+[02:02:12] increíble.
+[02:02:14] Eh, me voy a contratar Cloud. Okay, si
+[02:02:20] quieres. Excelente. ¿En qué horario son
+[02:02:22] las clases en vivo, Pilar? Ya lo
+[02:02:23] mencionamos aproximadamente como por
+[02:02:25] esta franja horaria, pero las clases
+[02:02:27] quedan grabadas y no puedes asistir sin
+[02:02:29] ningún problema. Que si la oferta es
+[02:02:31] hasta el sábado. ¿Y cuál es el costo?
+[02:02:34] Rafael, las inscripciones están abiertas
+[02:02:37] hasta el domingo, pero yo el sábado o el
+[02:02:39] domingo no te aseguro este valor.
+[02:02:41] ¿Listo? Yo los 137
+[02:02:44] te los aseguro hasta el día de hoy,
+[02:02:47] ¿vale? Para que tú puedas entrar con la
+[02:02:50] mejor con el mejor valor que he traído
+[02:02:55] para ti, porque el curso de no como así
+[02:02:58] que no incluye Clot Oto García 650.
+[02:03:04] Oto García 650. ¿Cómo así que no incluye
+[02:03:06] Clot? Aquí yo te lo dije. Mira, mira,
+[02:03:08] mira. Voy a subir por aquí. Voy a subir
+[02:03:09] por acá. P pa pa. Tenemos clot incluido
+[02:03:12] y es lo que te acabo de mencionar. Toda
+[02:03:14] nuestra ruta de formación con codex,
+[02:03:17] perdón, con by coding, proyectos de
+[02:03:21] lowable, codex, dominando cloud, neno
+[02:03:25] está. Profe, ¿qué más dudas hay por ahí
+[02:03:27] en el chat? Sí, mira, algunas personas
+[02:03:30] que sí vieron que el material sí estaba
+[02:03:32] porque son demasiado juiciosas,
+[02:03:33] aplicadas, dedicadas, Pro Max,
+[02:03:37] increíbles, diferenciados, se dieron
+[02:03:39] cuenta que había un PDF que estaba sin
+[02:03:42] descargar completo. Nos escribieron, que
+[02:03:44] sepan que somos tan rápidos y tan
+[02:03:45] increíbles y tan amorosos que ya lo
+[02:03:47] cambiamos. Entonces, ya pueden volver a
+[02:03:49] descargarlo, pueden ir a revisar en caso
+[02:03:51] tal, eh, que ese material de está ya
+[02:03:55] correcto, ya lo pueden utilizar sin
+[02:03:56] ningún problema. Listo, era eso. Y
+[02:03:59] también llamado a
+[02:04:01] preguntas.
+[02:04:02] Preguntas.
+[02:04:03] Claro, profe, estamos aquí muy
+[02:04:05] pendientes ustedes leyendo el chat para
+[02:04:08] responder todas sus preguntas. Dice,
+[02:04:12] "Maestra, si pago en cuotas de 11, igual
+[02:04:16] puedo acceder al curso de día."
+[02:04:20] Rubén, lo que yo te entiendo, si pagas
+[02:04:21] en 11 cuotas, puedes pagar en 12 cuotas
+[02:04:25] con tu tarjeta de crédito. Sí, claro,
+[02:04:27] puedes acceder sin ningún problema.
+[02:04:29] Claro que sí, claro que sí. Eh, de
+[02:04:32] acuerdo con el test de inicio, puedo
+[02:04:33] pasar. Okay, Claudia, ya estás
+[02:04:36] reavanzada. Wow, me encanta.
+[02:04:39] Sí, pero esas dudas déjalas en la
+[02:04:40] plataforma, ya es parte de nuestra
+[02:04:42] comunidad. Aquí recuerda que estoy con
+[02:04:44] las personas que quieren ser como tú,
+[02:04:46] profesionales diferenciados e ingresar a
+[02:04:49] nuestro máster de inteligencia
+[02:04:50] artificial. Para todos los cursos, el
+[02:04:54] certificado es con examen
+[02:04:57] Madison. Los cursos que tú ves tienen un
+[02:05:00] certificado de finalización. El único
+[02:05:03] certificado que tiene examen es aplicar
+[02:05:05] al examen MEC. Es válido
+[02:05:07] internacionalmente. Listo. Ahí. Ese es
+[02:05:10] el único. José Mendoza, lástima que no
+[02:05:13] aprovechaste la oportunidad en su
+[02:05:15] momento, así que no dejes pasar esta.
+[02:05:17] Se dijo, se le advirtió.
+[02:05:20] Se dijo, se advirtió. Eduardo Salas,
+[02:05:24] ¿hay clases avanzadas de N8N? Sí. Y mira
+[02:05:27] que también hubo una persona con una
+[02:05:29] inquietud de esas. Nosotros en nuestra
+[02:05:31] formación de máster en inteligencia
+[02:05:33] artificial, en el módulo 4, nos
+[02:05:35] enfocamos mucho en N8N y aprender muchas
+[02:05:37] cosas increíbles allí. Y adicional hay
+[02:05:40] un módulo de dominando N8N que tiene un
+[02:05:45] una formación donde integramos muchos
+[02:05:47] conocimientos, un caso en específico
+[02:05:49] donde si tú aprendes a construir ese
+[02:05:51] sistema robustísimo, tú puedes construir
+[02:05:54] cualquier cosa, muchas más cosas de lo
+[02:05:56] que aprendimos en esta inmersión
+[02:05:59] gratuita. Vale, Eduardo, échate una
+[02:06:01] revisada. Sí, claro, ya eres nuestro
+[02:06:04] estudiante.
+[02:06:06] Si
+[02:06:08] pago yo, pero lo hace mi mujer. ¿Cómo es
+[02:06:13] por el certificado?
+[02:06:16] Leandro primero, felicidades por darle
+[02:06:20] este curso a tu esposa, a tu mujer.
+[02:06:23] Entonces, en este caso, si pagaste tú,
+[02:06:25] porfa, comunícate con soporte para que
+[02:06:28] soporte te haga el cambio a
+[02:06:31] el nombre de tu mujer, ¿listo? Y ella va
+[02:06:34] a poder hacer los cursos, va a poder
+[02:06:36] hacer los certificados sin ningún
+[02:06:37] problema.
+[02:06:39] Eh, Bengala MX, ¿cómo así que solo
+[02:06:42] certificado de finalización? Mm, ¿cómo
+[02:06:44] así? No te entiendo, no te estoy
+[02:06:46] entendiendo.
+[02:06:48] El material de la clase, ¿cómo llega,
+[02:06:49] Wendy? Llega a través de los grupos de
+[02:06:51] WhatsApp, ¿vale? Hm.
+[02:06:54] Landox dice, "Háganlo, no se
+[02:06:56] arrepentirán. Hay muy buena vibra. Me
+[02:06:58] encanta, Leandro. Gracias, gracias por
+[02:07:02] esto. Me encanta, me encanta. Este curso
+[02:07:05] tiene certificado gratis, Ángel. Claro
+[02:07:07] que sí, lo he dicho las tres clases,
+[02:07:08] ¿vale?
+[02:07:10] Eh, el curso en cuotas, ¿hasta cuándo,
+[02:07:15] Lucy? Hasta hoy. Esta gran noticia que
+[02:07:18] les traje de financiamiento directamente
+[02:07:20] con nosotros de tres cuotas de $5
+[02:07:23] es hasta hoy. ¿Listo? hasta el día de
+[02:07:25] hoy. Recuerden que si tienen alguna
+[02:07:27] duda, alguna inquietud con el pago, con
+[02:07:31] problemas de de entrar, de pago, de
+[02:07:35] cualquier cosa, aquí pueden escribir y
+[02:07:37] nuestros asesores van a estar
+[02:07:38] comunicándose con ustedes. ¿Qué días
+[02:07:41] hacen las clases, David? Las clases ya
+[02:07:43] van a estar disponibles si ingresas a
+[02:07:45] nuestro máster. Ahí puedes avanzar a tu
+[02:07:46] ritmo, puedes avanzar como tú quieras,
+[02:07:50] mejor dicho, puedes hacer cosas
+[02:07:52] increíbles.
+[02:07:54] Eh, muchas gracias, Jeremías. Gracias a
+[02:07:57] ti por asistir y aprender, me encanta.
+[02:08:02] Bueno, chicos, por ahí hay una pregunta.
+[02:08:05] Estuve revisando la galería y no
+[02:08:07] identifiqué
+[02:08:09] diseño gráfico. Estuve revisando la
+[02:08:11] galería de clases y no identifiqué los
+[02:08:12] módulos o clases específicas de diseño
+[02:08:14] gráfico. ¿Me pueden decir en dónde las
+[02:08:16] encuentro? Claudia, no,
+[02:08:19] o sea, yo fui demasiado sincera contigo,
+[02:08:21] Claudia, el día de ayer y dije que no
+[02:08:23] hay una formación en específica de
+[02:08:25] diseño gráfico. Todavía no. Todavía no.
+[02:08:28] Que estamos pensando, estamos planeando,
+[02:08:30] sí, pero todavía no. para enero,
+[02:08:34] febrero, febrero, febrero, perdón, para
+[02:08:36] febrero, puedes encontrarla dentro de
+[02:08:38] nuestra plataforma. Y yo también ayer
+[02:08:41] les conté que investigué o encontré
+[02:08:44] cosas fabulosas con Cloud para crear
+[02:08:46] videos y voy a próximamente, voy a
+[02:08:49] próximamente incluírselos dentro de
+[02:08:50] Dominando Cloud, ¿listo? Voy a
+[02:08:52] actualizarlo y subirles esas clases,
+[02:08:54] ¿vale? Claudia, yo soy demasiado
+[02:08:55] transparente contigo y con todas las
+[02:08:56] personas que están aquí. ¿Listo? Y ahí
+[02:08:59] te lo digo con mi journey, Eduardo,
+[02:09:02] tenemos otras herramientas. Está
+[02:09:03] Rongway, está
+[02:09:06] eh Flow con Google, con chat GPT, no me
+[02:09:10] acuerdo cuáles otras, pero hay variedad.
+[02:09:13] Listo, hay otras herramientas con las
+[02:09:15] que puedes crear también imágenes que
+[02:09:16] están dentro de la plataforma. Em,
+[02:09:20] ¿qué otras preguntas? ¿Cuánto vale la
+[02:09:22] clase de otro día si no puedo pagar hoy?
+[02:09:25] Nelis, vale $500. Vale. Eh, nunca eh
+[02:09:31] nunca nos dijo diseño gráfico. Servi,
+[02:09:33] gracias.
+[02:09:35] Listo. S. Gracias. Ahí estamos
+[02:09:37] asegurando. Gracias por la atención.
+[02:09:40] Pero no te preocupes, Claudia. Vamos a
+[02:09:41] aprender muchísimas cosas increíbles
+[02:09:43] allí. Em, dice Dalila, "Tengo una
+[02:09:47] pregunta. Yo estoy interesada en IA,
+[02:09:48] pero no me interesa la formación en
+[02:09:50] inglés, pero sí para mi hija. Puede
+[02:09:53] cambiarse solo el nombre y el
+[02:09:54] certificado en inglés." No, da lila. Es
+[02:09:57] una membresía única e intransferible.
+[02:10:00] Eh, los certificados, tu hija puede ver
+[02:10:02] las clases, claro, contigo o puedes
+[02:10:05] verlas, pero el certificado va a salir a
+[02:10:07] tu nombre. ¿Listo? Si quieres que los
+[02:10:08] certificados salgan a nombre de tu hija,
+[02:10:10] pues puedes adquirir otra membresía.
+[02:10:13] Em, uy, Fátima Tita, ¿cómo así?
+[02:10:19] Por favor, revísate el inicio inicio de
+[02:10:20] las clases de estas clases. Eduardo, las
+[02:10:24] clases avanzadas de N8N estarán en el
+[02:10:26] curso para decir. Eduardo, mira, te voy
+[02:10:28] a mostrar. Eduardo, escúchame. Eduardo,
+[02:10:31] Eduardo, voy a mostrarte acá. Voy a
+[02:10:34] mostrarte en este instante, en este
+[02:10:36] momento. Eduardo, por favor, atiéndeme.
+[02:10:38] Ay, espérame. Me me
+[02:10:41] logueo con el perfil. Ta ta ta. Listo.
+[02:10:44] Mira, Eduardo, esta es nuestra
+[02:10:46] plataforma. A ti te va a aparecer
+[02:10:48] habilitado este curso de master en
+[02:10:50] inteligencia artificial y por acá te va
+[02:10:53] a aparecer habilitado el curso de
+[02:10:55] dominando N8N. Primero yo te recomiendo
+[02:10:59] la ruta es tienes que ver agentes de
+[02:11:01] inteligencia artificial nivel avanzado
+[02:11:03] porque aquí van vas a encontrar bases,
+[02:11:05] términos avanzados, toda la formación,
+[02:11:08] todo dirigido a N8N. Y acá mira,
+[02:11:11] dominando automatizaciones con N8N,
+[02:11:13] vemos que son las agentes, una formación
+[02:11:17] completa, todo lo puedes encontrar ahí.
+[02:11:20] N8N avanzado, sí, por supuesto que sí
+[02:11:24] vas a poder verlo dentro de nuestra
+[02:11:27] plataforma.
+[02:11:29] Aquí para tener más claro, uno se
+[02:11:31] inscribe y paga $137
+[02:11:34] en una sola vuelta, Juan Salvador. Si a
+[02:11:38] una sola vuelta te refieres a un solo
+[02:11:40] pago, sí, por un año. $137
+[02:11:45] por un año, o sea, 12 meses. Tú ingresas
+[02:11:48] hoy y tienes 12 meses para terminar tu
+[02:11:50] formación. Listo. ¿Qué más preguntas veo
+[02:11:54] por aquí? Llamado a preguntas. Hay que
+[02:11:56] comprar todas las inteligencias
+[02:11:57] artificiales. No, no, Blanca, vas a
+[02:12:00] poder utilizarlas con los créditos
+[02:12:01] gratuitos. Listo, no te preocupes por
+[02:12:02] ello. Eduardo,
+[02:12:06] posiblemente estés pagando desde Perú,
+[02:12:08] ¿cierto?
+[02:12:09] Si te salen soles o no sé si en otro
+[02:12:11] país hay monedas de soles.
+[02:12:14] Ahí en ese caso, eh, cambia la
+[02:12:18] ubicación, Eduardo, a Estados Unidos.
+[02:12:20] Listo. Si quieres pagar eh y te salga en
+[02:12:23] dólares, lo cambias a Estados Unidos.
+[02:12:28] teo punto, ¿qué pasa después del año?
+[02:12:32] Después del año, Tero, si tú eres
+[02:12:35] juicioso
+[02:12:36] y estudiaste, vas a tener muchísimo
+[02:12:38] conocimiento. Y si quizás dices, "Profe,
+[02:12:41] no terminé." Puedes volver a renovar
+[02:12:44] exactamente por $17
+[02:12:46] porque hoy estás ingresando en etapa VIP
+[02:12:48] con un precio exclusivo. ¿Vale? Blanca,
+[02:12:52] ¿cómo así que no entendiste? que no
+[02:12:54] entendiste, por faamelo porque es que
+[02:12:55] hay muchas preguntas o hay preguntas y
+[02:12:58] el chat sube y a mí se me olvida.
+[02:12:59] Perdóname. Ahí. ¿Hay algún orden para
+[02:13:02] seguir los cursos? Omar, yo te
+[02:13:04] recomiendo nivel uno, nivel dos, nivel
+[02:13:07] tres, nivel cuatro. Listo. Ahí vas a la
+[02:13:09] fija, una línea de formación
+[02:13:11] exponencial. Vas aprendiendo paso a
+[02:13:14] paso. Para pagar desde Venezuela, ¿cómo
+[02:13:16] se paga? entra al enlace que te estamos
+[02:13:18] compartiendo. Mira,
+[02:13:21] acá vas a ir a seleccionar, quiero
+[02:13:24] inscribirme en la etapa VIP, entras a
+[02:13:26] uno de estos enlaces y aquí te va a
+[02:13:28] aparecer a ti como Venezuela. Listo. Y
+[02:13:32] aquí ya está. Mira, en Venezuela
+[02:13:33] aparecen dólares, entonces puedes pagar
+[02:13:35] aquí sin ningún problema. Si quizás
+[02:13:37] tienes dudas por otro método de pago que
+[02:13:39] quizás no ves, comunícate con nuestros
+[02:13:41] equipos de soporte. ¿Listo? Ellos te
+[02:13:42] ayudan con eso. No te preocupes.
+[02:13:44] Comunícate allí. Me pueden compartir el
+[02:13:47] contenido
+[02:13:48] del curso, eh, lo puedes ver en la
+[02:13:51] plataforma, por favor entra a Daxus.com
+[02:13:53] y allí vas a poder ver el contenido.
+[02:13:56] Daxus Inglés es cona, no, Giovanni,
+[02:13:59] Daxus Inglés es inglescito puro. Yo
+[02:14:03] todavía no doy clases de inglés, estoy
+[02:14:05] viéndome las clases de inglés, pero es
+[02:14:08] con una teacher
+[02:14:10] enfocada que duró muchos años enseñando
+[02:14:14] en universidades, en colegios y ella se
+[02:14:18] enfoca en mostrarte y enseñarte la ruta
+[02:14:21] para que puedas aprender inglés. ¿Por
+[02:14:23] cuántas horas académicas salen los
+[02:14:26] certificados? Eh, MK UAS por las horas
+[02:14:29] que tengamos en este momento. Mira, yo
+[02:14:32] te cuento algo y esto es muy chistoso.
+[02:14:35] Hace como un mes más o menos
+[02:14:38] actualizamos primeros pasos en
+[02:14:40] inteligencia artificial y me parece algo
+[02:14:42] muy chistoso que un estudiante me dijo,
+[02:14:44] "¿Cómo así que ahora tiene más horas mi
+[02:14:46] nivel?
+[02:14:47] No puede ser."
+[02:14:49] Bueno, es porque lo estamos actualizando
+[02:14:50] constantemente. Entonces, si yo subo más
+[02:14:52] clases o si actualizo más clases, las
+[02:14:54] horas van a subir. En ese caso, lo que
+[02:14:56] tú tienes que hacer es ver las clases
+[02:14:57] actualizadas y expedir tu certificado.
+[02:15:00] ¿Listo? Ya. Entonces, va a depender
+[02:15:02] mucho también de las horas que tenga
+[02:15:04] cada uno de los niveles. Em,
+[02:15:08] clases presenciales no tenemos, chicos.
+[02:15:10] Listo, no tenemos. Todo es virtual,
+[02:15:13] estamos en una era digital, pero pueden
+[02:15:16] preguntarnos, tienen eh acompañamiento
+[02:15:19] de preguntas, dudas técnicas en la
+[02:15:22] plataforma con nosotros. ¿Listo? Ahí
+[02:15:24] ustedes dejan las dudas y está. Hola, ya
+[02:15:27] que están, ¿podrían agregar algo de
+[02:15:29] marketing digital?
+[02:15:32] Angeli, me lo anoto. Listo, nos lo
+[02:15:34] anotamos. No lo anotamos. Sería
+[02:15:37] increíble. Claro que sí. Vamos a pensar
+[02:15:39] en ello. Últimas preguntas, chicos.
+[02:15:43] Últimas preguntas. Johnny, ¿ya terminó
+[02:15:45] la clase? Uh, hace rato.
+[02:15:48] Em, Ángela, comunícate con soporte.
+[02:15:52] Comunícate con soporte.
+[02:15:54] Yuji, el má. Hay más ejercicios de
+[02:15:56] recursos humanos como los vistas en
+[02:15:58] clase, Yuji. Vemos varios ejercicios.
+[02:16:01] Eh, aquí lo importante es que mira,
+[02:16:04] yo si yo me enfocara en cada una de las
+[02:16:07] áreas que hay de perfiles profesionales
+[02:16:09] que hay en el planeta, pues pucha, ese
+[02:16:11] máster nunca lo acabamos jamás.
+[02:16:14] Entonces, lo que yo te enseño allí es
+[02:16:16] para que tú entiendas un método, un paso
+[02:16:18] y puedas aplicarlo en tu área en
+[02:16:19] específica. Hay proms en específicos en
+[02:16:22] esa área. Entonces, eso lo podemos ver
+[02:16:23] ahí. Incluye clases de copilot. Clases
+[02:16:26] de copilot purito, ¿vale? Para un
+[02:16:28] sigiloto.
+[02:16:30] Mm. Solo copagot el estudio, ¿no? Eh,
+[02:16:34] pueden abrir eh Milton, comunícate con
+[02:16:36] soporte. Comunícate con soporte. Aquí
+[02:16:39] tengo el canal, míralo. Aquí está.
+[02:16:42] El curso inicia en enero o desde ya.
+[02:16:44] Adrián, Adrián, escúchame. El curso
+[02:16:47] inicia cuando tú haces tu suscripción.
+[02:16:50] Lo que inicia en enero es el desafío. Es
+[02:16:52] el desafío de ingresos extra. ¿Listo?
+[02:16:56] Eh, Rodrigo, por favor, comunícate con
+[02:16:59] soporte. Rodrigo Alfonso
+[02:17:02] aquí dice, "En Colombia me toma el pago
+[02:17:05] del dólar por encima del costo anual
+[02:17:08] actual, perdón.
+[02:17:10] Esto se debe, Ricardo, al split bancar.
+[02:17:14] La plataforma que nosotros utilizamos
+[02:17:16] como pasarela de pago maneja otro tasa y
+[02:17:21] tasa con el Banco del Mundo. Entonces,
+[02:17:24] mundial, perdón, el Banco Mundial. Por
+[02:17:27] eso no te aparece exactamente igual.
+[02:17:29] Pero Rodrigo, por favor, la tasa de
+[02:17:33] cambio que tú ves en Google cuando la
+[02:17:35] buscas es la tasa de cambio del Banco de
+[02:17:37] la República, ¿vale? Por eso te aparece
+[02:17:39] eso. Y pues la plataforma de Hotmart es
+[02:17:43] internacional, por eso no te va a
+[02:17:44] aparecer exactamente igual. Mira que
+[02:17:46] estamos ofreciendo cursos de manera
+[02:17:48] internacional. Tenemos a todo Latersión.
+[02:17:52] Algún día, algún día tendremos a todo
+[02:17:56] qué, profe, por ahí mi voz de la
+[02:17:58] conciencia. Hay certificados finales si
+[02:18:01] hay certificado de finalización del
+[02:18:02] curso. Hay evaluaciones y certificado
+[02:18:05] final. ¿Qué tipo de certificación? Big
+[02:18:08] Joy. Certificado de finalización en los
+[02:18:10] cursos y puedes aplicar en el Máster en
+[02:18:12] inteligencia artificial a certificado
+[02:18:13] tipo diplomado con el MEC, con el
+[02:18:16] Ministerio de Educación en Brasil.
+[02:18:19] Damaris, e por favor revísate. Espano,
+[02:18:23] mensajes no deseados. Listo. Preguntas,
+[02:18:27] chicos. Estamos aquí resolviendo
+[02:18:29] preguntas.
+[02:18:32] Preguntas.
+[02:18:34] Daniel, comunícate con soporte. Aquí
+[02:18:36] tienes el chat, porfa, escríbele,
+[02:18:38] escríbele allí y ellos te ayudan, eh, a
+[02:18:41] ver qué es lo que está pasando. ¿Listo?
+[02:18:44] ¿Cómo ingreso a curso? Eduardo, en tu
+[02:18:47] correo, el correo con el cual tú te
+[02:18:48] inscribiste, debe llegar un enlace o un
+[02:18:51] correo que dice acceso liberado.
+[02:18:54] Entonces, en Acceso Liberado puedes eh
+[02:18:58] ver que está el correo con el que te
+[02:18:59] inscribiste y la contraseña para que
+[02:19:01] puedas ingresar a la plataforma y listo.
+[02:19:03] Vale, eso es absolutamente todo. Eso es
+[02:19:06] todo, profe. ¿Qué más vamos a ver,
+[02:19:10] profe? Preguntas. Yo casi ya no veo
+[02:19:12] preguntas. Los chicos como que no, no
+[02:19:14] sé, ya no tienen dudas. Ya no hay dudas.
+[02:19:19] Profe,
+[02:19:21] profe, ¿más preguntas? ¿Tú ves
+[02:19:23] preguntas?
+[02:19:24] No, profe, yo no veo preguntas. Yo no
+[02:19:27] veo preguntas. Mira, por ejemplo, si yo
+[02:19:30] pagué una promoción pasada y soy alumno,
+[02:19:32] entonces, ¿cómo hago para pasarme a esta
+[02:19:34] nueva promoción? Rodrigo, solo te voy a
+[02:19:37] decir algo. ¿Qué promoción tienes,
+[02:19:39] Rodrigo? escríbete soporte porque puede
+[02:19:41] que te estés confundiendo y tú ya tengas
+[02:19:43] incluido máster en inteligencia
+[02:19:44] artificial.
+[02:19:46] Es muy probable que sí. Si no,
+[02:19:48] comunícate con Soporte para ver tu casa
+[02:19:50] en particular porque puede que no que
+[02:19:51] seas de una generación extremadamente
+[02:19:53] superpasada que solo tenga tal vez Power
+[02:19:55] BI y no es pasarse a la promoción. Esta
+[02:19:58] sí es una promoción nueva. Mi
+[02:20:00] recomendación es que te comuniques con
+[02:20:01] soporte porque tú ya eres alumno y te
+[02:20:03] pueden consentir, te pueden tratar
+[02:20:05] bonito, te pueden dar otras ofertas. Eh,
+[02:20:07] vas a mandar el correo electrónico con
+[02:20:09] el que estás inscrito en nuestra
+[02:20:10] plataforma y listo. Y ahí ya te
+[02:20:13] conocemos, te buscamos, te validamos que
+[02:20:14] seas alumno y listo.
+[02:20:16] ¿Hay una forma de reservar el monto del
+[02:20:18] pago? No, Serena, lo importante es si
+[02:20:21] tienes la primera cuota, si puedes pagar
+[02:20:22] a cuotas, la primera cuota lo puedes
+[02:20:25] hacer s super bien. Y también comunícate
+[02:20:27] con soporte Serena, que ahí te ayudamos.
+[02:20:30] Al terminar todos los cursos del máster,
+[02:20:32] ¿cómo dan el certificado internacional?
+[02:20:34] Profe Ingrid, y también eh Eduardo creo
+[02:20:37] que no sabe cómo ingresar. Si algo
+[02:20:39] ahorita le muestras en la página web de
+[02:20:41] Daxus cómo puede ingresar, porque tienes
+[02:20:42] que entrar por Daxus, no por HMAR.
+[02:20:45] Así es. Vale, listo. Entonces, ¿cómo
+[02:20:47] puedes acceder a tu certificado de
+[02:20:49] máster en inteligencia artificial? Uno
+[02:20:51] requisito, tienes que terminar la
+[02:20:52] formación completa del máster, ¿listo?
+[02:20:54] Toda la formación. Y dentro de la
+[02:20:56] plataforma hay un módulo que dice como o
+[02:20:59] mejor dicho certificado MEC. Ahí te dan
+[02:21:01] todas las instrucciones, tienes que
+[02:21:03] solicitarlo, agendarlo y demás. ¿Cómo
+[02:21:06] podemos ingresar? Oh, mira, mientras
+[02:21:08] muestro cómo ingresar. Trave Trav Your
+[02:21:11] Note dijo que no le respondimos la
+[02:21:13] pregunta. Pero, ¿cuál pregunta? Voy a
+[02:21:16] ingresar. Mira, Carlos, vas a entrar a
+[02:21:18] Daxus.com.
+[02:21:21] Listo. Y en Daxus, perdóname que me
+[02:21:23] mandó directo a la plataforma. Daxus,
+[02:21:27] puedo hacerlo así. Vas a entrar aquí a
+[02:21:29] Daxus.com. Mira url daxus.com y aquí
+[02:21:33] dice área del estudiante. Entonces
+[02:21:36] puedes dar clic aquí en área del
+[02:21:37] estudiante y vas a entrar. Entonces, voy
+[02:21:40] a salirme aquí. Vas a entrar aquí con tu
+[02:21:43] correo
+[02:21:45] y con tu contraseña. ¿Listo? Y listo,
+[02:21:48] vas a poder ingresar con la contraseña y
+[02:21:51] correo que te llegaron a tu bandeja de
+[02:21:54] correo. Listo. Para la certificación del
+[02:21:57] MEC, ¿hay algún pago adicional? No,
+[02:21:58] chicos, no hay pago adicional. El el
+[02:22:01] examen del certificado es virtual. Sí,
+[02:22:03] del examen MEC es virtual. Entonces, no
+[02:22:05] tenemos que viajar a Brasil.
+[02:22:08] Es ahí virtual sin ningún problema.
+[02:22:12] Profe, para practicar hay que pagar la
+[02:22:13] licencia de uso. Johnny, tú puedes
+[02:22:16] hacerla con la versión gratuita. La
+[02:22:18] única cosa es que no vas a ir a la misma
+[02:22:20] velocidad en la que veas las clases,
+[02:22:22] porque las plataformas pues tienen
+[02:22:24] créditos limitados en sus versiones
+[02:22:25] gratuitas, pero no hay necesidad. Listo.
+[02:22:27] Todo lo puedes hacer desde las e
+[02:22:30] créditos gratis.
+[02:22:33] Profe, preguntas, preguntas,
+[02:22:36] preguntas, chicos. Eso es una llamada de
+[02:22:39] atención.
+[02:22:41] a preguntas.
+[02:22:44] ¿Qué otras preguntas? El más yo veo muy
+[02:22:49] poquitas preguntas. Respondamos estas
+[02:22:51] últimas dos preguntas y yo creo que ahí
+[02:22:55] ya me despido. De hecho, yo me voy
+[02:22:56] despidiendo para vernos mañana y a los
+[02:22:58] demás recuerden ahí hablar con soporte
+[02:23:01] que estamos super en contacto. Profe,
+[02:23:03] responde esas últimas dos pregunticas y
+[02:23:04] nos vamos.
+[02:23:05] Claro que sí. Vale, listo, profe. De
+[02:23:07] una. Soy Cris Cris Lara. El máster
+[02:23:10] incluye cuántos cursos? Porque veo en la
+[02:23:13] pl en la pantalla 12 cursos. ¿Se tienen
+[02:23:16] acceso a esos 12 cursos? Claro que sí, a
+[02:23:18] todo lo que yo te estoy mostrando. 1 2 3
+[02:23:20] 4 5 6 7 8 9 10 11 12. Sí, a todos.
+[02:23:25] Imagínate a todo eso por $137.
+[02:23:27] Vale, vas a poder adquirirlo. E otras
+[02:23:30] preguntas. Yo qué yo tenía, se me fue.
+[02:23:33] Yo tenía, yo tengo una duda, Shela, me
+[02:23:35] voy, me voy. Tengo que hacer todos los
+[02:23:38] cursos para certificarme. Dalila, tienes
+[02:23:40] que hacer toda la formación en master en
+[02:23:41] inteligencia artificial para que puedas
+[02:23:43] ah solicitar tu acceso de certificado
+[02:23:47] MEC. Listo. Vale. Ah, hay un límite de
+[02:23:51] opciones para rendir el certificado.
+[02:23:54] Maribel, la única condición es que
+[02:23:56] tengas membresía activa y que hayas
+[02:23:58] culminado tu máster en inteligencia
+[02:23:59] artificial. Esa es la única condición.
+[02:24:02] Listo. De este curso gratuito van a dar
+[02:24:04] certificado. Alexander, lo he dicho
+[02:24:06] todas las clases al inicio. Certificado
+[02:24:08] de participación. Claro que sí. Listo,
+[02:24:11] chicos. Entonces, si no hay más
+[02:24:14] preguntas, mira, incluso quien tenga más
+[02:24:18] dudas acá, por favor, comuníquense con
+[02:24:20] el equipo de soporte y un especialista
+[02:24:22] se va a encargar de resolver tus dudas,
+[02:24:25] inquietudes y va a estar muy pendiente
+[02:24:27] de ti para atenderlos. Listo, pueden
+[02:24:30] escanear ahí el código QR. Les agradezco
+[02:24:33] muchísimo su acompañamiento, las ganas
+[02:24:37] que tuvieron de aprender en esta noche.
+[02:24:39] Espero que hayan aprendido muchísimo y
+[02:24:41] nos vemos el día mañana. Mañana tenemos
+[02:24:42] nuestra última clase. Anótenlo en su
+[02:24:44] calendario, por favor. Mañana muy
+[02:24:46] puntuales por el mismo canal a la misma
+[02:24:48] hora. Nos vemos entonces mañana.
+[02:24:50] Descansen. Muchas gracias a todos.
+[02:24:52] Adiós. Adiós. Gracias. Bye bye. Chao.
+[02:24:57] Chao.
